@@ -1,0 +1,39 @@
+# Runs the eval suite on PRs that touch prompts, the factory, RAG or evals,
+# and posts the scores as a PR comment.
+name: Evals
+
+on:
+  pull_request:
+    paths:
+      - "backend/app/prompts/**"
+      - "backend/factory/**"
+      - "backend/app/services/rag/**"
+      - "backend/evals/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  evals:
+    if: github.event_name == 'workflow_dispatch' || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync
+      - name: Run evals
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          VOYAGE_API_KEY: ${{ secrets.VOYAGE_API_KEY }}
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+        run: uv run python -m evals.run --all --max-cost-usd 0.50 --out eval_report.md
+      - name: Comment results on PR
+        if: github.event_name == 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh pr comment ${{ github.event.pull_request.number }} --body-file eval_report.md

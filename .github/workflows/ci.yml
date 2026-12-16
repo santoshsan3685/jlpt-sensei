@@ -1,0 +1,54 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        if: hashFiles('backend/pyproject.toml') != ''
+      - name: Lint and test
+        if: hashFiles('backend/pyproject.toml') != ''
+        working-directory: backend
+        run: |
+          uv sync
+          uv run ruff check .
+          uv run ruff format --check .
+          uv run pytest -q
+
+  frontend:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        if: hashFiles('frontend/package.json') != ''
+        with:
+          node-version: 22
+      - name: Lint and build
+        if: hashFiles('frontend/package.json') != ''
+        working-directory: frontend
+        run: |
+          npm ci
+          npm run lint
+          npm run build
+
+  content:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate committed question files
+        run: |
+          shopt -s nullglob globstar
+          for f in data/open/**/*.questions.json; do
+            python3 .claude/skills/jlpt-question-writer/validate.py "$f"
+          done
+      - name: Make sure no private material or secrets are committed
+        run: |
+          if git ls-files | grep -E '^data/private/|\.pdf$|(^|/)\.env$'; then
+            echo "Private material or secrets committed"; exit 1
+          fi

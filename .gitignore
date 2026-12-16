@@ -1,0 +1,24 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# private source material — never commit
+data/private/
+*.pdf
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# node
+node_modules/
+.next/
+out/
+
+# misc
+.DS_Store
+.claude/settings.local.json

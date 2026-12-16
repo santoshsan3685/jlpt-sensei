@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "JLPT question item",
+  "type": "object",
+  "required": ["level", "section", "format", "stem", "options", "answer_index", "explanation"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string" },
+    "level": { "enum": ["N5", "N4", "N3", "N2"] },
+    "section": { "enum": ["vocabulary", "kanji", "grammar", "reading"] },
+    "format": {
+      "enum": ["kanji_reading", "orthography", "context_vocab", "paraphrase",
+               "grammar_form", "sentence_order", "reading_short"]
+    },
+    "passage": { "type": "string" },
+    "stem": { "type": "string", "minLength": 2 },
+    "reading_kana": { "type": "string" },
+    "options": {
+      "type": "array", "minItems": 4, "maxItems": 4,
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "answer_index": { "type": "integer", "minimum": 0, "maximum": 3 },
+    "explanation": { "type": "string", "minLength": 10 },
+    "extra_example": {
+      "type": "object",
+      "required": ["ja", "en"],
+      "properties": { "ja": { "type": "string" }, "en": { "type": "string" } }
+    },
+    "grammar_point": { "type": "string" },
+    "vocab_target": { "type": "string" },
+    "tags": { "type": "array", "items": { "type": "string" } },
+    "source": { "enum": ["generated", "open_dataset", "hand_written"] }
+  }
+}
