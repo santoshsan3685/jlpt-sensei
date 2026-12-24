@@ -79,3 +79,36 @@ If behind: 5 reading questions per level; N4 mock test ships Jan 2.
 ## 9. Licensing
 Code Apache-2.0. Data: original content + open datasets with attribution (`data/open/LICENSES.md`:
 JLPT word lists, JMdict/EDRDG, kanji-data, Tatoeba). No textbook text, no employer data.
+
+## 10. AI stack
+**Models**
+| Role | Model | Used for |
+|---|---|---|
+| Tutor | Haiku 5.5 (`claude-haiku-5-5`) | Live chat and "Explain more" |
+| Generation | Sonnet 5.5 (`claude-sonnet-5-5`) | Questions and explanations (offline) |
+| Checker | Opus 5.5 (`claude-opus-5-5`) | Blind-solving questions, answer-key check (offline) |
+
+**Claude API features (v1)**
+- **Search-result blocks + citations** (tutor): each retrieved chunk is sent as a `search_result`
+  block, so answers cite the chunk's source and title.
+- **Structured outputs** (generation, checker): JSON schema, then Pydantic validation. Not used in
+  the same request as citations; the API rejects that combination.
+- **Prompt caching:** stable system prompt first, retrieved chunks and the question after it.
+- **Adaptive thinking + effort:** effort set explicitly per route: low for the tutor, higher for the
+  checker, tuned against the evals.
+- **Batch API:** all bulk generation and checking.
+- **Advisor tool (stretch, beta):** Sonnet 5.5 generates and consults Opus 5.5 on hard items.
+
+**Retrieval**
+- **Embeddings:** `voyage-context-4` contextualized chunk embeddings for the knowledge base, Voyage 4
+  (`voyage-4`) for standalone text; 512 dims. A query must use the same model as the index it searches.
+- **Hybrid retrieval:** pgvector + Japanese full-text search, merged with Reciprocal Rank Fusion (RRF).
+- **Rerank:** Voyage `rerank-3`, top 5 to the tutor.
+
+**Evals and observability**
+- Retrieval: hit@5, MRR. Generation: faithfulness, citation validity. Content: answer-key agreement.
+- The `rag-eval` skill compares each run with `backend/evals/history.json` and flags drops over 3 points.
+- Langfuse: tokens, cost, latency and retrieved sources for every live call.
+
+**v1.1:** memory tool (remembers a learner's weak points) · Claude Agent SDK content factory · our own
+MCP server over the curriculum and question bank.
