@@ -1,118 +1,81 @@
-# JLPT Sensei AI — Product & Build Plan
+# JLPT Sensei AI — Plan (v1: JLPT N5 + N4, RAG-based)
 
-_Last updated: 2026-12-15. This file replaces the planning chats so nothing is lost when moving accounts._
+_Last updated: 2026-12-24. Target launch: 2026-12-31._
 
-## 1. What it is
-A free, open-source, responsive web app that helps students and working professionals practise
-for the JLPT, N5 → N2. Built AI-native on Claude, and published as public portfolio work for AI
-engineering roles.
+## 1. What v1 is
+A free, open-source, mobile-first web app that **teaches JLPT N5 and N4 by asking questions**, with a
+**RAG-grounded AI tutor** that answers grammar/vocab questions from the app's own knowledge base and
+cites its sources.
 
-**v1 scope:** vocabulary, kanji, grammar, reading. **Not in v1:** listening, speech, travel
-role-play, native mobile app, payments.
+**In v1:** N5 + N4 · 文字・語彙, 文法, 読解 (no listening/audio/voice) · 50 units (standard beginner
+order: units 1–25 ≈ N5, 26–50 ≈ N4) · practice mode · stored explanations · "Explain more" (RAG) ·
+AI tutor chat (RAG + citations) · N5 & N4 mock tests · mistakes drill + simple SRS · progress page.
 
-## 2. Users
-- Students preparing for JLPT N5–N2
-- Foreign professionals working with Japanese teams (later: a "Business Japanese" track)
+**Not in v1 (January, v1.1+):** audio/voice/"Speak Fast" track, N3+, multimodal ingestion of private
+textbook scans, Agent SDK content factory with personal API key, payments.
 
-## 3. v1 features (2-week MVP)
-| Feature | Notes |
-|---|---|
-| Practice mode | Pick level + section, answer, instant feedback with stored explanation |
-| Mock test | Timed N5 test, real section structure, score + review at end |
-| AI tutor chat | RAG over curriculum notes, answers with citations, Haiku, capped |
-| Mistake history | "Practise my mistakes" drill |
-| Progress page | Accuracy by level/section/grammar point |
-| Login | Supabase Auth (GitHub / Google) — needed only for tutor + saved progress |
-| BYOK | Users can paste their own Anthropic key for unlimited tutor use (browser-only) |
-
-**v1.1+:** N3/N2 content at scale, spaced repetition (SRS), memory tool for learner profile,
-advisor tool for the tutor, JLPT MCP server, Business Japanese track, listening (v2).
-
-## 4. Architecture
-```
-Next.js (Vercel) ──reads public questions──▶ Supabase (Postgres + pgvector + Auth, RLS on)
-      │                                              ▲
-      └──tutor chat / progress──▶ FastAPI (Render) ──┘
-                                     │
-                                     ├─ Anthropic API (Haiku live; Sonnet/Opus offline)
-                                     └─ Voyage AI (embeddings + rerank)
-
-GitHub Actions: CI · evals · content factory (Agent SDK + Batch API) · keep-alive
-```
-
-### Content factory (offline, GitHub Action → PR)
-Planner (pick curriculum gaps) → Writer (Sonnet, jlpt-question-writer skill, structured output)
-→ Critic (separate model call / Opus for hard items: solve blind, check level, ambiguity,
-originality) → Validator (validate.py via code execution) → explanation stored with item → PR.
-
-### RAG
-- Text: grammar notes / vocab chunks → Voyage text embeddings (512 dims) + Postgres full-text
-  (Japanese tokenised with SudachiPy) → hybrid search → Voyage rerank → Claude with citations.
-- Multimodal: scanned pages (no text layer) → Claude vision/PDF extraction to structured JSON;
-  page images also embedded with a Voyage multimodal model so visual pages stay searchable.
-- Private sources (textbooks you own) are retrieval-only: used to ground generation and check
-  level; never shown to users, never committed.
-
-## 5. Claude features used (and where)
-**In the product:** Messages API + structured outputs · Haiku/Sonnet/Opus tiering · Batch API ·
-prompt caching · PDF + vision · citations · adaptive thinking / effort · Agent SDK (factory) ·
-Agent Skills (question-writer skill shared by Claude Code and the factory) · code execution tool
-(validation) · later: memory tool, advisor tool, own MCP server.
-
-**In development:** Claude app Projects + Docs (planning, ADRs) · Claude Code with CLAUDE.md,
-plan mode, project skills, bundled /run /verify /code-review /debug, custom subagents, hooks,
-MCP servers (Supabase, GitHub) · dynamic workflows for pre-launch audits · Claude Code GitHub
-Actions (@claude + PR review with REVIEW.md) · Claude in Chrome for UI checks · packaging the
-.claude/ setup as a public plugin.
-
-## 6. Cost model (target: ~$0/month hosting)
-| Item | Plan | Cost |
+## 2. Content
+| Source | Used for | Public? |
 |---|---|---|
-| Frontend | Vercel Hobby (non-commercial use only) | $0 |
-| API | Render free web service (sleeps when idle; only tutor waits) | $0 |
-| DB/Auth/vectors | Supabase free (500 MB DB/project; keep-alive job vs inactivity pause) | $0 |
-| Jobs | GitHub Actions (public repo) | $0 |
-| Embeddings | Voyage free token allowance | ~$0 |
-| Content generation | Batch API + caching, fixed one-time budget | e.g. $20 one-time |
-| Tutor chat | Haiku, per-user daily cap, monthly kill-switch, BYOK | e.g. $5–10/month cap |
-| Domain | optional | ~$10/year |
+| `data/open/curriculum/public_subset.json` (master dataset) | Curriculum items: vocab, grammar, phrases with levels | Yes |
+| `data/open/units/units.json` (50-unit map) | Unit structure, grammar per unit, unit notes | Yes |
+| `data/open/questions/*.questions.json` | ~1,200 original questions (≈600 N5, ≈600 N4) incl. explanations | Yes |
+| Tatoeba (N5/N4-filtered) | Extra example sentences for RAG | Yes (CC BY, attribute) |
+| Minna no Nihongo I/II | Scope/order check by the author only | **No** — never committed, never shown |
 
-Free-tier limits change — re-check each provider's pricing page before launch.
+Question types per level mirror the real exam sections: kanji reading · orthography · context
+vocab · paraphrase · usage (N4) · grammar form · sentence order (★) · text grammar · short/medium
+reading · information retrieval. Every question links to a curriculum `item_id` and a `unit`.
+Mock-test questions are a reserved set never shown in practice.
 
-**Cost rules:** practice/mock tests never call an LLM live; explanations pre-generated; only the
-tutor is live; every LLM call logs cost (Langfuse); Anthropic Console spend limit set.
+## 3. Architecture
+```
+INGESTION (CLI / GitHub Action)
+ master + units + explanations + Tatoeba → chunk (1 grammar point | 1 word | 1 example | 1 unit note | 1 explanation)
+ → SudachiPy tokens (tsvector) → Voyage text embeddings (512-d) → Postgres/pgvector (Supabase)
 
-## 7. Content & licensing
-- Code: MIT or Apache-2.0.
-- Public data: open datasets (JMdict, KANJIDIC, Tatoeba — check each licence, keep attribution in
-  `data/open/LICENSES.md`) + original generated questions.
-- Textbooks (Minna no Nihongo, 日本語初歩): private reference only, in `data/private/`, never
-  committed or displayed. No textbook sentences, scenarios or character names in content.
-- No employer data (Slack, scrum notes, internal docs) in the repo or public data.
-- Not legal advice — check licences before a public launch.
+QUERY (FastAPI /tutor, /explain)
+ ① parse query (level, unit, language) ② hybrid retrieval: pgvector + Japanese full-text, metadata filters
+ (level ≤ user level, visibility=public) ③ RRF merge → Voyage rerank → top 5
+ ④ Claude Haiku + citations + prompt caching → streamed answer ⑤ log query, sources, cost (Langfuse)
+```
+No RAG framework — plain Python (retrieve → fuse → rerank → generate), easy to explain and test.
 
-## 8. 2-week MVP schedule
-| Day | Goal | Done when |
+## 4. Stack
+Next.js (App Router) + TypeScript + Tailwind + shadcn/ui · Python 3.12 + FastAPI + Pydantic v2 +
+SQLAlchemy 2 + Alembic (uv) · Supabase Postgres + pgvector + Auth · SudachiPy · Voyage AI (multilingual
+embeddings + rerank) · Claude API (Haiku tutor, Sonnet generation, Opus checker; citations, structured
+outputs, prompt caching, Batch API) · Langfuse · GitHub Actions · Vercel + Render + Supabase (free tiers).
+
+## 5. Data model
+`units` · `curriculum_items` (id V/G/P…, type vocab|grammar|phrase, level, level_estimated, category…)
+· `questions` (item_id, unit, level, section, format, stem, options, answer_index, explanation,
+is_mock) · `sources` · `chunks` (text, embedding vector(512), tokens tsvector, level, unit, item_id,
+type, source, visibility) · `attempts` · `user_item_stats` (correct, wrong, ease, due_at) · `tutor_logs`.
+
+## 6. Quality & evals (in CI)
+- Content: `validate.py` + independent checker pass (solve blind) → answer-key agreement rate.
+- Retrieval: 50 golden queries with expected `item_id`s → hit@5, MRR.
+- Generation: faithfulness (LLM judge: is every claim supported by cited chunks?), citation validity.
+- Scores posted on every PR; numbers go in the README.
+
+## 7. Cost (target $0 hosting)
+Practice + mock tests never call an LLM. Live AI = tutor + "Explain more" only: Haiku, prompt
+caching, 10 tutor questions/user/day, per-IP limit, monthly budget kill-switch, BYOK. Embeddings
+within Voyage free allowance. Anthropic Console spend limit set.
+
+## 8. Schedule (Dec 25 → 31)
+| Day | Content | App |
 |---|---|---|
-| 1 | Repo, CLAUDE.md, FastAPI + Next.js scaffold, Supabase + pgvector, deploy hello-world, CI | Both URLs live, CI green |
-| 2 | DB schema (users, questions, attempts, sources, chunks) + question API | Questions saved/fetched via API |
-| 3 | Seed N5 items (original, from your own notes) as structured JSON | ~150 N5 items in DB |
-| 4 | Practice UI, mobile-first | Practise N5 on phone |
-| 5 | Stored explanations shown on wrong answers | Explanation visible instantly |
-| 6 | Ingestion: PDF/scan → Claude vision → notes → Voyage embeddings | Notes searchable |
-| 7 | RAG tutor: hybrid search + rerank + citations + streaming | Tutor answers with sources |
-| 8 | Content factory: writer + critic agents, skill, code-exec validation | One run gives checked N4 items |
-| 9 | Factory as manual GitHub Action with budget cap → PR | ~300 N4 items, cost/item recorded |
-| 10 | Mock test: timer, sections, score, review | Full N5 mock works |
-| 11 | Auth, progress page, mistake history, mistake drill | Progress saved per user |
-| 12 | Eval suite (golden set, LLM-as-judge) in CI, PR comments | Eval score on PRs |
-| 13 | Rate limits, budget kill-switch, BYOK, Langfuse, spend limit (stretch: MCP server) | No broken flows; guards tested |
-| 14 | README (diagram, eval + cost tables), demo GIF/video, launch post | Public launch |
+| Dec 25 | 50-unit map, N5/N4 vocab + grammar notes | Scaffold, deploy, CI; schema incl. chunks + pgvector |
+| Dec 26 | N5 questions units 1–13 | Ingestion pipeline + seed |
+| Dec 27 | N5 units 14–25 + reading | Practice UI + explanations |
+| Dec 28 | N4 units 26–38 | Hybrid retrieval + rerank + retrieval evals |
+| Dec 29 | N4 units 39–50 + reading; mock sets | Tutor + "Explain more" + cost guards |
+| Dec 30 | Checker pass, fixes | Mock tests, auth, progress, mistakes/SRS; faithfulness evals |
+| Dec 31 | Data freeze | Polish, README, launch |
+If behind: 5 reading questions per level; N4 mock test ships Jan 2.
 
-If behind: shrink Day 9 to ~100 items and drop the stretch goal.
-
-## 9. Portfolio packaging
-README with architecture diagram, eval table (answer-key accuracy, level accuracy, retrieval
-hit-rate), cost per 1,000 questions (with/without batch + caching), latency. Three write-ups:
-(1) multimodal RAG over scanned Japanese textbooks, (2) multi-agent question factory with critic
-and evals, (3) model tiering + caching for a free AI app. Demo video, live URL, public plugin.
+## 9. Licensing
+Code Apache-2.0. Data: original content + open datasets with attribution (`data/open/LICENSES.md`:
+JLPT word lists, JMdict/EDRDG, kanji-data, Tatoeba). No textbook text, no employer data.
