@@ -51,7 +51,8 @@
   "answer_index": 1,
   "explanation": "You state your job with 〜は〜です: 'I'm an engineer from India'. The others are places, not people.",
   "source": "generated",
-  "is_mock": false
+  "is_mock": false,
+  "item_id": "V1954"
  },
  {
   "id": "N5_A-004",
@@ -69,7 +70,8 @@
   "answer_index": 1,
   "explanation": "も means 'also': 'I'm a teacher too'. は would just state it without 'too'.",
   "source": "generated",
-  "is_mock": false
+  "is_mock": false,
+  "item_id": "G0004"
  },
  {
   "id": "N5_A-005",
@@ -87,7 +89,8 @@
   "answer_index": 2,
   "explanation": "の links two nouns to show possession: わたしのノート = my notebook.",
   "source": "generated",
-  "is_mock": false
+  "is_mock": false,
+  "item_id": "U01-G5"
  },
  {
   "id": "N5_A-006",
@@ -105,7 +108,8 @@
   "answer_index": 1,
   "explanation": "いいえ needs the negative: 学生じゃありません = I'm not a student.",
   "source": "generated",
-  "is_mock": false
+  "is_mock": false,
+  "item_id": "U01-G2"
  },
  {
   "id": "N5_A-007",
@@ -113,17 +117,18 @@
   "unit": 1,
   "section": "grammar",
   "format": "grammar_form",
-  "stem": "あなたは 日本人です（　）。",
+  "stem": "A「あなたは 日本人です（　）。」B「はい、日本人です。」",
   "options": [
    "か",
-   "ね",
+   "に",
    "も",
-   "の"
+   "を"
   ],
   "answer_index": 0,
   "explanation": "か at the end makes a question: 'Are you Japanese?'",
   "source": "generated",
-  "is_mock": false
+  "is_mock": false,
+  "item_id": "U01-G3"
  },
  {
   "id": "N5_A-008",
@@ -159,7 +164,8 @@
   "answer_index": 1,
   "explanation": "Before a noun use この (this + noun). これ stands alone: これはわたしの本です.",
   "source": "generated",
-  "is_mock": false
+  "is_mock": false,
+  "item_id": "U02-G2"
  },
  {
   "id": "N5_A-010",
@@ -177,7 +183,8 @@
   "answer_index": 2,
   "explanation": "An 'A or B' question is answered with the choice itself, not はい/いいえ.",
   "source": "generated",
-  "is_mock": false
+  "is_mock": false,
+  "item_id": "U02-G4"
  },
  {
   "id": "N5_A-011",
@@ -195,7 +202,8 @@
   "answer_index": 0,
   "explanation": "はい、そうです = Yes, that's right.",
   "source": "generated",
-  "is_mock": false
+  "is_mock": false,
+  "item_id": "G0006"
  },
  {
   "id": "N5_A-012",
@@ -285,7 +293,8 @@
   "answer_index": 0,
   "explanation": "だれのかばん = whose bag. なに cannot take の to mean 'whose'.",
   "source": "generated",
-  "is_mock": false
+  "is_mock": false,
+  "item_id": "U01-G5"
  },
  {
   "id": "N5_A-017",
@@ -303,7 +312,8 @@
   "answer_index": 0,
   "explanation": "どこ asks where; the answer あそこ (over there) is a place.",
   "source": "generated",
-  "is_mock": false
+  "is_mock": false,
+  "item_id": "U03-G3"
  },
  {
   "id": "N5_A-018",
@@ -321,7 +331,8 @@
   "answer_index": 1,
   "explanation": "いくら asks the price.",
   "source": "generated",
-  "is_mock": false
+  "is_mock": false,
+  "item_id": "U03-G4"
  },
  {
   "id": "N5_A-019",
@@ -375,7 +386,8 @@
   "answer_index": 0,
   "explanation": "'This way, please' (こちらへどうぞ) shows reception is here: こちら.",
   "source": "generated",
-  "is_mock": false
+  "is_mock": false,
+  "item_id": "U03-G2"
  },
  {
   "id": "N5_A-022",
@@ -411,7 +423,8 @@
   "answer_index": 1,
   "explanation": "どちら is the polite way to ask where/which way. どれ asks 'which one' of things.",
   "source": "generated",
-  "is_mock": false
+  "is_mock": false,
+  "item_id": "U03-G2"
  },
  {
   "id": "N5_A-024",
@@ -419,7 +432,7 @@
   "unit": 3,
   "section": "vocabulary",
   "format": "context_vocab",
-  "stem": "くつ売り場は 地下（　）です。",
+  "stem": "くつ売り場は 地下一（　）です。",
   "options": [
    "かい",
    "ばん",
@@ -465,7 +478,8 @@
   "answer_index": 0,
   "explanation": "A specific clock time takes に: 十一時に寝ます.",
   "source": "generated",
-  "is_mock": false
+  "is_mock": false,
+  "item_id": "U04-G3"
  },
  {
   "id": "N5_A-027",
@@ -483,7 +497,8 @@
   "answer_index": 1,
   "explanation": "から〜まで = from ~ to ~.",
   "source": "generated",
-  "is_mock": false
+  "is_mock": false,
+  "item_id": "G0012"
  },
  {
   "id": "N5_A-028",
@@ -501,7 +516,8 @@
   "answer_index": 2,
   "explanation": "きのう (yesterday) needs past tense; negative past is 〜ませんでした.",
   "source": "generated",
-  "is_mock": false
+  "is_mock": false,
+  "item_id": "U04-G2"
  },
  {
   "id": "N5_A-029",
@@ -573,7 +589,8 @@
   "answer_index": 1,
   "explanation": "Pair 何時から with 何時まで: from what time to what time.",
   "source": "generated",
-  "is_mock": false
+  "is_mock": false,
+  "item_id": "G0012"
  },
  {
   "id": "N5_A-033",
@@ -591,7 +608,8 @@
   "answer_index": 0,
   "explanation": "へ (or に) marks the destination of 行きます.",
   "source": "generated",
-  "is_mock": false
+  "is_mock": false,
+  "item_id": "U05-G1"
  },
  {
   "id": "N5_A-034",
@@ -609,7 +627,8 @@
   "answer_index": 1,
   "explanation": "で marks the means of transport: でんしゃで = by train.",
   "source": "generated",
-  "is_mock": false
+  "is_mock": false,
+  "item_id": "U05-G2"
  },
  {
   "id": "N5_A-035",
@@ -627,7 +646,8 @@
   "answer_index": 0,
   "explanation": "と marks the person you do something with.",
   "source": "generated",
-  "is_mock": false
+  "is_mock": false,
+  "item_id": "U05-G3"
  },
  {
   "id": "N5_A-036",
@@ -681,7 +701,8 @@
   "answer_index": 1,
   "explanation": "The answer gives a time (八月), so the question is いつ (when).",
   "source": "generated",
-  "is_mock": false
+  "is_mock": false,
+  "item_id": "U05-G4"
  },
  {
   "id": "N5_A-039",
@@ -699,7 +720,8 @@
   "answer_index": 1,
   "explanation": "ひとりで = by oneself / alone. Use で, not と.",
   "source": "generated",
-  "is_mock": false
+  "is_mock": false,
+  "item_id": "U05-G3"
  },
  {
   "id": "N5_A-040",
@@ -735,7 +757,8 @@
   "answer_index": 0,
   "explanation": "を marks the object of 食べます.",
   "source": "generated",
-  "is_mock": false
+  "is_mock": false,
+  "item_id": "G0016"
  },
  {
   "id": "N5_A-042",
@@ -753,7 +776,8 @@
   "answer_index": 1,
   "explanation": "で marks where an action happens.",
   "source": "generated",
-  "is_mock": false
+  "is_mock": false,
+  "item_id": "U06-G2"
  },
  {
   "id": "N5_A-043",
@@ -771,7 +795,8 @@
   "answer_index": 1,
   "explanation": "〜ませんか is an invitation: 'Won't you eat with me?'",
   "source": "generated",
-  "is_mock": false
+  "is_mock": false,
+  "item_id": "G0018"
  },
  {
   "id": "N5_A-044",
@@ -779,17 +804,18 @@
   "unit": 6,
   "section": "grammar",
   "format": "grammar_form",
-  "stem": "つかれましたね。ちょっと 休み（　）。",
+  "stem": "A「つかれましたね。ちょっと 休み（　）。」B「ええ、そう しましょう。」",
   "options": [
    "ましょう",
-   "ませんか",
+   "ませんでした",
    "ました",
-   "ません"
+   "ないで"
   ],
   "answer_index": 0,
-  "explanation": "〜ましょう = let's: 'Let's take a break.'",
+  "explanation": "〜ましょう = let's: 'Let's take a break.' B agrees with そうしましょう (let's do that).",
   "source": "generated",
-  "is_mock": false
+  "is_mock": false,
+  "item_id": "G0019"
  },
  {
   "id": "N5_A-045",
@@ -879,7 +905,8 @@
   "answer_index": 0,
   "explanation": "で marks the tool: with chopsticks.",
   "source": "generated",
-  "is_mock": false
+  "is_mock": false,
+  "item_id": "U07-G1"
  },
  {
   "id": "N5_A-050",
@@ -897,7 +924,8 @@
   "answer_index": 0,
   "explanation": "あげます takes に for the receiver: 母に = to my mother.",
   "source": "generated",
-  "is_mock": false
+  "is_mock": false,
+  "item_id": "U07-G2"
  },
  {
   "id": "N5_A-051",
@@ -915,7 +943,8 @@
   "answer_index": 0,
   "explanation": "いいえ、まだです = No, not yet.",
   "source": "generated",
-  "is_mock": false
+  "is_mock": false,
+  "item_id": "U07-G3"
  },
  {
   "id": "N5_A-052",
@@ -933,7 +962,8 @@
   "answer_index": 0,
   "explanation": "もらいます marks the giver with に (or から).",
   "source": "generated",
-  "is_mock": false
+  "is_mock": false,
+  "item_id": "U07-G2"
  },
  {
   "id": "N5_A-053",
@@ -1023,7 +1053,8 @@
   "answer_index": 0,
   "explanation": "な-adjectives end in です without な: しずかです. Use な only before a noun.",
   "source": "generated",
-  "is_mock": false
+  "is_mock": false,
+  "item_id": "U08-G2"
  },
  {
   "id": "N5_A-058",
@@ -1041,7 +1072,8 @@
   "answer_index": 1,
   "explanation": "あまり is used with a negative: あまり寒くないです = not very cold.",
   "source": "generated",
-  "is_mock": false
+  "is_mock": false,
+  "item_id": "G0029"
  },
  {
   "id": "N5_A-059",
@@ -1059,7 +1091,8 @@
   "answer_index": 1,
   "explanation": "Before a noun a な-adjective needs な: きれいな町.",
   "source": "generated",
-  "is_mock": false
+  "is_mock": false,
+  "item_id": "U08-G2"
  },
  {
   "id": "N5_A-060",
@@ -1077,7 +1110,8 @@
   "answer_index": 0,
   "explanation": "い-adjectives go straight before です: おいしいです.",
   "source": "generated",
-  "is_mock": false
+  "is_mock": false,
+  "item_id": "U08-G1"
  },
  {
   "id": "N5_A-061",
@@ -1121,7 +1155,7 @@
   "unit": 8,
   "section": "vocabulary",
   "format": "context_vocab",
-  "stem": "この かばんは 小さいです。そして（　）です。",
+  "stem": "この かばんは 小さいです。そして（　）です。だから、りょこうに いいです。",
   "options": [
    "かるい",
    "おもい",
@@ -1129,9 +1163,10 @@
    "ひろい"
   ],
   "answer_index": 0,
-  "explanation": "Small and light go together naturally; おおきい contradicts 小さい.",
+  "explanation": "かるい = light. A small, light bag is good for trips. おもい (heavy) would not be, and おおきい contradicts 小さい.",
   "source": "generated",
-  "is_mock": false
+  "is_mock": false,
+  "item_id": "V0421"
  },
  {
   "id": "N5_A-064",
