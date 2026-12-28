@@ -1,0 +1,1154 @@
+[
+ {
+  "id": "N5_A-001",
+  "level": "N5",
+  "unit": 1,
+  "section": "kanji",
+  "format": "kanji_reading",
+  "stem": "わたしは【学生】です。",
+  "options": [
+   "がくせい",
+   "がっせい",
+   "がくせ",
+   "かくせい"
+  ],
+  "answer_index": 0,
+  "explanation": "学生 is read がくせい (student).",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-002",
+  "level": "N5",
+  "unit": 1,
+  "section": "kanji",
+  "format": "kanji_reading",
+  "stem": "あの人は【先生】ですか。",
+  "options": [
+   "せんせ",
+   "せんせい",
+   "さきせい",
+   "せんぜい"
+  ],
+  "answer_index": 1,
+  "explanation": "先生 is read せんせい (teacher). Note the long い sound.",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-003",
+  "level": "N5",
+  "unit": 1,
+  "section": "vocabulary",
+  "format": "context_vocab",
+  "stem": "わたしは インドの（　）です。",
+  "options": [
+   "かいしゃ",
+   "エンジニア",
+   "だいがく",
+   "びょういん"
+  ],
+  "answer_index": 1,
+  "explanation": "You state your job with 〜は〜です: 'I'm an engineer from India'. The others are places, not people.",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-004",
+  "level": "N5",
+  "unit": 1,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "田中さんは 先生です。わたし（　）先生です。",
+  "options": [
+   "は",
+   "も",
+   "の",
+   "か"
+  ],
+  "answer_index": 1,
+  "explanation": "も means 'also': 'I'm a teacher too'. は would just state it without 'too'.",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-005",
+  "level": "N5",
+  "unit": 1,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "これは わたし（　）ノートです。",
+  "options": [
+   "は",
+   "が",
+   "の",
+   "を"
+  ],
+  "answer_index": 2,
+  "explanation": "の links two nouns to show possession: わたしのノート = my notebook.",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-006",
+  "level": "N5",
+  "unit": 1,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "A「マリアさんは 学生ですか。」B「いいえ、学生（　）。」",
+  "options": [
+   "です",
+   "じゃありません",
+   "でした",
+   "ですか"
+  ],
+  "answer_index": 1,
+  "explanation": "いいえ needs the negative: 学生じゃありません = I'm not a student.",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-007",
+  "level": "N5",
+  "unit": 1,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "あなたは 日本人です（　）。",
+  "options": [
+   "か",
+   "ね",
+   "も",
+   "の"
+  ],
+  "answer_index": 0,
+  "explanation": "か at the end makes a question: 'Are you Japanese?'",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-008",
+  "level": "N5",
+  "unit": 1,
+  "section": "vocabulary",
+  "format": "paraphrase",
+  "stem": "「わたしは かいしゃいんです。」と だいたい おなじ いみの ぶんは どれですか。",
+  "options": [
+   "わたしは 会社で はたらいています。",
+   "わたしは 学校で べんきょうしています。",
+   "わたしは びょういんに います。",
+   "わたしは 会社へ 行きません。"
+  ],
+  "answer_index": 0,
+  "explanation": "かいしゃいん = company employee, so 'I work at a company' has the same meaning.",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-009",
+  "level": "N5",
+  "unit": 2,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "（　）本は わたしのです。",
+  "options": [
+   "これ",
+   "この",
+   "ここ",
+   "こちら"
+  ],
+  "answer_index": 1,
+  "explanation": "Before a noun use この (this + noun). これ stands alone: これはわたしの本です.",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-010",
+  "level": "N5",
+  "unit": 2,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "A「それは ボールペンですか、えんぴつですか。」B「（　）です。」",
+  "options": [
+   "はい",
+   "いいえ",
+   "ボールペン",
+   "そう"
+  ],
+  "answer_index": 2,
+  "explanation": "An 'A or B' question is answered with the choice itself, not はい/いいえ.",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-011",
+  "level": "N5",
+  "unit": 2,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "A「これは 田中さんの かさですか。」B「はい、（　）です。」",
+  "options": [
+   "そう",
+   "この",
+   "それ",
+   "あの"
+  ],
+  "answer_index": 0,
+  "explanation": "はい、そうです = Yes, that's right.",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-012",
+  "level": "N5",
+  "unit": 2,
+  "section": "kanji",
+  "format": "kanji_reading",
+  "stem": "この【本】は いくらですか。",
+  "options": [
+   "ぼん",
+   "ほん",
+   "もと",
+   "ぽん"
+  ],
+  "answer_index": 1,
+  "explanation": "本 alone (book) is read ほん.",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-013",
+  "level": "N5",
+  "unit": 2,
+  "section": "vocabulary",
+  "format": "context_vocab",
+  "stem": "A「これは（　）の くつですか。」B「わたしのです。」",
+  "options": [
+   "だれ",
+   "なん",
+   "どこ",
+   "いつ"
+  ],
+  "answer_index": 0,
+  "explanation": "だれの = whose. B answers わたしの (mine), so A asked whose shoes they are.",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-014",
+  "level": "N5",
+  "unit": 2,
+  "section": "kanji",
+  "format": "orthography",
+  "stem": "わたしの【くるま】は あれです。",
+  "options": [
+   "車",
+   "東",
+   "軍",
+   "事"
+  ],
+  "answer_index": 0,
+  "explanation": "くるま (car) is written 車.",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-015",
+  "level": "N5",
+  "unit": 2,
+  "section": "vocabulary",
+  "format": "context_vocab",
+  "stem": "A「これは なんですか。」B「（　）です。」",
+  "options": [
+   "はい",
+   "じしょ",
+   "わたし",
+   "そう"
+  ],
+  "answer_index": 1,
+  "explanation": "なん asks 'what', so the answer names a thing: じしょ (dictionary).",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-016",
+  "level": "N5",
+  "unit": 2,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "あれは（　）の かばんですか。",
+  "options": [
+   "だれ",
+   "なに",
+   "どれ",
+   "どの"
+  ],
+  "answer_index": 0,
+  "explanation": "だれのかばん = whose bag. なに cannot take の to mean 'whose'.",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-017",
+  "level": "N5",
+  "unit": 3,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "A「トイレは（　）ですか。」B「あそこです。」",
+  "options": [
+   "どこ",
+   "なん",
+   "だれ",
+   "いくら"
+  ],
+  "answer_index": 0,
+  "explanation": "どこ asks where; the answer あそこ (over there) is a place.",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-018",
+  "level": "N5",
+  "unit": 3,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "A「この とけいは（　）ですか。」B「三千円です。」",
+  "options": [
+   "いつ",
+   "いくら",
+   "どこ",
+   "なん"
+  ],
+  "answer_index": 1,
+  "explanation": "いくら asks the price.",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-019",
+  "level": "N5",
+  "unit": 3,
+  "section": "kanji",
+  "format": "kanji_reading",
+  "stem": "これは【千】円です。",
+  "options": [
+   "せん",
+   "ぜん",
+   "ち",
+   "まん"
+  ],
+  "answer_index": 0,
+  "explanation": "千 on its own is せん (thousand). It becomes ぜん in 三千 (さんぜん).",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-020",
+  "level": "N5",
+  "unit": 3,
+  "section": "kanji",
+  "format": "kanji_reading",
+  "stem": "【三百】円ください。",
+  "options": [
+   "さんひゃく",
+   "さんびゃく",
+   "さんぴゃく",
+   "みひゃく"
+  ],
+  "answer_index": 1,
+  "explanation": "三百 has a sound change: さんびゃく.",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-021",
+  "level": "N5",
+  "unit": 3,
+  "section": "vocabulary",
+  "format": "context_vocab",
+  "stem": "うけつけは（　）です。こちらへ どうぞ。",
+  "options": [
+   "こちら",
+   "あちら",
+   "どちら",
+   "そちら"
+  ],
+  "answer_index": 0,
+  "explanation": "'This way, please' (こちらへどうぞ) shows reception is here: こちら.",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-022",
+  "level": "N5",
+  "unit": 3,
+  "section": "kanji",
+  "format": "orthography",
+  "stem": "【えき】は どこですか。",
+  "options": [
+   "駅",
+   "馬",
+   "験",
+   "訳"
+  ],
+  "answer_index": 0,
+  "explanation": "えき (station) is written 駅.",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-023",
+  "level": "N5",
+  "unit": 3,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "かいだんは（　）ですか。—エレベーターの となりです。",
+  "options": [
+   "どれ",
+   "どちら",
+   "だれ",
+   "どなた"
+  ],
+  "answer_index": 1,
+  "explanation": "どちら is the polite way to ask where/which way. どれ asks 'which one' of things.",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-024",
+  "level": "N5",
+  "unit": 3,
+  "section": "vocabulary",
+  "format": "context_vocab",
+  "stem": "くつ売り場は 地下（　）です。",
+  "options": [
+   "かい",
+   "ばん",
+   "まい",
+   "にん"
+  ],
+  "answer_index": 0,
+  "explanation": "〜かい (階) counts floors: 地下一階 = first basement floor.",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-025",
+  "level": "N5",
+  "unit": 4,
+  "section": "kanji",
+  "format": "kanji_reading",
+  "stem": "まいあさ 六時に【起きます】。",
+  "options": [
+   "おきます",
+   "いきます",
+   "ききます",
+   "あきます"
+  ],
+  "answer_index": 0,
+  "explanation": "起きます = おきます (get up).",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-026",
+  "level": "N5",
+  "unit": 4,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "わたしは 毎晩 十一時（　）寝ます。",
+  "options": [
+   "に",
+   "で",
+   "を",
+   "が"
+  ],
+  "answer_index": 0,
+  "explanation": "A specific clock time takes に: 十一時に寝ます.",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-027",
+  "level": "N5",
+  "unit": 4,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "ぎんこうは 九時（　）三時までです。",
+  "options": [
+   "まで",
+   "から",
+   "に",
+   "へ"
+  ],
+  "answer_index": 1,
+  "explanation": "から〜まで = from ~ to ~.",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-028",
+  "level": "N5",
+  "unit": 4,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "きのうは はたらき（　）。",
+  "options": [
+   "ます",
+   "ません",
+   "ませんでした",
+   "ましょう"
+  ],
+  "answer_index": 2,
+  "explanation": "きのう (yesterday) needs past tense; negative past is 〜ませんでした.",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-029",
+  "level": "N5",
+  "unit": 4,
+  "section": "kanji",
+  "format": "kanji_reading",
+  "stem": "いま【何時】ですか。",
+  "options": [
+   "なにじ",
+   "なんじ",
+   "なんとき",
+   "いくじ"
+  ],
+  "answer_index": 1,
+  "explanation": "何時 = なんじ (what time).",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-030",
+  "level": "N5",
+  "unit": 4,
+  "section": "vocabulary",
+  "format": "context_vocab",
+  "stem": "（　）は 何曜日ですか。—木曜日です。",
+  "options": [
+   "あした",
+   "まいにち",
+   "いま",
+   "ごぜん"
+  ],
+  "answer_index": 0,
+  "explanation": "あした (tomorrow) can be a day of the week; いま asks the time, not the day.",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-031",
+  "level": "N5",
+  "unit": 4,
+  "section": "kanji",
+  "format": "orthography",
+  "stem": "【やすみ】は 日曜日です。",
+  "options": [
+   "体み",
+   "休み",
+   "木み",
+   "本み"
+  ],
+  "answer_index": 1,
+  "explanation": "やすみ (day off) is written 休み — a person (亻) resting by a tree (木).",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-032",
+  "level": "N5",
+  "unit": 4,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "毎日 何時（　）何時まで はたらきますか。",
+  "options": [
+   "に",
+   "から",
+   "まで",
+   "で"
+  ],
+  "answer_index": 1,
+  "explanation": "Pair 何時から with 何時まで: from what time to what time.",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-033",
+  "level": "N5",
+  "unit": 5,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "らいげつ 日本（　）行きます。",
+  "options": [
+   "へ",
+   "を",
+   "で",
+   "が"
+  ],
+  "answer_index": 0,
+  "explanation": "へ (or に) marks the destination of 行きます.",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-034",
+  "level": "N5",
+  "unit": 5,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "でんしゃ（　）会社へ 行きます。",
+  "options": [
+   "に",
+   "で",
+   "を",
+   "と"
+  ],
+  "answer_index": 1,
+  "explanation": "で marks the means of transport: でんしゃで = by train.",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-035",
+  "level": "N5",
+  "unit": 5,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "ともだち（　）えいがを 見ました。",
+  "options": [
+   "と",
+   "に",
+   "で",
+   "へ"
+  ],
+  "answer_index": 0,
+  "explanation": "と marks the person you do something with.",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-036",
+  "level": "N5",
+  "unit": 5,
+  "section": "kanji",
+  "format": "kanji_reading",
+  "stem": "きのう うちへ【帰りました】。",
+  "options": [
+   "かえりました",
+   "かいりました",
+   "きりました",
+   "もどりました"
+  ],
+  "answer_index": 0,
+  "explanation": "帰ります = かえります (return home).",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-037",
+  "level": "N5",
+  "unit": 5,
+  "section": "kanji",
+  "format": "kanji_reading",
+  "stem": "【来年】 日本へ 行きます。",
+  "options": [
+   "らいねん",
+   "くるねん",
+   "らいとし",
+   "きねん"
+  ],
+  "answer_index": 0,
+  "explanation": "来年 = らいねん (next year).",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-038",
+  "level": "N5",
+  "unit": 5,
+  "section": "vocabulary",
+  "format": "context_vocab",
+  "stem": "A「（　）国へ かえりますか。」B「八月に かえります。」",
+  "options": [
+   "どこ",
+   "いつ",
+   "なに",
+   "だれ"
+  ],
+  "answer_index": 1,
+  "explanation": "The answer gives a time (八月), so the question is いつ (when).",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-039",
+  "level": "N5",
+  "unit": 5,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "ひとり（　）京都へ 行きました。",
+  "options": [
+   "と",
+   "で",
+   "に",
+   "を"
+  ],
+  "answer_index": 1,
+  "explanation": "ひとりで = by oneself / alone. Use で, not と.",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-040",
+  "level": "N5",
+  "unit": 5,
+  "section": "kanji",
+  "format": "orthography",
+  "stem": "あした【がっこう】へ 行きます。",
+  "options": [
+   "学校",
+   "学交",
+   "字校",
+   "学枚"
+  ],
+  "answer_index": 0,
+  "explanation": "がっこう (school) is written 学校.",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-041",
+  "level": "N5",
+  "unit": 6,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "まいあさ パン（　）食べます。",
+  "options": [
+   "を",
+   "に",
+   "で",
+   "が"
+  ],
+  "answer_index": 0,
+  "explanation": "を marks the object of 食べます.",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-042",
+  "level": "N5",
+  "unit": 6,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "としょかん（　）本を 読みます。",
+  "options": [
+   "に",
+   "で",
+   "を",
+   "へ"
+  ],
+  "answer_index": 1,
+  "explanation": "で marks where an action happens.",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-043",
+  "level": "N5",
+  "unit": 6,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "A「いっしょに ひるごはんを 食べ（　）。」B「ええ、食べましょう。」",
+  "options": [
+   "ます",
+   "ませんか",
+   "ました",
+   "ません"
+  ],
+  "answer_index": 1,
+  "explanation": "〜ませんか is an invitation: 'Won't you eat with me?'",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-044",
+  "level": "N5",
+  "unit": 6,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "つかれましたね。ちょっと 休み（　）。",
+  "options": [
+   "ましょう",
+   "ませんか",
+   "ました",
+   "ません"
+  ],
+  "answer_index": 0,
+  "explanation": "〜ましょう = let's: 'Let's take a break.'",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-045",
+  "level": "N5",
+  "unit": 6,
+  "section": "kanji",
+  "format": "kanji_reading",
+  "stem": "まいばん【音楽】を ききます。",
+  "options": [
+   "おんがく",
+   "おとがく",
+   "おんらく",
+   "いんがく"
+  ],
+  "answer_index": 0,
+  "explanation": "音楽 = おんがく (music).",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-046",
+  "level": "N5",
+  "unit": 6,
+  "section": "kanji",
+  "format": "kanji_reading",
+  "stem": "コーヒーを【飲みます】。",
+  "options": [
+   "のみます",
+   "よみます",
+   "やすみます",
+   "すみます"
+  ],
+  "answer_index": 0,
+  "explanation": "飲みます = のみます (drink).",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-047",
+  "level": "N5",
+  "unit": 6,
+  "section": "vocabulary",
+  "format": "context_vocab",
+  "stem": "あした デパートで くつを（　）。",
+  "options": [
+   "かいます",
+   "かきます",
+   "ききます",
+   "のみます"
+  ],
+  "answer_index": 0,
+  "explanation": "You buy (かいます) shoes at a department store.",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-048",
+  "level": "N5",
+  "unit": 6,
+  "section": "kanji",
+  "format": "orthography",
+  "stem": "しんぶんを【よみます】。",
+  "options": [
+   "読みます",
+   "話みます",
+   "語みます",
+   "説みます"
+  ],
+  "answer_index": 0,
+  "explanation": "よみます (read) is 読みます.",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-049",
+  "level": "N5",
+  "unit": 7,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "はし（　）ごはんを 食べます。",
+  "options": [
+   "で",
+   "に",
+   "を",
+   "と"
+  ],
+  "answer_index": 0,
+  "explanation": "で marks the tool: with chopsticks.",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-050",
+  "level": "N5",
+  "unit": 7,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "わたしは 母（　）花を あげました。",
+  "options": [
+   "に",
+   "が",
+   "で",
+   "を"
+  ],
+  "answer_index": 0,
+  "explanation": "あげます takes に for the receiver: 母に = to my mother.",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-051",
+  "level": "N5",
+  "unit": 7,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "A「もう レポートを 書きましたか。」B「いいえ、（　）です。」",
+  "options": [
+   "まだ",
+   "もう",
+   "よく",
+   "すこし"
+  ],
+  "answer_index": 0,
+  "explanation": "いいえ、まだです = No, not yet.",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-052",
+  "level": "N5",
+  "unit": 7,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "わたしは 友だち（　）本を もらいました。",
+  "options": [
+   "に",
+   "を",
+   "へ",
+   "で"
+  ],
+  "answer_index": 0,
+  "explanation": "もらいます marks the giver with に (or から).",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-053",
+  "level": "N5",
+  "unit": 7,
+  "section": "kanji",
+  "format": "kanji_reading",
+  "stem": "【手紙】を 書きます。",
+  "options": [
+   "てがみ",
+   "てかみ",
+   "しゅし",
+   "てし"
+  ],
+  "answer_index": 0,
+  "explanation": "手紙 = てがみ (letter). The か becomes が.",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-054",
+  "level": "N5",
+  "unit": 7,
+  "section": "vocabulary",
+  "format": "context_vocab",
+  "stem": "日本語で「Thank you」は（　）ですか。",
+  "options": [
+   "なに",
+   "なん",
+   "どれ",
+   "どう"
+  ],
+  "answer_index": 1,
+  "explanation": "Before で/です/の, なに becomes なん: なんですか.",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-055",
+  "level": "N5",
+  "unit": 7,
+  "section": "vocabulary",
+  "format": "context_vocab",
+  "stem": "はさみで かみを（　）。",
+  "options": [
+   "きります",
+   "かします",
+   "かけます",
+   "おしえます"
+  ],
+  "answer_index": 0,
+  "explanation": "You cut (きります) paper with scissors.",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-056",
+  "level": "N5",
+  "unit": 7,
+  "section": "kanji",
+  "format": "orthography",
+  "stem": "父に ネクタイを【かりました】。",
+  "options": [
+   "借りました",
+   "貸りました",
+   "買りました",
+   "代りました"
+  ],
+  "answer_index": 0,
+  "explanation": "かります (borrow) is 借ります. 貸します is 'lend'.",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-057",
+  "level": "N5",
+  "unit": 8,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "この へやは（　）です。",
+  "options": [
+   "しずか",
+   "しずかな",
+   "しずかい",
+   "しずかく"
+  ],
+  "answer_index": 0,
+  "explanation": "な-adjectives end in です without な: しずかです. Use な only before a noun.",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-058",
+  "level": "N5",
+  "unit": 8,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "きょうは あまり（　）。",
+  "options": [
+   "さむいです",
+   "さむくないです",
+   "さむかったです",
+   "さむいでした"
+  ],
+  "answer_index": 1,
+  "explanation": "あまり is used with a negative: あまり寒くないです = not very cold.",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-059",
+  "level": "N5",
+  "unit": 8,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "ここは（　）町ですね。",
+  "options": [
+   "きれい",
+   "きれいな",
+   "きれいの",
+   "きれいい"
+  ],
+  "answer_index": 1,
+  "explanation": "Before a noun a な-adjective needs な: きれいな町.",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-060",
+  "level": "N5",
+  "unit": 8,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "A「日本の 食べ物は どうですか。」B「（　）です。」",
+  "options": [
+   "おいしい",
+   "おいしいな",
+   "おいしくて",
+   "おいしく"
+  ],
+  "answer_index": 0,
+  "explanation": "い-adjectives go straight before です: おいしいです.",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-061",
+  "level": "N5",
+  "unit": 8,
+  "section": "kanji",
+  "format": "kanji_reading",
+  "stem": "この 本は【高い】です。",
+  "options": [
+   "たかい",
+   "やすい",
+   "ひくい",
+   "ながい"
+  ],
+  "answer_index": 0,
+  "explanation": "高い = たかい (expensive / tall).",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-062",
+  "level": "N5",
+  "unit": 8,
+  "section": "kanji",
+  "format": "kanji_reading",
+  "stem": "わたしの へやは【新しい】です。",
+  "options": [
+   "あたらしい",
+   "あらたしい",
+   "しんしい",
+   "あたらい"
+  ],
+  "answer_index": 0,
+  "explanation": "新しい = あたらしい (new).",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-063",
+  "level": "N5",
+  "unit": 8,
+  "section": "vocabulary",
+  "format": "context_vocab",
+  "stem": "この かばんは 小さいです。そして（　）です。",
+  "options": [
+   "かるい",
+   "おもい",
+   "おおきい",
+   "ひろい"
+  ],
+  "answer_index": 0,
+  "explanation": "Small and light go together naturally; おおきい contradicts 小さい.",
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_A-064",
+  "level": "N5",
+  "unit": 8,
+  "section": "vocabulary",
+  "format": "paraphrase",
+  "stem": "「この もんだいは やさしいです。」と おなじ いみは？",
+  "options": [
+   "この もんだいは むずかしくないです。",
+   "この もんだいは たかいです。",
+   "この もんだいは ながくないです。",
+   "この もんだいは おもしろくないです。"
+  ],
+  "answer_index": 0,
+  "explanation": "やさしい (easy) = むずかしくない (not difficult).",
+  "source": "generated",
+  "is_mock": false
+ }
+]
