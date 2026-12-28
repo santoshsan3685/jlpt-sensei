@@ -57,6 +57,6 @@ jobs:
           done
       - name: Make sure no private material or secrets are committed
         run: |
-          if git ls-files | grep -E '^data/private/|\.pdf$|(^|/)\.env$'; then
+          if git ls-files | grep -vE '(^|/)\.env\.example$' | grep -E '^data/private/|\.pdf$|(^|/)\.env(\..+)?$'; then
             echo "Private material or secrets committed"; exit 1
           fi

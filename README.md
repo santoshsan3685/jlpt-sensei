@@ -21,7 +21,17 @@ This repo is developed with Claude Code. The `.claude/` folder contains the proj
 subagents and hooks; `.github/workflows/` runs CI, evals, PR review and the content factory.
 
 ## Run locally
-Coming on Day 1 — see [docs/CLAUDE_CODE_PROMPTS.md](docs/CLAUDE_CODE_PROMPTS.md).
+Needs Docker, [uv](https://docs.astral.sh/uv/) and Node 22.
+
+```
+docker compose up -d db
+cd backend && uv sync && uv run alembic upgrade head
+uv run python -m ingest.run --skip-embeddings   # no API keys needed
+uv run uvicorn app.main:app --reload            # http://localhost:8000
+cd ../frontend && npm ci && npm run dev         # http://localhost:3000, in a second terminal
+```
+
+Practice works without any API key. To deploy, see [docs/DEPLOY.md](docs/DEPLOY.md).
 
 ## Content & licences
 Questions are original or derived from open datasets (see [data/open/LICENSES.md](data/open/LICENSES.md)).
