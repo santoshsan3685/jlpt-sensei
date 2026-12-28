@@ -1,6 +1,8 @@
 # JLPT Sensei AI — Plan (v1: JLPT N5 + N4, RAG-based)
 
-_Last updated: 2026-12-24. Target launch: 2026-12-31._
+_Last updated: 2026-12-24. No fixed launch date; the dates in §8 are historical._
+
+_Working order, substeps and tests: [STEP_BY_STEP.md](STEP_BY_STEP.md)._
 
 ## 1. What v1 is
 A free, open-source, mobile-first web app that **teaches JLPT N5 and N4 by asking questions**, with a
@@ -85,8 +87,8 @@ JLPT word lists, JMdict/EDRDG, kanji-data, Tatoeba). No textbook text, no employ
 | Role | Model | Used for |
 |---|---|---|
 | Tutor | Haiku 5.5 (`claude-haiku-5-5`) | Live chat and "Explain more" |
-| Generation | Sonnet 5.5 (`claude-sonnet-5-5`) | Questions and explanations (offline) |
-| Checker | Opus 5.5 (`claude-opus-5-5`) | Blind-solving questions, answer-key check (offline) |
+| Generation | Sonnet 5.6 (`claude-sonnet-5-6`) | Questions and explanations (offline) |
+| Checker | Opus 5.6 (`claude-opus-5-6`) | Blind-solving questions, answer-key check (offline) |
 
 **Claude API features (v1)**
 - **Search-result blocks + citations** (tutor): each retrieved chunk is sent as a `search_result`
@@ -97,7 +99,7 @@ JLPT word lists, JMdict/EDRDG, kanji-data, Tatoeba). No textbook text, no employ
 - **Adaptive thinking + effort:** effort set explicitly per route: low for the tutor, higher for the
   checker, tuned against the evals.
 - **Batch API:** all bulk generation and checking.
-- **Advisor tool (stretch, beta):** Sonnet 5.5 generates and consults Opus 5.5 on hard items.
+- **Advisor tool (stretch, beta):** Sonnet 5.6 generates and consults Opus 5.6 on hard items.
 
 **Retrieval**
 - **Embeddings:** `voyage-context-4` contextualized chunk embeddings for the knowledge base, Voyage 4
