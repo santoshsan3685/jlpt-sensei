@@ -21,7 +21,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "cd \"$CLAUDE_PROJECT_DIR\" && (test -d backend && cd backend && uv run ruff format . -q && uv run ruff check . --fix -q || true)"
+            "command": "cd \"$CLAUDE_PROJECT_DIR/backend\" 2>/dev/null && test -f pyproject.toml || exit 0; uv run ruff format . -q; out=$(uv run ruff check . --fix -q 2>&1) || { echo \"ruff check found errors after --fix:\" >&2; echo \"$out\" >&2; exit 2; }"
           }
         ]
       }
