@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 
 import { LoadingNote } from "@/components/loading-note";
@@ -27,7 +28,16 @@ async function saveAnswer(questionId: string, selectedIndex: number): Promise<vo
   }
 }
 
+/**
+ * Next.js keeps visited pages alive in the background, state included. The key gives every visit
+ * from a link a new round, while the browser's back and forward buttons return to the same one.
+ */
 export function PracticeSession({ unit }: { unit: number }) {
+  const { bfcacheId } = useRouter();
+  return <PracticeRound key={bfcacheId} unit={unit} />;
+}
+
+function PracticeRound({ unit }: { unit: number }) {
   const [round, setRound] = useState(0);
   const [questions, setQuestions] = useState<PracticeQuestion[] | null>(null);
   const [failed, setFailed] = useState(false);
@@ -37,6 +47,7 @@ export function PracticeSession({ unit }: { unit: number }) {
   const [unsaved, setUnsaved] = useState(false);
 
   useEffect(() => {
+    if (questions) return; // runs again when a kept page is shown: don't replace a round in progress
     const controller = new AbortController();
     getPracticeQuestions(unit, controller.signal)
       .then(setQuestions)
@@ -44,7 +55,7 @@ export function PracticeSession({ unit }: { unit: number }) {
         if (!controller.signal.aborted) setFailed(true);
       });
     return () => controller.abort();
-  }, [unit, round]);
+  }, [unit, round, questions]);
 
   function restart() {
     setQuestions(null);
