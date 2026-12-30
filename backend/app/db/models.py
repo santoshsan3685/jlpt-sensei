@@ -6,7 +6,18 @@ from typing import Any
 from uuid import UUID
 
 from pgvector.sqlalchemy import Vector
-from sqlalchemy import CheckConstraint, DateTime, ForeignKey, Index, Numeric, Text, func, text
+from sqlalchemy import (
+    CheckConstraint,
+    ColumnElement,
+    DateTime,
+    ForeignKey,
+    Index,
+    Numeric,
+    Text,
+    and_,
+    func,
+    text,
+)
 from sqlalchemy.dialects.postgresql import ARRAY, JSONB, TSVECTOR
 from sqlalchemy.dialects.postgresql import UUID as PgUUID
 from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column
@@ -77,6 +88,13 @@ class Question(Base):
     extra_example: Mapped[dict[str, Any] | None]
     source: Mapped[str | None]
     is_mock: Mapped[bool] = mapped_column(server_default=text("false"))
+    # Taken out of the content files. Kept because past answers refer to it, but never served.
+    retired: Mapped[bool] = mapped_column(server_default=text("false"))
+
+    @classmethod
+    def in_practice(cls) -> ColumnElement[bool]:
+        """The one rule for which questions practice may show or count."""
+        return and_(cls.is_mock.is_(False), cls.retired.is_(False))
 
 
 class Source(Base):

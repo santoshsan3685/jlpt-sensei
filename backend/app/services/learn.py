@@ -6,7 +6,7 @@ from app.schemas.learn import GrammarPoint, Level, UnitDetail, UnitSummary
 
 _question_count = (
     select(func.count())
-    .where(Question.unit == Unit.unit, Question.is_mock.is_(False))
+    .where(Question.unit == Unit.unit, Question.in_practice())
     .correlate(Unit)
     .scalar_subquery()
 )

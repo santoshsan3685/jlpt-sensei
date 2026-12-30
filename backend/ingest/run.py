@@ -42,7 +42,7 @@ def main(argv: list[str] | None = None) -> int:
 
     chunks = build_chunks(content)
     with Session(get_engine()) as session:
-        orphans = store_content(session, content, chunks)
+        removed = store_content(session, content, chunks)
         by_type = ", ".join(
             f"{n} {t}" for t, n in sorted(Counter(c["type"] for c in chunks).items())
         )
@@ -51,8 +51,10 @@ def main(argv: list[str] | None = None) -> int:
         print(f"items       {len(content.items)}")
         print(f"questions   {len(content.questions)} ({mock} mock)")
         print(f"chunks      {len(chunks)} ({by_type})")
-        if orphans:
-            print(f"warning: in the database but not in the files: {', '.join(orphans)}")
+        if removed.questions:
+            print(f"retired     {', '.join(removed.questions)} (no longer in the files)")
+        if removed.grammar:
+            print(f"unlinked    {', '.join(removed.grammar)} (no longer in the files)")
         if args.skip_embeddings:
             print("embeddings  skipped")
         else:

@@ -5,34 +5,32 @@ Current state, for a new session, account or tool. Update it at the end of every
 _Last updated: 2026-12-30_
 
 ## Where we are
-Branches are stacked. Nothing is merged, no PR is open and nothing is deployed. CI has not run on them.
+`development` has everything built so far: scaffold, schema, ingestion, practice and the plan. `main`
+still has only the starter files. Nothing is deployed.
 
-| Order | Branch | Contains |
-|---|---|---|
-| 1 | `chore/ai-native-stack` | Plan, curriculum, 50 units, 64 questions |
-| 2 | `feat/scaffold` | FastAPI, Next.js, `/health`, Dockerfile, `render.yaml` |
-| 3 | `feat/schema` | Tables, pgvector, row-level security |
-| 4 | `feat/ingestion` | `python -m ingest.run` |
-| 5 | `feat/practice-ui` | `/learn`, `/learn/[unit]`, `/practice` |
-| 6 | `docs/step-by-step-plan` | These documents |
+Work flow: a small branch from `development`, a PR with CI and a Claude review, then a merge commit.
+The owner does all git work. Before `main`: finish the fixes below, then Step 4 (deploy).
 
-Checked locally: 78 backend tests pass, frontend lint and build pass, and a full practice round works
+Checked locally: 85 backend tests pass, frontend lint and build pass, and a full practice round works
 in Chrome at phone width. Real Voyage embeddings have never been run.
 
 **Next:** substep 1.1 in `docs/STEP_BY_STEP.md`.
 
 ## Known problems
 - Only units 1-8 have questions (64 of about 1,200 planned). Data gaps are listed in Step 3.
-- Unit examples that resembled textbook sentences were rewritten on 2026-12-30. They still need a
-  check against the book by the owner; the old versions remain in git history.
-- Two dataset licences in `data/open/LICENSES.md` still say "Check licence".
-- Removing a question from the files doesn't remove it from the database; ingestion only warns.
+- The tanos.co.uk licence is unconfirmed and original content has no licence yet
+  (`data/open/LICENSES.md`).
+- Secret checks miss files like `prod.env` (hook and CI).
+- Browser tests are not in the repo, so CI doesn't run them.
 - The per-client rate limit may be bypassed with a faked address. Check on Render (substep 4.7).
 - `evals.yml` and `content-factory.yml` call `backend/evals` and `backend/factory`, which don't exist
   yet, so those workflows fail if they run.
 - `CLAUDE.md` mentions `/verify`, but the repo has no such skill.
 
 ## Decisions already made
+- Questions removed from the files are retired, not deleted, so past answers stay valid. Ingestion
+  refuses to run when it finds no question files.
+- Unit examples were rewritten as original sentences; book check done by the owner (2026-12-30).
 - The `workplace-general` rows are general vocabulary, not company material (owner, 2026-12-30).
 - Practice never calls an LLM. The answer is sent with the question, so feedback is instant.
 - Options are shuffled when shown, because the first stored option is right too often.
@@ -42,8 +40,8 @@ in Chrome at phone width. Real Voyage embeddings have never been run.
 - No vector index yet: at about 900 chunks an exact scan is fine.
 
 ## Start on a new account or tool
-1. Clone the repo, check out the last branch in the table, and follow "Run locally" in `README.md`.
-2. Run `cd backend && uv run pytest -q`. Expect 78 passed before changing anything.
+1. Clone the repo, check out `development`, and follow "Run locally" in `README.md`.
+2. Run `cd backend && uv run pytest -q`. Expect 85 passed before changing anything.
 3. First message: *"Read AGENTS.md and docs/HANDOFF.md, then start the next substep."*
 
 Not in the repo, so set these up again: API keys, GitHub login, MCP tokens, personal `~/.claude` rules
