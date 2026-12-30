@@ -140,6 +140,9 @@ def load_content(data_dir: Path) -> Content:
         questions += _read(path, QuestionIn)
 
     errors: list[str] = []
+    if not questions:
+        # Questions missing from the files are retired, so a wrong folder must not retire them all.
+        errors.append(f"no questions found in {data_dir / 'questions'}")
     for label, ids in (
         ("unit", [u.unit for u in units]),
         ("curriculum id", [c.id for c in curriculum]),

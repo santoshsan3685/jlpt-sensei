@@ -24,7 +24,7 @@ def _shuffled(options: list[str]) -> list[Option]:
 def pick_questions(session: Session, unit: int, limit: int) -> list[PracticeQuestion]:
     rows = session.scalars(
         select(Question)
-        .where(Question.unit == unit, Question.is_mock.is_(False))
+        .where(Question.unit == unit, Question.in_practice())
         .order_by(func.random())
         .limit(limit)
     )
@@ -48,6 +48,7 @@ def record_attempt(session: Session, device_id: UUID, attempt: AttemptIn) -> boo
     question = session.scalar(
         select(Question).where(Question.id == attempt.question_id, Question.is_mock.is_(False))
     )
+    # A question retired while someone was answering it is still accepted: they saw it.
     if question is None:
         return None
     is_correct = attempt.selected_index == question.answer_index
@@ -96,7 +97,7 @@ def unit_progress(session: Session, device_id: UUID) -> list[UnitProgress]:
             func.count(distinct(Question.id)).filter(Attempt.is_correct).label("correct"),
         )
         .join(Attempt, Attempt.question_id == Question.id)
-        .where(Attempt.device_id == device_id, Question.is_mock.is_(False))
+        .where(Attempt.device_id == device_id, Question.in_practice())
         .group_by(Question.unit)
         .order_by(Question.unit)
     ).mappings()

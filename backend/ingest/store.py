@@ -1,6 +1,7 @@
 """Write content to Postgres. Every write is an upsert by id, so re-running is safe."""
 
 from collections.abc import Callable
+from dataclasses import dataclass
 from typing import Any
 
 from sqlalchemy import case, cast, delete, func, or_, select, update
@@ -26,13 +27,41 @@ def _upsert(session: Session, model: type[Base], rows: list[dict[str, Any]], **e
         session.execute(stmt.on_conflict_do_update(index_elements=key, set_=changes))
 
 
-def store_content(session: Session, content: Content, chunks: list[dict[str, Any]]) -> list[str]:
-    """Upsert everything. Returns ids of questions in the database but no longer in the files."""
+@dataclass
+class Removed:
+    """Ids that went live earlier and that this run took away from learners."""
+
+    questions: list[str]
+    grammar: list[str]
+
+
+def _remove_missing(session: Session, content: Content) -> Removed:
+    """Stop showing content that left the files. Rows stay, because past answers refer to them."""
+    questions = session.scalars(
+        update(Question)
+        .where(Question.id.not_in([q["id"] for q in content.questions]), ~Question.retired)
+        .values(retired=True)
+        .returning(Question.id)
+    )
+    grammar = session.scalars(
+        update(CurriculumItem)
+        .where(
+            CurriculumItem.id.not_in([i["id"] for i in content.items]),
+            CurriculumItem.unit.is_not(None),
+        )
+        .values(unit=None, unit_position=None)
+        .returning(CurriculumItem.id)
+    )
+    return Removed(sorted(questions), sorted(grammar))
+
+
+def store_content(session: Session, content: Content, chunks: list[dict[str, Any]]) -> Removed:
+    """Make the database match the files, and report what learners will no longer see."""
     _upsert(session, Unit, content.units)
     _upsert(session, CurriculumItem, content.items)
     _upsert(session, Source, SOURCES)
-    if content.questions:
-        _upsert(session, Question, content.questions)
+    _upsert(session, Question, [q | {"retired": False} for q in content.questions])
+    removed = _remove_missing(session, content)
 
     # array_to_tsvector stores Sudachi's tokens as they are; to_tsvector would re-parse them.
     rows = [c | {"tokens": func.array_to_tsvector(cast(c["tokens"], ARRAY(TEXT)))} for c in chunks]
@@ -56,8 +85,7 @@ def store_content(session: Session, content: Content, chunks: list[dict[str, Any
         )
     )
     session.commit()
-    in_files = {q["id"] for q in content.questions}
-    return sorted(set(session.scalars(select(Question.id))) - in_files)
+    return removed
 
 
 def embed_missing(session: Session, embedder: Embedder) -> tuple[int, int]:

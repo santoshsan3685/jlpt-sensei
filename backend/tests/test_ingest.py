@@ -107,10 +107,11 @@ def test_all_content_problems_are_reported_together(data_dir):
 def test_rerun_updates_rows_without_duplicating(session, data_dir):
     ingest(session, data_dir)
     write(data_dir, "questions/a.questions.json", [QUESTION | {"explanation": "A new reason."}])
-    orphans = ingest(session, data_dir)
+    removed = ingest(session, data_dir)
     assert session.get(Question, "Q1").explanation == "A new reason."
     assert session.scalar(select(func.count()).select_from(Question)) == 2
-    assert orphans == ["Q2"]
+    assert removed.questions == ["Q2"]
+    assert ingest(session, data_dir).questions == []  # reported once, not on every run
 
 
 def test_new_question_files_are_picked_up(session, data_dir):
