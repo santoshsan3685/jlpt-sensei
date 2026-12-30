@@ -22,6 +22,10 @@ Do these in order. Use personal accounts only. Never paste keys into the repo, i
    (`http://localhost:3000` for now).
 3. Deploy, then check `https://<your-service>.onrender.com/health` returns `{"status":"ok",...}`.
 
+Before sharing the URL, check in the Render logs that requests show real client addresses. The
+per-client rate limit trusts the proxy's `X-Forwarded-For` header, which callers may be able to
+fake; if so, switch it to the header Render sets itself.
+
 The free instance sleeps when idle, so the first request after a break is slow.
 
 ## 3. Vercel (frontend)
