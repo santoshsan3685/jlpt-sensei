@@ -2,12 +2,20 @@ name: CI
 
 on:
   push:
-    branches: [main]
+    branches: [main, development]
   pull_request:
 
 jobs:
   backend:
     runs-on: ubuntu-latest
+    services:
+      db:
+        image: pgvector/pgvector:pg17
+        env:
+          POSTGRES_PASSWORD: postgres
+        ports: ["54329:5432"]
+        options: >-
+          --health-cmd "pg_isready -U postgres" --health-interval 2s --health-retries 20
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v5
@@ -49,6 +57,5 @@ jobs:
           done
       - name: Make sure no private material or secrets are committed
         run: |
-          if git ls-files | grep -E '^data/private/|\.pdf$|(^|/)\.env$'; then
-            echo "Private material or secrets committed"; exit 1
-          fi
+          python3 .claude/hooks/test_protect_paths.py
+          git ls-files | python3 .claude/hooks/protect_paths.py --check-paths

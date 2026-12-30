@@ -42,9 +42,15 @@ No listening/speech in v1.
   (except the user's own BYOK key, kept in browser storage only).
 - Small PRs. Conventional commits (`feat:`, `fix:`, `chore:`, `docs:`).
 
-## Workflow
-- Use plan mode for anything touching more than 2 files.
-- Use the `test-writer` subagent after adding endpoints; `security-reviewer` before merging
-  anything touching auth, BYOK or rate limits; `jlpt-content-checker` on generated content.
-- Use `/verify` to confirm a change actually works before saying it's done.
+## AI-native workflow
+- **Plan:** use plan mode for anything touching more than 2 files.
+- **Verify:** run `/verify` after every feature, before saying it's done.
+- **Review:** run `/code-review` before every PR.
+- **Subagents:** `test-writer` after adding endpoints; `security-reviewer` before merging anything
+  touching auth, BYOK, rate limits/budget or RLS; `jlpt-content-checker` on generated content.
+- **MCP servers** (`.mcp.json`): Supabase for inspecting the DB (read-only; schema changes go through
+  Alembic migrations), GitHub for issues and PRs. Tokens come from environment variables only.
+- **Tests never call real APIs:** mock Anthropic, Voyage and Supabase. Live checks belong in evals.
+- **Evals:** use the `rag-eval` skill after changing prompts, retrieval, chunking or models.
+- AI stack (models, RAG, evals): `docs/PLAN.md` §10.
 - Docs: `docs/PLAN.md` (product + roadmap), `docs/CLAUDE_CODE_PROMPTS.md` (daily tasks).

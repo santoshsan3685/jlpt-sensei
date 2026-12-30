@@ -1,7 +1,8 @@
 # secrets
-.env
-.env.*
-!.env.example
+*.env
+*.env.*
+.env-*
+!*.env.example
 
 # private source material — never commit
 data/private/
