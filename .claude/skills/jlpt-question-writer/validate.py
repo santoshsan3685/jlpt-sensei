@@ -24,7 +24,7 @@ SECTION_FORMATS = {
 }
 REQUIRED = ["level", "section", "format", "stem", "options", "answer_index", "explanation"]
 # Recurring textbook cast/companies — generated content must invent its own.
-BANNED_NAMES = ["ミラー", "サントス", "ワット", "カリナ", "シュミット", "IMC", "パワー電気", "アップル銀行"]
+BANNED_NAMES = ["ミラー", "サントス", "マリア", "ワット", "カリナ", "シュミット", "IMC", "パワー電気", "アップル銀行"]
 OVERLAP_N = 8          # character n-gram length for source-copy check
 OVERLAP_MAX = 0.35     # max share of an item's n-grams found in private sources
 DUP_MAX = 0.8          # max Jaccard similarity between two items' stems
