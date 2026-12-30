@@ -57,6 +57,5 @@ jobs:
           done
       - name: Make sure no private material or secrets are committed
         run: |
-          if git ls-files | grep -vE '(^|/)\.env\.example$' | grep -E '^data/private/|\.pdf$|(^|/)\.env(\..+)?$'; then
-            echo "Private material or secrets committed"; exit 1
-          fi
+          python3 .claude/hooks/test_protect_paths.py
+          git ls-files | python3 .claude/hooks/protect_paths.py --check-paths

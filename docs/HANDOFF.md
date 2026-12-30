@@ -20,7 +20,6 @@ in Chrome at phone width. Real Voyage embeddings have never been run.
 - Only units 1-8 have questions (64 of about 1,200 planned). Data gaps are listed in Step 3.
 - The tanos.co.uk licence is unconfirmed and original content has no licence yet
   (`data/open/LICENSES.md`).
-- Secret checks miss files like `prod.env` (hook and CI).
 - Browser tests are not in the repo, so CI doesn't run them.
 - The per-client rate limit may be bypassed with a faked address. Check on Render (substep 4.7).
 - `evals.yml` and `content-factory.yml` call `backend/evals` and `backend/factory`, which don't exist
