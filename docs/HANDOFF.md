@@ -2,7 +2,7 @@
 
 Current state, for a new session, account or tool. Update it at the end of every working session.
 
-_Last updated: 2026-12-28_
+_Last updated: 2026-12-30_
 
 ## Where we are
 Branches are stacked. Nothing is merged, no PR is open and nothing is deployed. CI has not run on them.
@@ -23,8 +23,9 @@ in Chrome at phone width. Real Voyage embeddings have never been run.
 
 ## Known problems
 - Only units 1-8 have questions (64 of about 1,200 planned). Data gaps are listed in Step 3.
-- The origin of the `workplace-general` rows in `public_subset.json` is unconfirmed. Settle this
-  before loading a public database.
+- Unit examples that resembled textbook sentences were rewritten on 2026-12-30. They still need a
+  check against the book by the owner; the old versions remain in git history.
+- Two dataset licences in `data/open/LICENSES.md` still say "Check licence".
 - Removing a question from the files doesn't remove it from the database; ingestion only warns.
 - The per-client rate limit may be bypassed with a faked address. Check on Render (substep 4.7).
 - `evals.yml` and `content-factory.yml` call `backend/evals` and `backend/factory`, which don't exist
@@ -32,6 +33,7 @@ in Chrome at phone width. Real Voyage embeddings have never been run.
 - `CLAUDE.md` mentions `/verify`, but the repo has no such skill.
 
 ## Decisions already made
+- The `workplace-general` rows are general vocabulary, not company material (owner, 2026-12-30).
 - Practice never calls an LLM. The answer is sent with the question, so feedback is instant.
 - Options are shuffled when shown, because the first stored option is right too often.
 - Learners are an anonymous browser ID until login exists.

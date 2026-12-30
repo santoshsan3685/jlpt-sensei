@@ -51,15 +51,15 @@
    {
     "pattern": "これ／それ／あれ",
     "meaning_en": "this / that / that over there",
-    "example_ja": "それはわたしのかさです。",
-    "example_en": "That is my umbrella.",
+    "example_ja": "それは母のめがねです。",
+    "example_en": "Those are my mother's glasses.",
     "item_id": "G0002"
    },
    {
     "pattern": "この／その／あの＋N",
     "meaning_en": "this / that + noun",
-    "example_ja": "この本はいくらですか。",
-    "example_en": "How much is this book?",
+    "example_ja": "この時計は父のです。",
+    "example_en": "This watch is my father's.",
     "item_id": "U02-G2"
    },
    {
@@ -144,8 +144,8 @@
    {
     "pattern": "〜から〜まで",
     "meaning_en": "from ~ to ~",
-    "example_ja": "九時から六時まで働きます。",
-    "example_en": "I work from nine to six.",
+    "example_ja": "店は十時から八時までです。",
+    "example_en": "The shop is open from ten to eight.",
     "item_id": "G0012"
    }
   ]
@@ -173,8 +173,8 @@
    {
     "pattern": "〜と（人）",
     "meaning_en": "with (a person)",
-    "example_ja": "友だちと京都へ行きました。",
-    "example_en": "I went to Kyoto with a friend.",
+    "example_ja": "祖父と海へ行きました。",
+    "example_en": "I went to the sea with my grandfather.",
     "item_id": "U05-G3"
    },
    {
@@ -231,15 +231,15 @@
    {
     "pattern": "〜で（道具）",
     "meaning_en": "with / by means of",
-    "example_ja": "はしで食べます。",
-    "example_en": "I eat with chopsticks.",
+    "example_ja": "スプーンでカレーを食べます。",
+    "example_en": "I eat curry with a spoon.",
     "item_id": "U07-G1"
    },
    {
     "pattern": "あげます／もらいます",
     "meaning_en": "give / receive",
-    "example_ja": "母に花をあげました。",
-    "example_en": "I gave my mother flowers.",
+    "example_ja": "妹にケーキをあげました。",
+    "example_en": "I gave my younger sister a cake.",
     "item_id": "U07-G2"
    },
    {
@@ -296,22 +296,22 @@
    {
     "pattern": "〜が好き／上手／分かります",
     "meaning_en": "が with likes, skill, understanding",
-    "example_ja": "わたしは日本語が少し分かります。",
-    "example_en": "I understand a little Japanese.",
+    "example_ja": "妹は歌が上手です。",
+    "example_en": "My younger sister is good at singing.",
     "item_id": "U09-G1"
    },
    {
     "pattern": "〜から（理由）",
     "meaning_en": "because",
-    "example_ja": "時間がありませんから、タクシーで行きます。",
-    "example_en": "I don't have time, so I'll take a taxi.",
+    "example_ja": "雨ですから、うちで映画を見ます。",
+    "example_en": "It's raining, so I'll watch a film at home.",
     "item_id": "U09-G2"
    },
    {
     "pattern": "どうして",
     "meaning_en": "why",
-    "example_ja": "どうして休みましたか。",
-    "example_en": "Why were you absent?",
+    "example_ja": "どうしてきのう電話しませんでしたか。",
+    "example_en": "Why didn't you call yesterday?",
     "item_id": "U09-G3"
    }
   ]
@@ -339,8 +339,8 @@
    {
     "pattern": "〜や〜など",
     "meaning_en": "A, B and so on",
-    "example_ja": "かばんに本やノートなどがあります。",
-    "example_en": "There are books, notebooks and so on in the bag.",
+    "example_ja": "テーブルの上にパンやたまごなどがあります。",
+    "example_en": "There are bread, eggs and so on on the table.",
     "item_id": "G0069"
    }
   ]
@@ -354,22 +354,22 @@
    {
     "pattern": "助数詞（〜つ・〜人・〜枚・〜本・〜台）",
     "meaning_en": "counters",
-    "example_ja": "切手を三枚ください。",
-    "example_en": "Three stamps, please.",
+    "example_ja": "絵はがきを四枚ください。",
+    "example_en": "Four picture postcards, please.",
     "item_id": "U11-G1"
    },
    {
     "pattern": "期間に〜回",
     "meaning_en": "~ times per period",
-    "example_ja": "一週間に二回ジムへ行きます。",
-    "example_en": "I go to the gym twice a week.",
+    "example_ja": "一か月に一回、髪を切ります。",
+    "example_en": "I get my hair cut once a month.",
     "item_id": "U11-G2"
    },
    {
     "pattern": "〜だけ",
     "meaning_en": "only",
-    "example_ja": "日曜日だけ休みです。",
-    "example_en": "I'm off only on Sundays.",
+    "example_ja": "今日は水だけ飲みました。",
+    "example_en": "I drank only water today.",
     "item_id": "G0040"
    }
   ]
@@ -390,22 +390,22 @@
    {
     "pattern": "AはBより〜",
     "meaning_en": "A is more ~ than B",
-    "example_ja": "東京は大阪より大きいです。",
-    "example_en": "Tokyo is bigger than Osaka.",
+    "example_ja": "このかばんはあのかばんより軽いです。",
+    "example_en": "This bag is lighter than that one.",
     "item_id": "U12-G2"
    },
    {
     "pattern": "AとBとどちらが〜",
     "meaning_en": "which is more ~",
-    "example_ja": "夏と冬とどちらが好きですか。",
-    "example_en": "Which do you like better, summer or winter?",
+    "example_ja": "朝と夜とどちらがひまですか。",
+    "example_en": "Are you freer in the morning or at night?",
     "item_id": "U12-G3"
    },
    {
     "pattern": "〜の中で〜が一番〜",
     "meaning_en": "the most ~ among",
-    "example_ja": "果物の中でりんごが一番好きです。",
-    "example_en": "I like apples best of all fruit.",
+    "example_ja": "一年の中で四月が一番好きです。",
+    "example_en": "I like April best of the whole year.",
     "item_id": "U12-G4"
    }
   ]
@@ -419,22 +419,22 @@
    {
     "pattern": "〜がほしいです",
     "meaning_en": "want (a thing)",
-    "example_ja": "新しいパソコンがほしいです。",
-    "example_en": "I want a new computer.",
+    "example_ja": "軽い自転車がほしいです。",
+    "example_en": "I want a light bicycle.",
     "item_id": "U13-G1"
    },
    {
     "pattern": "〜たいです",
     "meaning_en": "want to do",
-    "example_ja": "日本で働きたいです。",
-    "example_en": "I want to work in Japan.",
+    "example_ja": "古いお寺を見たいです。",
+    "example_en": "I want to see an old temple.",
     "item_id": "U13-G2"
    },
    {
     "pattern": "〜に行きます（目的）",
     "meaning_en": "go to do ~",
-    "example_ja": "デパートへ買い物に行きます。",
-    "example_en": "I'm going to the department store to shop.",
+    "example_ja": "川へ魚をつりに行きます。",
+    "example_en": "I'm going to the river to fish.",
     "item_id": "U13-G3"
    }
   ]
@@ -455,22 +455,22 @@
    {
     "pattern": "〜てください",
     "meaning_en": "please do",
-    "example_ja": "ここに名前を書いてください。",
-    "example_en": "Please write your name here.",
+    "example_ja": "ここにくつを入れてください。",
+    "example_en": "Please put your shoes in here.",
     "item_id": "G0050"
    },
    {
     "pattern": "〜ています（進行）",
     "meaning_en": "is doing",
-    "example_ja": "今、雨が降っています。",
-    "example_en": "It's raining now.",
+    "example_ja": "弟は今、シャワーを浴びています。",
+    "example_en": "My younger brother is taking a shower now.",
     "item_id": "U14-G3"
    },
    {
     "pattern": "〜ましょうか",
     "meaning_en": "shall I ~?",
-    "example_ja": "まどを開けましょうか。",
-    "example_en": "Shall I open the window?",
+    "example_ja": "お茶をいれましょうか。",
+    "example_en": "Shall I make some tea?",
     "item_id": "G0053"
    }
   ]
@@ -484,29 +484,29 @@
    {
     "pattern": "〜てもいいです",
     "meaning_en": "may / it's OK to",
-    "example_ja": "ここで写真をとってもいいですか。",
-    "example_en": "May I take photos here?",
+    "example_ja": "ここに自転車を置いてもいいですか。",
+    "example_en": "May I leave my bicycle here?",
     "item_id": "U15-G1"
    },
    {
     "pattern": "〜てはいけません",
     "meaning_en": "must not",
-    "example_ja": "ここでたばこを吸ってはいけません。",
-    "example_en": "You must not smoke here.",
+    "example_ja": "図書館でパンを食べてはいけません。",
+    "example_en": "You must not eat bread in the library.",
     "item_id": "U15-G2"
    },
    {
     "pattern": "〜ています（状態・習慣）",
     "meaning_en": "state / occupation",
-    "example_ja": "兄は銀行で働いています。",
-    "example_en": "My brother works at a bank.",
+    "example_ja": "姉は小さい花屋で働いています。",
+    "example_en": "My older sister works at a small flower shop.",
     "item_id": "U15-G3"
    },
    {
     "pattern": "知っています",
     "meaning_en": "know",
-    "example_ja": "その店を知っていますか。",
-    "example_en": "Do you know that shop?",
+    "example_ja": "駅の新しいパン屋を知っていますか。",
+    "example_en": "Do you know the new bakery at the station?",
     "item_id": "U15-G4"
    }
   ]
@@ -520,29 +520,29 @@
    {
     "pattern": "〜て、〜て",
     "meaning_en": "do ~ and then ~",
-    "example_ja": "朝起きて、顔を洗って、ごはんを食べます。",
-    "example_en": "I get up, wash my face and eat.",
+    "example_ja": "スーパーへ行って、野菜を買って、カレーを作りました。",
+    "example_en": "I went to the supermarket, bought vegetables and made curry.",
     "item_id": "U16-G1"
    },
    {
     "pattern": "〜てから",
     "meaning_en": "after doing",
-    "example_ja": "宿題をしてから、テレビを見ます。",
-    "example_en": "I watch TV after doing homework.",
+    "example_ja": "手を洗ってから、おにぎりを作ります。",
+    "example_en": "I make rice balls after washing my hands.",
     "item_id": "G0059"
    },
    {
     "pattern": "形容詞のて形",
     "meaning_en": "adjective te-form (linking)",
-    "example_ja": "この部屋は広くて、明るいです。",
-    "example_en": "This room is spacious and bright.",
+    "example_ja": "このりんごは大きくて、甘いです。",
+    "example_en": "This apple is big and sweet.",
     "item_id": "U16-G3"
    },
    {
     "pattern": "どうやって",
     "meaning_en": "how (method)",
-    "example_ja": "駅までどうやって行きますか。",
-    "example_en": "How do you get to the station?",
+    "example_ja": "このふたはどうやって開けますか。",
+    "example_en": "How do you open this lid?",
     "item_id": "U16-G4"
    }
   ]
@@ -563,22 +563,22 @@
    {
     "pattern": "〜ないでください",
     "meaning_en": "please don't",
-    "example_ja": "ここに車を止めないでください。",
-    "example_en": "Please don't park here.",
+    "example_ja": "この水は飲まないでください。",
+    "example_en": "Please don't drink this water.",
     "item_id": "G0061"
    },
    {
     "pattern": "〜なければなりません",
     "meaning_en": "must",
-    "example_ja": "明日までにレポートを出さなければなりません。",
-    "example_en": "I must submit the report by tomorrow.",
+    "example_ja": "八時のバスに乗らなければなりません。",
+    "example_en": "I have to catch the eight o'clock bus.",
     "item_id": "U17-G3"
    },
    {
     "pattern": "〜なくてもいいです",
     "meaning_en": "don't have to",
-    "example_ja": "土曜日は来なくてもいいです。",
-    "example_en": "You don't have to come on Saturday.",
+    "example_ja": "全部食べなくてもいいです。",
+    "example_en": "You don't have to eat it all.",
     "item_id": "U17-G4"
    }
   ]
@@ -599,22 +599,22 @@
    {
     "pattern": "〜ことができます",
     "meaning_en": "can do",
-    "example_ja": "わたしは漢字を百字書くことができます。",
-    "example_en": "I can write a hundred kanji.",
+    "example_ja": "兄は魚を上手に切ることができます。",
+    "example_en": "My older brother can cut fish well.",
     "item_id": "U18-G2"
    },
    {
     "pattern": "趣味は〜ことです",
     "meaning_en": "my hobby is ~ing",
-    "example_ja": "趣味は料理をすることです。",
-    "example_en": "My hobby is cooking.",
+    "example_ja": "趣味は山でお弁当を食べることです。",
+    "example_en": "My hobby is eating packed lunches in the mountains.",
     "item_id": "G0072"
    },
    {
     "pattern": "〜まえに",
     "meaning_en": "before doing",
-    "example_ja": "寝るまえに、本を読みます。",
-    "example_en": "I read before going to bed.",
+    "example_ja": "ケーキを焼くまえに、りんごを切ります。",
+    "example_en": "I cut the apples before baking the cake.",
     "item_id": "U18-G4"
    }
   ]
@@ -635,22 +635,22 @@
    {
     "pattern": "〜たことがあります",
     "meaning_en": "have done (experience)",
-    "example_ja": "富士山に登ったことがあります。",
-    "example_en": "I have climbed Mt. Fuji.",
+    "example_ja": "一人で船に乗ったことがあります。",
+    "example_en": "I have been on a ship alone.",
     "item_id": "G0073"
    },
    {
     "pattern": "〜たり〜たりします",
     "meaning_en": "do things like ~ and ~",
-    "example_ja": "休みの日は掃除したり買い物したりします。",
-    "example_en": "On days off I clean, shop and so on.",
+    "example_ja": "日曜日は友だちとゲームをしたり、ピザを作ったりします。",
+    "example_en": "On Sundays I do things like play games and make pizza with friends.",
     "item_id": "G0074"
    },
    {
     "pattern": "〜くなります／〜になります",
     "meaning_en": "become",
-    "example_ja": "日本語が上手になりました。",
-    "example_en": "My Japanese has got better.",
+    "example_ja": "駅の前がにぎやかになりました。",
+    "example_en": "The area in front of the station has become lively.",
     "item_id": "G0063"
    }
   ]
@@ -664,15 +664,15 @@
    {
     "pattern": "普通形",
     "meaning_en": "plain style",
-    "example_ja": "明日、何する？—映画を見に行く。",
-    "example_en": "What are you doing tomorrow? — Going to a movie.",
+    "example_ja": "今日、お昼どこで食べる？—駅の前のそば屋で食べる。",
+    "example_en": "Where are you having lunch today? — At the soba place in front of the station.",
     "item_id": "U20-G1"
    },
    {
     "pattern": "普通形の会話",
     "meaning_en": "casual conversation",
-    "example_ja": "それ、おいしい？—うん、すごくおいしい。",
-    "example_en": "Is that good? — Yeah, really good.",
+    "example_ja": "それ、重い？—ううん、軽い。",
+    "example_en": "Is that heavy? — No, it's light.",
     "item_id": "U20-G2"
    }
   ]
@@ -686,22 +686,22 @@
    {
     "pattern": "〜と思います",
     "meaning_en": "I think",
-    "example_ja": "明日は晴れると思います。",
-    "example_en": "I think it'll be sunny tomorrow.",
+    "example_ja": "この店のカレーは人気があると思います。",
+    "example_en": "I think this shop's curry is popular.",
     "item_id": "G0075"
    },
    {
     "pattern": "〜と言いました",
     "meaning_en": "said that",
-    "example_ja": "先生は明日テストがあると言いました。",
-    "example_en": "The teacher said there's a test tomorrow.",
+    "example_ja": "弟は宿題が多いと言いました。",
+    "example_en": "My younger brother said he has a lot of homework.",
     "item_id": "G0076"
    },
    {
     "pattern": "〜でしょう？",
     "meaning_en": "~, right?",
-    "example_ja": "日本の夏は暑いでしょう？",
-    "example_en": "Summer in Japan is hot, right?",
+    "example_ja": "その荷物、重いでしょう？",
+    "example_en": "That luggage is heavy, right?",
     "item_id": "G0077"
    }
   ]
@@ -715,15 +715,15 @@
    {
     "pattern": "動詞・形容詞＋名詞（名詞修飾）",
     "meaning_en": "clause modifying a noun",
-    "example_ja": "これはきのう買った本です。",
-    "example_en": "This is the book I bought yesterday.",
+    "example_ja": "母が作ったジャムはとても甘いです。",
+    "example_en": "The jam my mother made is very sweet.",
     "item_id": "U22-G1"
    },
    {
     "pattern": "〜時間／約束／用事がある",
     "meaning_en": "have time / plans / errands to ~",
-    "example_ja": "今日は友だちに会う約束があります。",
-    "example_en": "I have plans to meet a friend today.",
+    "example_ja": "今日は洗濯をする時間がありません。",
+    "example_en": "I don't have time to do the laundry today.",
     "item_id": "U22-G2"
    }
   ]
@@ -737,15 +737,15 @@
    {
     "pattern": "〜とき",
     "meaning_en": "when",
-    "example_ja": "日本へ行くとき、新しいかばんを買います。",
-    "example_en": "I'll buy a new bag before going to Japan.",
+    "example_ja": "眠いとき、冷たい水で顔を洗います。",
+    "example_en": "When I'm sleepy, I wash my face with cold water.",
     "item_id": "G0079"
    },
    {
     "pattern": "〜と（自然の結果）",
     "meaning_en": "when/if ~ (always)",
-    "example_ja": "このボタンを押すと、お釣りが出ます。",
-    "example_en": "If you press this button, the change comes out.",
+    "example_ja": "冬になると、この池に白い鳥がたくさん来ます。",
+    "example_en": "When winter comes, many white birds come to this pond.",
     "item_id": "G0080"
    }
   ]
@@ -759,15 +759,15 @@
    {
     "pattern": "くれます",
     "meaning_en": "(someone) gives me",
-    "example_ja": "友だちがわたしにお土産をくれました。",
-    "example_en": "My friend gave me a souvenir.",
+    "example_ja": "となりの人がわたしにトマトをくれました。",
+    "example_en": "My neighbour gave me some tomatoes.",
     "item_id": "G0081"
    },
    {
     "pattern": "〜てあげます／〜てもらいます／〜てくれます",
     "meaning_en": "do a favour / have done / done for me",
-    "example_ja": "友だちに引っ越しを手伝ってもらいました。",
-    "example_en": "I had a friend help me move.",
+    "example_ja": "友だちにギターを教えてもらいました。",
+    "example_en": "I had a friend teach me the guitar.",
     "item_id": "G0082"
    }
   ]
@@ -781,15 +781,15 @@
    {
     "pattern": "〜たら",
     "meaning_en": "if / when",
-    "example_ja": "駅に着いたら、電話してください。",
-    "example_en": "Please call me when you reach the station.",
+    "example_ja": "宿題が終わったら、いっしょにゲームをしましょう。",
+    "example_en": "Let's play a game together when the homework is done.",
     "item_id": "G0083"
    },
    {
     "pattern": "〜ても",
     "meaning_en": "even if",
-    "example_ja": "雨が降っても、行きます。",
-    "example_en": "I'll go even if it rains.",
+    "example_ja": "何回読んでも、この手紙の意味が分かりません。",
+    "example_en": "However many times I read it, I don't understand this letter.",
     "item_id": "G0084"
    }
   ]
@@ -803,22 +803,22 @@
    {
     "pattern": "〜んです",
     "meaning_en": "explanatory (it's that ~)",
-    "example_ja": "どうしたんですか。—頭が痛いんです。",
-    "example_en": "What's wrong? — I have a headache.",
+    "example_ja": "目が赤いですね。—きのう寝なかったんです。",
+    "example_en": "Your eyes are red. — I didn't sleep yesterday.",
     "item_id": "U26-G1"
    },
    {
     "pattern": "〜ていただけませんか",
     "meaning_en": "could you please ~",
-    "example_ja": "日本語を教えていただけませんか。",
-    "example_en": "Could you please teach me Japanese?",
+    "example_ja": "この荷物を二階まで運んでいただけませんか。",
+    "example_en": "Could you please carry this luggage up to the second floor?",
     "item_id": "U26-G2"
    },
    {
     "pattern": "疑問詞＋〜たらいいですか",
     "meaning_en": "what/where should I ~",
-    "example_ja": "どこで切符を買ったらいいですか。",
-    "example_en": "Where should I buy a ticket?",
+    "example_ja": "この古い本はどこで売ったらいいですか。",
+    "example_en": "Where should I sell these old books?",
     "item_id": "U26-G3"
    }
   ]
@@ -832,29 +832,29 @@
    {
     "pattern": "可能形",
     "meaning_en": "can do (potential form)",
-    "example_ja": "わたしは日本語の新聞が読めます。",
-    "example_en": "I can read Japanese newspapers.",
+    "example_ja": "祖母はスマホで写真が送れます。",
+    "example_en": "My grandmother can send photos on her phone.",
     "item_id": "U27-G1"
    },
    {
     "pattern": "見えます／聞こえます",
     "meaning_en": "can be seen / heard",
-    "example_ja": "部屋から海が見えます。",
-    "example_en": "You can see the sea from the room.",
+    "example_ja": "夜になると、カエルの声が聞こえます。",
+    "example_en": "At night you can hear the frogs.",
     "item_id": "U27-G2"
    },
    {
     "pattern": "〜しか〜ない",
     "meaning_en": "only (with negative)",
-    "example_ja": "財布に千円しかありません。",
-    "example_en": "I only have 1,000 yen in my wallet.",
+    "example_ja": "冷蔵庫に卵が一つしかありません。",
+    "example_en": "There is only one egg in the fridge.",
     "item_id": "U27-G3"
    },
    {
     "pattern": "〜は（対比）",
     "meaning_en": "contrast",
-    "example_ja": "肉は食べますが、魚は食べません。",
-    "example_en": "I eat meat, but not fish.",
+    "example_ja": "平日は忙しいですが、週末はひまです。",
+    "example_en": "I'm busy on weekdays, but free at weekends.",
     "item_id": "U27-G4"
    }
   ]
@@ -868,22 +868,22 @@
    {
     "pattern": "〜ながら",
     "meaning_en": "while ~ing",
-    "example_ja": "音楽を聞きながら勉強します。",
-    "example_en": "I study while listening to music.",
+    "example_ja": "歌を歌いながら、皿を洗います。",
+    "example_en": "I wash the dishes while singing.",
     "item_id": "G0147"
    },
    {
     "pattern": "〜ています（習慣）",
     "meaning_en": "habitually do",
-    "example_ja": "毎朝ジョギングしています。",
-    "example_en": "I jog every morning.",
+    "example_ja": "週末は近くの畑で野菜を作っています。",
+    "example_en": "At weekends I grow vegetables in a field nearby.",
     "item_id": "U28-G2"
    },
    {
     "pattern": "〜し、〜し",
     "meaning_en": "and also (listing reasons)",
-    "example_ja": "この店は安いし、おいしいし、よく来ます。",
-    "example_en": "This place is cheap and tasty, so I come often.",
+    "example_ja": "このアパートは駅から近いし、静かだし、とても気に入っています。",
+    "example_en": "This flat is near the station and quiet, so I really like it.",
     "item_id": "U28-G3"
    }
   ]
@@ -897,22 +897,22 @@
    {
     "pattern": "〜ています（結果の状態）",
     "meaning_en": "is ~ed (state)",
-    "example_ja": "まどが開いています。",
-    "example_en": "The window is open.",
+    "example_ja": "冷蔵庫のドアが開いています。",
+    "example_en": "The fridge door is open.",
     "item_id": "G0068"
    },
    {
     "pattern": "〜てしまいました",
     "meaning_en": "ended up / regret",
-    "example_ja": "電車にかさを忘れてしまいました。",
-    "example_en": "I left my umbrella on the train.",
+    "example_ja": "妹のケーキを食べてしまいました。",
+    "example_en": "I ate my younger sister's cake (and regret it).",
     "item_id": "U29-G2"
    },
    {
     "pattern": "〜てしまいます",
     "meaning_en": "finish completely",
-    "example_ja": "今日中にこの仕事をやってしまいます。",
-    "example_en": "I'll get this work done today.",
+    "example_ja": "今日中に部屋を片づけてしまいます。",
+    "example_en": "I'll finish tidying my room today.",
     "item_id": "U29-G3"
    }
   ]
@@ -926,22 +926,22 @@
    {
     "pattern": "〜てあります",
     "meaning_en": "has been done (on purpose)",
-    "example_ja": "かべに地図がはってあります。",
-    "example_en": "A map has been put up on the wall.",
+    "example_ja": "箱にねこの絵がかいてあります。",
+    "example_en": "A picture of a cat has been drawn on the box.",
     "item_id": "U30-G1"
    },
    {
     "pattern": "〜ておきます",
     "meaning_en": "do in advance",
-    "example_ja": "会議の前に資料を読んでおきます。",
-    "example_en": "I'll read the materials before the meeting.",
+    "example_ja": "友だちが来る前に、部屋を暖かくしておきます。",
+    "example_en": "I'll warm up the room before my friend comes.",
     "item_id": "U30-G2"
    },
    {
     "pattern": "まだ〜ています",
     "meaning_en": "still ~ing",
-    "example_ja": "まだ雨が降っています。",
-    "example_en": "It's still raining.",
+    "example_ja": "弟はまだおふろに入っています。",
+    "example_en": "My younger brother is still in the bath.",
     "item_id": "U30-G3"
    }
   ]
@@ -962,22 +962,22 @@
    {
     "pattern": "〜ようと思っています",
     "meaning_en": "I'm thinking of ~ing",
-    "example_ja": "来年、日本に住もうと思っています。",
-    "example_en": "I'm thinking of living in Japan next year.",
+    "example_ja": "春になったら、自転車で島を回ろうと思っています。",
+    "example_en": "I'm thinking of cycling around the island when spring comes.",
     "item_id": "U31-G2"
    },
    {
     "pattern": "〜つもりです",
     "meaning_en": "intend to",
-    "example_ja": "週末は家で休むつもりです。",
-    "example_en": "I intend to rest at home this weekend.",
+    "example_ja": "今年は毎月本を一冊読むつもりです。",
+    "example_en": "I intend to read one book every month this year.",
     "item_id": "U31-G3"
    },
    {
     "pattern": "〜予定です",
     "meaning_en": "plan to / scheduled",
-    "example_ja": "来週、出張する予定です。",
-    "example_en": "I'm scheduled to go on a business trip next week.",
+    "example_ja": "新しい駅は三月にできる予定です。",
+    "example_en": "The new station is scheduled to open in March.",
     "item_id": "G0158"
    }
   ]
@@ -991,22 +991,22 @@
    {
     "pattern": "〜たほうがいいです",
     "meaning_en": "you'd better",
-    "example_ja": "早く寝たほうがいいですよ。",
-    "example_en": "You'd better go to bed early.",
+    "example_ja": "今日は厚いコートを着たほうがいいですよ。",
+    "example_en": "You'd better wear a thick coat today.",
     "item_id": "U32-G1"
    },
    {
     "pattern": "〜でしょう",
     "meaning_en": "probably",
-    "example_ja": "明日は雪が降るでしょう。",
-    "example_en": "It will probably snow tomorrow.",
+    "example_ja": "この道は夕方込むでしょう。",
+    "example_en": "This road will probably be crowded in the evening.",
     "item_id": "U32-G2"
    },
    {
     "pattern": "〜かもしれません",
     "meaning_en": "might",
-    "example_ja": "電車が遅れるかもしれません。",
-    "example_en": "The train might be late.",
+    "example_ja": "店はもう閉まっているかもしれません。",
+    "example_en": "The shop might already be closed.",
     "item_id": "U32-G3"
    }
   ]
@@ -1027,22 +1027,22 @@
    {
     "pattern": "〜と書いてあります",
     "meaning_en": "it says ~ (written)",
-    "example_ja": "あの紙に「禁煙」と書いてあります。",
-    "example_en": "That paper says 'No smoking'.",
+    "example_ja": "箱に「上」と書いてあります。",
+    "example_en": "The box says 'This side up'.",
     "item_id": "U33-G2"
    },
    {
     "pattern": "〜という意味です",
     "meaning_en": "it means ~",
-    "example_ja": "「出口」は exit という意味です。",
-    "example_en": "'Deguchi' means exit.",
+    "example_ja": "「無料」はお金がいらないという意味です。",
+    "example_en": "'Muryō' means you don't have to pay.",
     "item_id": "U33-G3"
    },
    {
     "pattern": "〜と伝えていただけませんか",
     "meaning_en": "could you tell (them) that ~",
-    "example_ja": "会議は三時からだと伝えていただけませんか。",
-    "example_en": "Could you tell them the meeting starts at three?",
+    "example_ja": "母に少し遅れると伝えていただけませんか。",
+    "example_en": "Could you tell my mother I'll be a little late?",
     "item_id": "U33-G4"
    }
   ]
@@ -1056,22 +1056,22 @@
    {
     "pattern": "〜とおりに",
     "meaning_en": "as / in the way ~",
-    "example_ja": "説明書に書いてあるとおりに作りました。",
-    "example_en": "I made it as the manual says.",
+    "example_ja": "祖母に習ったとおりに、みそしるを作りました。",
+    "example_en": "I made miso soup just as my grandmother taught me.",
     "item_id": "U34-G1"
    },
    {
     "pattern": "〜あとで",
     "meaning_en": "after",
-    "example_ja": "仕事が終わったあとで、ジムへ行きます。",
-    "example_en": "I go to the gym after work.",
+    "example_ja": "雨がやんだあとで、庭に出ました。",
+    "example_en": "I went out into the garden after the rain stopped.",
     "item_id": "U34-G2"
    },
    {
     "pattern": "〜て／〜ないで（付帯）",
     "meaning_en": "with / without ~ing",
-    "example_ja": "かさを持たないで出かけました。",
-    "example_en": "I went out without an umbrella.",
+    "example_ja": "電気を消さないで寝てしまいました。",
+    "example_en": "I fell asleep without turning off the light.",
     "item_id": "U34-G3"
    }
   ]
@@ -1085,15 +1085,15 @@
    {
     "pattern": "〜ば",
     "meaning_en": "if",
-    "example_ja": "時間があれば、手伝います。",
-    "example_en": "If I have time, I'll help.",
+    "example_ja": "安ければ、二つ買います。",
+    "example_en": "If it's cheap, I'll buy two.",
     "item_id": "G0087"
    },
    {
     "pattern": "〜なら",
     "meaning_en": "if it's ~ (topic)",
-    "example_ja": "パソコンなら、あの店が安いですよ。",
-    "example_en": "If it's a PC you want, that shop is cheap.",
+    "example_ja": "パンなら、橋のそばの店がおいしいですよ。",
+    "example_en": "If it's bread you want, the shop by the bridge is good.",
     "item_id": "U35-G2"
    }
   ]
@@ -1107,22 +1107,22 @@
    {
     "pattern": "〜ように（目的）",
     "meaning_en": "so that",
-    "example_ja": "忘れないように、メモします。",
-    "example_en": "I'll take notes so I don't forget.",
+    "example_ja": "赤ちゃんが起きないように、静かに歩きます。",
+    "example_en": "I walk quietly so the baby doesn't wake up.",
     "item_id": "U36-G1"
    },
    {
     "pattern": "〜ようになります",
     "meaning_en": "come to be able to",
-    "example_ja": "日本語でメールが書けるようになりました。",
-    "example_en": "I've become able to write emails in Japanese.",
+    "example_ja": "娘は一人でくつがはけるようになりました。",
+    "example_en": "My daughter has become able to put her shoes on by herself.",
     "item_id": "U36-G2"
    },
    {
     "pattern": "〜ようにしています",
     "meaning_en": "make a point of",
-    "example_ja": "毎日野菜を食べるようにしています。",
-    "example_en": "I make a point of eating vegetables every day.",
+    "example_ja": "エレベーターを使わないで、階段を上るようにしています。",
+    "example_en": "I make a point of taking the stairs instead of the lift.",
     "item_id": "G0088"
    }
   ]
@@ -1136,15 +1136,15 @@
    {
     "pattern": "受身形",
     "meaning_en": "passive (be ~ed)",
-    "example_ja": "電車で足をふまれました。",
-    "example_en": "Someone stepped on my foot on the train.",
+    "example_ja": "ねこに魚を食べられました。",
+    "example_en": "The cat ate my fish.",
     "item_id": "U37-G1"
    },
    {
     "pattern": "〜によって（作者）",
     "meaning_en": "by (creator)",
-    "example_ja": "この絵は有名な画家によってかかれました。",
-    "example_en": "This picture was painted by a famous artist.",
+    "example_ja": "この橋は百年前に村の人によって作られました。",
+    "example_en": "This bridge was built by the villagers a hundred years ago.",
     "item_id": "U37-G2"
    }
   ]
@@ -1158,22 +1158,22 @@
    {
     "pattern": "〜のは〜です",
     "meaning_en": "the ~ is ...",
-    "example_ja": "写真をとるのが好きです。",
-    "example_en": "I like taking photos.",
+    "example_ja": "星を見るのは楽しいです。",
+    "example_en": "Looking at the stars is fun.",
     "item_id": "U38-G1"
    },
    {
     "pattern": "〜のを忘れました",
     "meaning_en": "forgot to",
-    "example_ja": "かぎをかけるのを忘れました。",
-    "example_en": "I forgot to lock the door.",
+    "example_ja": "花に水をやるのを忘れました。",
+    "example_en": "I forgot to water the flowers.",
     "item_id": "U38-G2"
    },
    {
     "pattern": "〜のを知っていますか",
     "meaning_en": "do you know that",
-    "example_ja": "田中さんが結婚したのを知っていますか。",
-    "example_en": "Do you know that Tanaka got married?",
+    "example_ja": "駅前の本屋が閉まったのを知っていますか。",
+    "example_en": "Do you know that the bookshop by the station has closed?",
     "item_id": "U38-G3"
    }
   ]
@@ -1187,15 +1187,15 @@
    {
     "pattern": "〜て／〜くて／〜で（原因）",
     "meaning_en": "because (cause → feeling)",
-    "example_ja": "ニュースを聞いて、びっくりしました。",
-    "example_en": "I was surprised to hear the news.",
+    "example_ja": "部屋が寒くて、よく眠れませんでした。",
+    "example_en": "The room was cold, so I couldn't sleep well.",
     "item_id": "U39-G1"
    },
    {
     "pattern": "〜ので",
     "meaning_en": "because (softer)",
-    "example_ja": "雨が降っているので、タクシーで行きます。",
-    "example_en": "It's raining, so I'll take a taxi.",
+    "example_ja": "犬が待っているので、早く帰ります。",
+    "example_en": "My dog is waiting, so I'll go home early.",
     "item_id": "G0101"
    }
   ]
@@ -1209,22 +1209,22 @@
    {
     "pattern": "疑問詞〜か",
     "meaning_en": "embedded question",
-    "example_ja": "会議が何時に始まるか分かりません。",
-    "example_en": "I don't know what time the meeting starts.",
+    "example_ja": "かぎをどこに置いたか覚えていません。",
+    "example_en": "I don't remember where I put the key.",
     "item_id": "U40-G1"
    },
    {
     "pattern": "〜かどうか",
     "meaning_en": "whether or not",
-    "example_ja": "明日来られるかどうか教えてください。",
-    "example_en": "Please tell me whether you can come tomorrow.",
+    "example_ja": "このきのこが食べられるかどうか調べます。",
+    "example_en": "I'll check whether this mushroom is edible.",
     "item_id": "G0104"
    },
    {
     "pattern": "〜てみます",
     "meaning_en": "try doing",
-    "example_ja": "この服を着てみてもいいですか。",
-    "example_en": "May I try these clothes on?",
+    "example_ja": "新しい店のラーメンを食べてみました。",
+    "example_en": "I tried the ramen at the new shop.",
     "item_id": "U40-G3"
    }
   ]
@@ -1238,15 +1238,15 @@
    {
     "pattern": "いただきます／くださいます／やります",
     "meaning_en": "polite / plain give-receive",
-    "example_ja": "先生に本をいただきました。",
-    "example_en": "I received a book from my teacher.",
+    "example_ja": "先生に古い地図をいただきました。",
+    "example_en": "I received an old map from my teacher.",
     "item_id": "U41-G1"
    },
    {
     "pattern": "〜ていただきます／〜てくださいます",
     "meaning_en": "have done / kindly do (polite)",
-    "example_ja": "部長が駅まで送ってくださいました。",
-    "example_en": "The manager kindly drove me to the station.",
+    "example_ja": "先輩が引っ越しの車を運転してくださいました。",
+    "example_en": "My senior kindly drove the van when I moved.",
     "item_id": "U41-G2"
    }
   ]
@@ -1260,15 +1260,15 @@
    {
     "pattern": "〜ために",
     "meaning_en": "in order to / for",
-    "example_ja": "家を買うために、貯金しています。",
-    "example_en": "I'm saving to buy a house.",
+    "example_ja": "犬と暮らすために、庭のある家をさがしています。",
+    "example_en": "I'm looking for a house with a garden so I can live with a dog.",
     "item_id": "U42-G1"
    },
    {
     "pattern": "〜のに（用途）",
     "meaning_en": "for (use)",
-    "example_ja": "このはさみは紙を切るのに使います。",
-    "example_en": "These scissors are used for cutting paper.",
+    "example_ja": "この大きいなべはスープを作るのに使います。",
+    "example_en": "This big pot is used for making soup.",
     "item_id": "U42-G2"
    }
   ]
@@ -1282,15 +1282,15 @@
    {
     "pattern": "〜そうです（様態）",
     "meaning_en": "looks ~",
-    "example_ja": "このケーキはおいしそうです。",
-    "example_en": "This cake looks delicious.",
+    "example_ja": "この犬は眠そうです。",
+    "example_en": "This dog looks sleepy.",
     "item_id": "U43-G1"
    },
    {
     "pattern": "〜てきます",
     "meaning_en": "go and do, then come back",
-    "example_ja": "ちょっと飲み物を買ってきます。",
-    "example_en": "I'll just go and buy a drink.",
+    "example_ja": "ちょっと外の様子を見てきます。",
+    "example_en": "I'll just go and see what it's like outside.",
     "item_id": "U43-G2"
    }
   ]
@@ -1304,22 +1304,22 @@
    {
     "pattern": "〜すぎます",
     "meaning_en": "too much",
-    "example_ja": "きのう飲みすぎました。",
-    "example_en": "I drank too much yesterday.",
+    "example_ja": "スープに塩を入れすぎました。",
+    "example_en": "I put too much salt in the soup.",
     "item_id": "U44-G1"
    },
    {
     "pattern": "〜やすい／〜にくい",
     "meaning_en": "easy / hard to",
-    "example_ja": "この辞書は使いやすいです。",
-    "example_en": "This dictionary is easy to use.",
+    "example_ja": "この字は小さくて、読みにくいです。",
+    "example_en": "This writing is small and hard to read.",
     "item_id": "U44-G2"
    },
    {
     "pattern": "〜く／〜にします",
     "meaning_en": "make it ~",
-    "example_ja": "音を小さくしてください。",
-    "example_en": "Please turn the volume down.",
+    "example_ja": "カレーを少し甘くしました。",
+    "example_en": "I made the curry a little sweeter.",
     "item_id": "U44-G3"
    }
   ]
@@ -1333,15 +1333,15 @@
    {
     "pattern": "〜場合は",
     "meaning_en": "in case of",
-    "example_ja": "火事の場合は、エレベーターを使わないでください。",
-    "example_en": "In case of fire, do not use the elevator.",
+    "example_ja": "電車が止まった場合は、バスで来てください。",
+    "example_en": "If the trains stop, please come by bus.",
     "item_id": "U45-G1"
    },
    {
     "pattern": "〜のに（逆接）",
     "meaning_en": "although / even though",
-    "example_ja": "約束したのに、彼は来ませんでした。",
-    "example_en": "Although he promised, he didn't come.",
+    "example_ja": "早く起きたのに、バスに間に合いませんでした。",
+    "example_en": "Although I got up early, I missed the bus.",
     "item_id": "U45-G2"
    }
   ]
@@ -1355,22 +1355,22 @@
    {
     "pattern": "〜ところです",
     "meaning_en": "about to / in the middle of / just did",
-    "example_ja": "今、出かけるところです。",
-    "example_en": "I'm just about to go out.",
+    "example_ja": "今、パンを焼いているところです。",
+    "example_en": "I'm baking bread right now.",
     "item_id": "U46-G1"
    },
    {
     "pattern": "〜たばかりです",
     "meaning_en": "just did",
-    "example_ja": "日本に来たばかりです。",
-    "example_en": "I've just come to Japan.",
+    "example_ja": "この店は先週開いたばかりです。",
+    "example_en": "This shop only opened last week.",
     "item_id": "U46-G2"
    },
    {
     "pattern": "〜はずです",
     "meaning_en": "should be / expected",
-    "example_ja": "荷物は明日届くはずです。",
-    "example_en": "The package should arrive tomorrow.",
+    "example_ja": "兄は今日休みだから、家にいるはずです。",
+    "example_en": "My older brother is off today, so he should be at home.",
     "item_id": "U46-G3"
    }
   ]
@@ -1384,15 +1384,15 @@
    {
     "pattern": "〜そうです（伝聞）",
     "meaning_en": "I hear that",
-    "example_ja": "天気予報によると、明日は雨だそうです。",
-    "example_en": "According to the forecast, it'll rain tomorrow.",
+    "example_ja": "兄の話では、あの映画はおもしろくないそうです。",
+    "example_en": "According to my older brother, that film isn't interesting.",
     "item_id": "U47-G1"
    },
    {
     "pattern": "〜ようです",
     "meaning_en": "it seems",
-    "example_ja": "だれか来たようです。",
-    "example_en": "It seems someone has come.",
+    "example_ja": "となりの家は留守のようです。",
+    "example_en": "It seems nobody is home next door.",
     "item_id": "G0109"
    }
   ]
@@ -1406,15 +1406,15 @@
    {
     "pattern": "使役形",
     "meaning_en": "make / let someone do",
-    "example_ja": "子どもに野菜を食べさせます。",
-    "example_en": "I make my child eat vegetables.",
+    "example_ja": "父は妹に皿を洗わせました。",
+    "example_en": "My father made my younger sister wash the dishes.",
     "item_id": "U48-G1"
    },
    {
     "pattern": "〜させていただけませんか",
     "meaning_en": "could you let me ~",
-    "example_ja": "明日休ませていただけませんか。",
-    "example_en": "Could you let me take tomorrow off?",
+    "example_ja": "ここで少し待たせていただけませんか。",
+    "example_en": "Could you let me wait here for a little while?",
     "item_id": "U48-G2"
    }
   ]
@@ -1428,15 +1428,15 @@
    {
     "pattern": "尊敬語（いらっしゃる・召し上がる・おっしゃる）",
     "meaning_en": "honorific verbs",
-    "example_ja": "部長はもうお帰りになりました。",
-    "example_en": "The manager has already gone home.",
+    "example_ja": "先生は毎朝パンを召し上がります。",
+    "example_en": "My teacher eats bread every morning.",
     "item_id": "U49-G1"
    },
    {
     "pattern": "お〜になります",
     "meaning_en": "honorific pattern",
-    "example_ja": "社長がお話しになります。",
-    "example_en": "The president will speak.",
+    "example_ja": "お客様は二階でお待ちになっています。",
+    "example_en": "The customer is waiting on the second floor.",
     "item_id": "U49-G2"
    }
   ]
@@ -1450,15 +1450,15 @@
    {
     "pattern": "謙譲語（まいる・いただく・申す）",
     "meaning_en": "humble verbs",
-    "example_ja": "明日、そちらへまいります。",
-    "example_en": "I will come to your office tomorrow.",
+    "example_ja": "先生のお宅でお茶をいただきました。",
+    "example_en": "I had tea at my teacher's home.",
     "item_id": "U50-G1"
    },
    {
     "pattern": "お〜します",
     "meaning_en": "humble pattern",
-    "example_ja": "資料をお送りします。",
-    "example_en": "I will send you the materials.",
+    "example_ja": "明日の予定をお知らせします。",
+    "example_en": "I will let you know tomorrow's schedule.",
     "item_id": "U50-G2"
    }
   ]
