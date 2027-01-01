@@ -2284,5 +2284,1011 @@
   },
   "source": "generated",
   "is_mock": false
+ },
+ {
+  "id": "N5_B-102",
+  "level": "N5",
+  "unit": 18,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "わたしは 中国語の うたを（　）ことが できます。",
+  "reading_kana": "わたしは ちゅうごくごの うたを うたう ことが できます。",
+  "options": [
+   "うたい",
+   "うたう",
+   "うたって",
+   "うたいます"
+  ],
+  "answer_index": 1,
+  "explanation": "Use the dictionary form before ことができます: うたいます → うたう.",
+  "extra_example": {
+   "ja": "かんじを 書く ことが できます。",
+   "en": "I can write kanji."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U18-G1"
+ },
+ {
+  "id": "N5_B-103",
+  "level": "N5",
+  "unit": 18,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "あさ はやく（　）ことが できません。",
+  "reading_kana": "あさ はやく おきる ことが できません。",
+  "options": [
+   "おきて",
+   "おき",
+   "おきます",
+   "おきる"
+  ],
+  "answer_index": 3,
+  "explanation": "The dictionary form of おきます is おきる. ことができません needs the dictionary form before it.",
+  "extra_example": {
+   "ja": "くらいですから、よく 見る ことが できません。",
+   "en": "It's dark, so I can't see well."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U18-G1"
+ },
+ {
+  "id": "N5_B-104",
+  "level": "N5",
+  "unit": 18,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "うちへ（　）まえに、電話を して ください。",
+  "reading_kana": "うちへ くる まえに、でんわを して ください。",
+  "options": [
+   "来る",
+   "来て",
+   "来た",
+   "来ます"
+  ],
+  "answer_index": 0,
+  "explanation": "Use the dictionary form before まえに, even for past events. The dictionary form of 来ます is 来る (くる).",
+  "extra_example": {
+   "ja": "日本へ 来る まえに、日本語を べんきょうしました。",
+   "en": "I studied Japanese before coming to Japan."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U18-G4"
+ },
+ {
+  "id": "N5_B-105",
+  "level": "N5",
+  "unit": 18,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "わたしは 日本語の 本を 読む（　）が できます。",
+  "reading_kana": "わたしは にほんごの ほんを よむ ことが できます。",
+  "options": [
+   "もの",
+   "とき",
+   "こと",
+   "ところ"
+  ],
+  "answer_index": 2,
+  "explanation": "Dictionary form + ことができます = can do. こと turns the verb into a noun.",
+  "extra_example": {
+   "ja": "五百メートル およぐ ことが できます。",
+   "en": "I can swim 500 metres."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U18-G2"
+ },
+ {
+  "id": "N5_B-106",
+  "level": "N5",
+  "unit": 18,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "この カードで かいものを する ことが（　）。",
+  "reading_kana": "この カードで かいものを する ことが できます。",
+  "options": [
+   "います",
+   "できます",
+   "なります",
+   "行きます"
+  ],
+  "answer_index": 1,
+  "explanation": "〜ことができます also says what is possible: you can shop with this card.",
+  "extra_example": {
+   "ja": "ここで きっぷを かう ことが できます。",
+   "en": "You can buy tickets here."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U18-G2"
+ },
+ {
+  "id": "N5_B-107",
+  "level": "N5",
+  "unit": 18,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "あねは スキーが（　）。",
+  "reading_kana": "あねは スキーが できます。",
+  "options": [
+   "できます",
+   "します",
+   "のります",
+   "なります"
+  ],
+  "answer_index": 0,
+  "explanation": "Noun + ができます = can do. します takes を: スキーをします.",
+  "extra_example": {
+   "ja": "ちちは えいごが できます。",
+   "en": "My father can speak English."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U18-G2"
+ },
+ {
+  "id": "N5_B-108",
+  "level": "N5",
+  "unit": 18,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "わたしの しゅみは 山で とりを 見る（　）。",
+  "reading_kana": "わたしの しゅみは やまで とりを みる ことです。",
+  "options": [
+   "です",
+   "ものです",
+   "ことが できます",
+   "ことです"
+  ],
+  "answer_index": 3,
+  "explanation": "しゅみは〜ことです. A verb needs こと before です, so 見るです is a common mistake.",
+  "extra_example": {
+   "ja": "しゅみは うたを うたう ことです。",
+   "en": "My hobby is singing."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "G0072"
+ },
+ {
+  "id": "N5_B-109",
+  "level": "N5",
+  "unit": 18,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "A「しゅみは なんですか。」B「ケーキを（　）ことです。」",
+  "reading_kana": "しゅみは なんですか。ケーキを つくる ことです。",
+  "options": [
+   "つくり",
+   "つくって",
+   "つくる",
+   "つくります"
+  ],
+  "answer_index": 2,
+  "explanation": "Use the dictionary form before こと: つくります → つくる.",
+  "extra_example": {
+   "ja": "しゅみは ふるい 車を 見る ことです。",
+   "en": "My hobby is looking at old cars."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "G0072"
+ },
+ {
+  "id": "N5_B-110",
+  "level": "N5",
+  "unit": 18,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "ねる（　）、まどを しめます。",
+  "reading_kana": "ねる まえに、まどを しめます。",
+  "options": [
+   "あとで",
+   "まえに",
+   "てから",
+   "より"
+  ],
+  "answer_index": 1,
+  "explanation": "Dictionary form + まえに = before doing. てから needs the te-form and means 'after'.",
+  "extra_example": {
+   "ja": "食べる まえに、てを あらいます。",
+   "en": "I wash my hands before eating."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U18-G4"
+ },
+ {
+  "id": "N5_B-111",
+  "level": "N5",
+  "unit": 18,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "しょくじ（　）まえに、くすりを のみます。",
+  "reading_kana": "しょくじの まえに、くすりを のみます。",
+  "options": [
+   "に",
+   "を",
+   "が",
+   "の"
+  ],
+  "answer_index": 3,
+  "explanation": "Noun + の + まえに = before the meal. Verbs don't take の: 食べるまえに.",
+  "extra_example": {
+   "ja": "しごとの まえに、コーヒーを のみます。",
+   "en": "I have coffee before work."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U18-G4"
+ },
+ {
+  "id": "N5_B-112",
+  "level": "N5",
+  "unit": 18,
+  "section": "vocabulary",
+  "format": "paraphrase",
+  "stem": "「ねる まえに、母に 電話しました。」と おなじ いみは？",
+  "reading_kana": "ねる まえに、ははに でんわしました。",
+  "options": [
+   "ねました。それから、母に 電話しました。",
+   "母は 電話しました。それから、ねました。",
+   "母に 電話しました。それから、ねました。",
+   "ねましたから、母に 電話しませんでした。"
+  ],
+  "answer_index": 2,
+  "explanation": "AまえにB means B happens first: the call came first, then sleep. In the option with 母は, the mother makes the call.",
+  "extra_example": {
+   "ja": "かえる まえに、先生に ききました。",
+   "en": "I asked the teacher before going home."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U18-G4"
+ },
+ {
+  "id": "N5_B-113",
+  "level": "N5",
+  "unit": 19,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "わたしは ヘリコプターに（　）ことが あります。",
+  "reading_kana": "わたしは ヘリコプターに のった ことが あります。",
+  "options": [
+   "のった",
+   "のりた",
+   "のんだ",
+   "のいた"
+  ],
+  "answer_index": 0,
+  "explanation": "The た-form changes like the te-form: のって → のった. のんだ is from のむ (to drink).",
+  "extra_example": {
+   "ja": "この うたを 聞いた ことが あります。",
+   "en": "I have heard this song."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U19-G1"
+ },
+ {
+  "id": "N5_B-114",
+  "level": "N5",
+  "unit": 19,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "この 本を（　）ことが ありますか。",
+  "reading_kana": "この ほんを よんだ ことが ありますか。",
+  "options": [
+   "読った",
+   "読みた",
+   "読いた",
+   "読んだ"
+  ],
+  "answer_index": 3,
+  "explanation": "Verbs ending in む change to んだ: 読む → 読んだ.",
+  "extra_example": {
+   "ja": "おさけを のんだ ことが ありません。",
+   "en": "I have never drunk alcohol."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U19-G1"
+ },
+ {
+  "id": "N5_B-115",
+  "level": "N5",
+  "unit": 19,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "わたしは まだ ゆきを 見た ことが（　）。",
+  "reading_kana": "わたしは まだ ゆきを みた ことが ありません。",
+  "options": [
+   "しません",
+   "ありません",
+   "いません",
+   "できません"
+  ],
+  "answer_index": 1,
+  "explanation": "〜たことがありません = have never done. できません follows the dictionary form: 見ることができません.",
+  "extra_example": {
+   "ja": "ふねに のった ことが ありません。",
+   "en": "I have never been on a ship."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "G0073"
+ },
+ {
+  "id": "N5_B-116",
+  "level": "N5",
+  "unit": 19,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "A「おすしを 食べた ことが ありますか。」B「（　）。とても おいしかったです。」",
+  "reading_kana": "おすしを たべた ことが ありますか。はい、あります。とても おいしかったです。",
+  "options": [
+   "はい、います",
+   "いいえ、ありません",
+   "はい、あります",
+   "はい、できます"
+  ],
+  "answer_index": 2,
+  "explanation": "Answer ことがありますか with あります. B says it was tasty, so the answer is yes.",
+  "extra_example": {
+   "ja": "A「うみで およいだ ことが ありますか。」B「はい、あります。」",
+   "en": "A: Have you ever swum in the sea? B: Yes, I have."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "G0073"
+ },
+ {
+  "id": "N5_B-117",
+  "level": "N5",
+  "unit": 19,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "休みの 日は 本を 読んだり、（　）します。",
+  "reading_kana": "やすみの ひは ほんを よんだり、さんぽしたり します。",
+  "options": [
+   "さんぽして",
+   "さんぽしたり",
+   "さんぽする",
+   "さんぽした"
+  ],
+  "answer_index": 1,
+  "explanation": "〜たり〜たりします lists example activities. Each verb takes たり, and します comes at the end.",
+  "extra_example": {
+   "ja": "おんがくを 聞いたり、えを かいたり します。",
+   "en": "I do things like listen to music and draw."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "G0074"
+ },
+ {
+  "id": "N5_B-118",
+  "level": "N5",
+  "unit": 19,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "きのうは へやを そうじしたり、シャツを あらったり（　）。",
+  "reading_kana": "きのうは へやを そうじしたり、シャツを あらったり しました。",
+  "options": [
+   "しました",
+   "ありました",
+   "なりました",
+   "いました"
+  ],
+  "answer_index": 0,
+  "explanation": "〜たり〜たり always ends with する, and する shows the tense: しました.",
+  "extra_example": {
+   "ja": "きのうは テレビを 見たり、ねたり しました。",
+   "en": "Yesterday I did things like watch TV and sleep."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "G0074"
+ },
+ {
+  "id": "N5_B-119",
+  "level": "N5",
+  "unit": 19,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "くらく（　）ね。でんきを つけましょう。",
+  "reading_kana": "くらく なりましたね。でんきを つけましょう。",
+  "options": [
+   "いました",
+   "ありました",
+   "できました",
+   "なりました"
+  ],
+  "answer_index": 3,
+  "explanation": "い-adjective: い → く + なります = become. くらくなりました = it has got dark.",
+  "extra_example": {
+   "ja": "さむく なりましたね。",
+   "en": "It's got cold, hasn't it?"
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "G0063"
+ },
+ {
+  "id": "N5_B-120",
+  "level": "N5",
+  "unit": 19,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "この くつは（　）なりました。",
+  "reading_kana": "この くつは ふるく なりました。",
+  "options": [
+   "ふるいに",
+   "ふるくて",
+   "ふるく",
+   "ふるいく"
+  ],
+  "answer_index": 2,
+  "explanation": "Change い to く before なります: ふるい → ふるく. に is for nouns and な-adjectives.",
+  "extra_example": {
+   "ja": "みちが ひろく なりました。",
+   "en": "The road has become wider."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "G0063"
+ },
+ {
+  "id": "N5_B-121",
+  "level": "N5",
+  "unit": 19,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "むすこは ことし 小学生（　）なりました。",
+  "reading_kana": "むすこは ことし しょうがくせいに なりました。",
+  "options": [
+   "を",
+   "に",
+   "が",
+   "く"
+  ],
+  "answer_index": 1,
+  "explanation": "Noun + に + なります = become. く is for い-adjectives.",
+  "extra_example": {
+   "ja": "いもうとは 先生に なりました。",
+   "en": "My younger sister became a teacher."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "G0063"
+ },
+ {
+  "id": "N5_B-122",
+  "level": "N5",
+  "unit": 19,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "そうじを しましたから、へやが（　）なりました。",
+  "reading_kana": "そうじを しましたから、へやが きれいに なりました。",
+  "options": [
+   "きれいく",
+   "きれいで",
+   "きれいな",
+   "きれいに"
+  ],
+  "answer_index": 3,
+  "explanation": "きれい is a な-adjective, so it takes に: きれいになりました. It ends in い but is not an い-adjective.",
+  "extra_example": {
+   "ja": "よるは しずかに なります。",
+   "en": "It becomes quiet at night."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "G0063"
+ },
+ {
+  "id": "N5_B-123",
+  "level": "N5",
+  "unit": 19,
+  "section": "kanji",
+  "format": "kanji_reading",
+  "stem": "一人で【外国】へ 行った ことが ありません。",
+  "reading_kana": "ひとりで がいこくへ いった ことが ありません。",
+  "options": [
+   "がいこく",
+   "そとくに",
+   "がいごく",
+   "げこく"
+  ],
+  "answer_index": 0,
+  "explanation": "外国 = がいこく (foreign country). 外 alone is read そと.",
+  "extra_example": {
+   "ja": "外国の 友だちが います。",
+   "en": "I have friends from other countries."
+  },
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_B-124",
+  "level": "N5",
+  "unit": 20,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "A「きのう、テレビ 見た？」B「ううん、（　）。」",
+  "reading_kana": "きのう、テレビ みた？ううん、みなかった。",
+  "options": [
+   "見ない",
+   "見ないだった",
+   "見なかった",
+   "見た"
+  ],
+  "answer_index": 2,
+  "explanation": "The plain past negative is 〜なかった: 見ませんでした → 見なかった. 見ない means 'don't / won't watch'.",
+  "extra_example": {
+   "ja": "けさは なにも 食べなかった。",
+   "en": "I didn't eat anything this morning."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U20-G1"
+ },
+ {
+  "id": "N5_B-125",
+  "level": "N5",
+  "unit": 20,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "A「あした、いっしょに およぎに 行く？」B「うん、（　）。」",
+  "reading_kana": "あした、いっしょに およぎに いく？うん、いく。",
+  "options": [
+   "行く",
+   "行かない",
+   "行った",
+   "行くだ"
+  ],
+  "answer_index": 0,
+  "explanation": "うん (yes) with a future plan → 行く. Verbs never take だ: 行くだ is a mistake.",
+  "extra_example": {
+   "ja": "こんばん、電話する。",
+   "en": "I'll call you tonight."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U20-G1"
+ },
+ {
+  "id": "N5_B-126",
+  "level": "N5",
+  "unit": 20,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "A「りょこう、どうだった？」B「とても（　）よ。」",
+  "reading_kana": "りょこう、どうだった？とても たのしかったよ。",
+  "options": [
+   "たのしいだった",
+   "たのしかった",
+   "たのしだった",
+   "たのしくだった"
+  ],
+  "answer_index": 1,
+  "explanation": "The plain past of an い-adjective is 〜かった, without です. だった is for nouns and な-adjectives.",
+  "extra_example": {
+   "ja": "きのうは さむかった。",
+   "en": "It was cold yesterday."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U20-G1"
+ },
+ {
+  "id": "N5_B-127",
+  "level": "N5",
+  "unit": 20,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "A「あの 人、学生？」B「ううん、学生（　）。」",
+  "reading_kana": "あの ひと、がくせい？ううん、がくせいじゃ ない。",
+  "options": [
+   "くない",
+   "ない",
+   "くなくて",
+   "じゃ ない"
+  ],
+  "answer_index": 3,
+  "explanation": "Noun + じゃない is the plain form of じゃありません. くない is for い-adjectives.",
+  "extra_example": {
+   "ja": "きょうは 休みじゃ ない。",
+   "en": "Today isn't a day off."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U20-G1"
+ },
+ {
+  "id": "N5_B-128",
+  "level": "N5",
+  "unit": 20,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "A「いま、お金 ある？」B「ううん、（　）。」",
+  "reading_kana": "いま、おかね ある？ううん、ない。",
+  "options": [
+   "あらない",
+   "ない",
+   "あるない",
+   "ありない"
+  ],
+  "answer_index": 1,
+  "explanation": "The plain negative of ある is simply ない. あらない doesn't exist.",
+  "extra_example": {
+   "ja": "きょうは じゅぎょうが ない。",
+   "en": "There's no class today."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U20-G1"
+ },
+ {
+  "id": "N5_B-129",
+  "level": "N5",
+  "unit": 20,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "A「コーヒー、のむ？」B「（　）、のむ。ありがとう。」",
+  "reading_kana": "コーヒー、のむ？うん、のむ。ありがとう。",
+  "options": [
+   "ううん",
+   "いいえ",
+   "うん",
+   "でも"
+  ],
+  "answer_index": 2,
+  "explanation": "うん is casual 'yes'. ううん is casual 'no', so it doesn't fit のむ.",
+  "extra_example": {
+   "ja": "A「わかった？」B「うん、わかった。」",
+   "en": "A: Got it? B: Yes, got it."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U20-G2"
+ },
+ {
+  "id": "N5_B-130",
+  "level": "N5",
+  "unit": 20,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "A「けさ、なに 食べた？」B「パンを（　）。」",
+  "reading_kana": "けさ、なに たべた？パンを たべた。",
+  "options": [
+   "食べた",
+   "食べる",
+   "食べない",
+   "食べたい"
+  ],
+  "answer_index": 0,
+  "explanation": "The question is about this morning, so answer in the plain past: 食べた.",
+  "extra_example": {
+   "ja": "A「きのう、どこ 行った？」B「うみへ 行った。」",
+   "en": "A: Where did you go yesterday? B: I went to the sea."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U20-G2"
+ },
+ {
+  "id": "N5_B-131",
+  "level": "N5",
+  "unit": 20,
+  "section": "vocabulary",
+  "format": "paraphrase",
+  "stem": "「あした、ひま？」と おなじ いみは？",
+  "reading_kana": "あした、ひま？",
+  "options": [
+   "あしたは いそがしいですか。",
+   "あしたは ひまでしたか。",
+   "あしたは ひまじゃ ありません。",
+   "あしたは ひまですか。"
+  ],
+  "answer_index": 3,
+  "explanation": "In casual questions ですか disappears and the voice goes up: ひま？ = ひまですか。",
+  "extra_example": {
+   "ja": "これ、だれの？",
+   "en": "Whose is this?"
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U20-G2"
+ },
+ {
+  "id": "N5_B-132",
+  "level": "N5",
+  "unit": 20,
+  "section": "vocabulary",
+  "format": "paraphrase",
+  "stem": "「きのうは 雨だった。」と おなじ いみは？",
+  "reading_kana": "きのうは あめだった。",
+  "options": [
+   "きのうは 雨じゃ ありませんでした。",
+   "きのうは 雨でした。",
+   "きょうは 雨です。",
+   "きのうは ゆきでした。"
+  ],
+  "answer_index": 1,
+  "explanation": "だった is the plain form of でした: 雨だった = 雨でした.",
+  "extra_example": {
+   "ja": "むかし、ここは 学校だった。",
+   "en": "This used to be a school."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U20-G1"
+ },
+ {
+  "id": "N5_B-133",
+  "level": "N5",
+  "unit": 20,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "A「日よう日、なに する？」B「うちで ゆっくり（　）。」",
+  "reading_kana": "にちようび、なに する？うちで ゆっくり やすむ。",
+  "options": [
+   "休んだ",
+   "休まなかった",
+   "休む",
+   "休むだ"
+  ],
+  "answer_index": 2,
+  "explanation": "なにする？ asks about a plan, so use the plain non-past: 休む. Verbs never take だ.",
+  "extra_example": {
+   "ja": "A「ひる、なに 食べる？」B「パン 食べる。」",
+   "en": "A: What will you have for lunch? B: I'll have bread."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U20-G2"
+ },
+ {
+  "id": "N5_B-135",
+  "level": "N5",
+  "unit": 21,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "この みちは、よる あぶない（　）おもいます。",
+  "reading_kana": "この みちは、よる あぶないと おもいます。",
+  "options": [
+   "を",
+   "に",
+   "が",
+   "と"
+  ],
+  "answer_index": 3,
+  "explanation": "と marks what you think: plain form + とおもいます.",
+  "extra_example": {
+   "ja": "この もんだいは むずかしいと おもいます。",
+   "en": "I think this question is difficult."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "G0075"
+ },
+ {
+  "id": "N5_B-136",
+  "level": "N5",
+  "unit": 21,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "この アプリは べんり（　）おもいます。",
+  "reading_kana": "この アプリは べんりだと おもいます。",
+  "options": [
+   "なと",
+   "だと",
+   "いと",
+   "のと"
+  ],
+  "answer_index": 1,
+  "explanation": "Nouns and な-adjectives need だ before と: べんりだとおもいます. な is used only before a noun.",
+  "extra_example": {
+   "ja": "あの 人は 先生だと おもいます。",
+   "en": "I think that person is a teacher."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "G0075"
+ },
+ {
+  "id": "N5_B-137",
+  "level": "N5",
+  "unit": 21,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "先生は かぜですから、きょうは（　）と おもいます。",
+  "reading_kana": "せんせいは かぜですから、きょうは こないと おもいます。",
+  "options": [
+   "来ない",
+   "来る",
+   "来た",
+   "来たい"
+  ],
+  "answer_index": 0,
+  "explanation": "Put the plain form before とおもいます. The teacher has a cold, so 'won't come' (来ない) fits.",
+  "extra_example": {
+   "ja": "あしたは 雨が ふらないと おもいます。",
+   "en": "I don't think it will rain tomorrow."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "G0075"
+ },
+ {
+  "id": "N5_B-138",
+  "level": "N5",
+  "unit": 21,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "A「この えを（　）おもいますか。」B「とても いいと おもいます。」",
+  "reading_kana": "この えを どう おもいますか。とても いいと おもいます。",
+  "options": [
+   "なに",
+   "どんな",
+   "どう",
+   "どれ"
+  ],
+  "answer_index": 2,
+  "explanation": "Ask for an opinion with どうおもいますか. なに is a common mistake from English 'what do you think?'.",
+  "extra_example": {
+   "ja": "日本の 電車を どう おもいますか。",
+   "en": "What do you think of Japanese trains?"
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "G0075"
+ },
+ {
+  "id": "N5_B-139",
+  "level": "N5",
+  "unit": 21,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "母は あした しごとが 休みだ（　）いいました。",
+  "reading_kana": "ははは あした しごとが やすみだと いいました。",
+  "options": [
+   "を",
+   "と",
+   "に",
+   "が"
+  ],
+  "answer_index": 1,
+  "explanation": "と marks what was said: plain form + といいました.",
+  "extra_example": {
+   "ja": "おとうとは おなかが いたいと いいました。",
+   "en": "My younger brother said his stomach hurt."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "G0076"
+ },
+ {
+  "id": "N5_B-140",
+  "level": "N5",
+  "unit": 21,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "友だちは わたしに「ありがとう」と（　）。",
+  "reading_kana": "ともだちは わたしに「ありがとう」と いいました。",
+  "options": [
+   "見ました",
+   "あいました",
+   "もちました",
+   "いいました"
+  ],
+  "answer_index": 3,
+  "explanation": "「 」 + といいました quotes someone's exact words.",
+  "extra_example": {
+   "ja": "あかちゃんが「ママ」と いいました。",
+   "en": "The baby said 'Mama'."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "G0076"
+ },
+ {
+  "id": "N5_B-142",
+  "level": "N5",
+  "unit": 21,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "A「きょうは あついでしょう？」B「ええ、（　）。」",
+  "reading_kana": "きょうは あついでしょう？ええ、とても あついです。",
+  "options": [
+   "とても さむいです",
+   "あつくないです",
+   "とても あついです",
+   "あつかったですか"
+  ],
+  "answer_index": 2,
+  "explanation": "〜でしょう？ asks the listener to agree: 'It's hot today, isn't it?' ええ shows that B agrees.",
+  "extra_example": {
+   "ja": "A「つかれたでしょう？」B「ええ、すこし。」",
+   "en": "A: You're tired, aren't you? B: Yes, a little."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "G0077"
+ },
+ {
+  "id": "N5_B-144",
+  "level": "N5",
+  "unit": 21,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "きょうは たくさん はたらきましたね。（　）でしょう？",
+  "reading_kana": "きょうは たくさん はたらきましたね。つかれたでしょう？",
+  "options": [
+   "つかれて",
+   "つかれ",
+   "つかれたい",
+   "つかれた"
+  ],
+  "answer_index": 3,
+  "explanation": "Plain form + でしょう？: 'You're tired, aren't you?' The te-form can't go before でしょう.",
+  "extra_example": {
+   "ja": "この ケーキ、おいしいでしょう？",
+   "en": "This cake is good, isn't it?"
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "G0077"
+ },
+ {
+  "id": "N5_B-145",
+  "level": "N5",
+  "unit": 21,
+  "section": "kanji",
+  "format": "kanji_reading",
+  "stem": "この みせは すこし【高い】と おもいます。",
+  "reading_kana": "この みせは すこし たかいと おもいます。",
+  "options": [
+   "たかい",
+   "たがい",
+   "だかい",
+   "たこい"
+  ],
+  "answer_index": 0,
+  "explanation": "高い = たかい (expensive, high).",
+  "extra_example": {
+   "ja": "あの 山は 高いです。",
+   "en": "That mountain is high."
+  },
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_B-146",
+  "level": "N5",
+  "unit": 21,
+  "section": "reading",
+  "format": "reading_short",
+  "stem": "あした、学生は なにを もって 行きますか。",
+  "reading_kana": "せんせいは きょう、「あしたは テストです。ペンを もって きて ください。じしょは つかっては いけません。」と いいました。あした、がくせいは なにを もって いきますか。",
+  "options": [
+   "じしょ",
+   "ペンと じしょ",
+   "ペン",
+   "本"
+  ],
+  "answer_index": 2,
+  "explanation": "The teacher said ペンをもってきてください (please bring a pen). Dictionaries may not be used.",
+  "extra_example": {
+   "ja": "おべんとうを もって きて ください。",
+   "en": "Please bring a packed lunch."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "passage": "先生は きょう、「あしたは テストです。ペンを もって 来て ください。じしょは つかっては いけません。」と いいました。"
  }
 ]
