@@ -36,10 +36,10 @@ the counts per unit and the cut order are in `docs/STEP_BY_STEP.md`.
 Decided 2027-01-01: original content is CC BY-SA 4.0; workplace rows stay, not shown in the app; reports
 go to GitHub issues, with a Google Form after the launch; units 31-50 stay "Grammar notes only".
 
-**Next:** load units 14-17 into Supabase, then units 18-25 and the other launch blockers.
+**Next:** load units 18-21 into Supabase, then units 22-25 and the other launch blockers.
 
 ## Known problems
-- Only units 1-17 have questions (157 of about 1,200 planned). Data gaps are listed in Step 3.
+- Only units 1-21 have questions (199 of about 1,200 planned). Data gaps are listed in Step 3.
 - Four question formats in `PLAN.md` §2 are rejected by `validate.py`: usage, text grammar, medium
   reading and information retrieval. Ingestion accepts any format name (substeps 4.9-4.10).
 - The tanos.co.uk licence is unconfirmed and original content has no licence yet
