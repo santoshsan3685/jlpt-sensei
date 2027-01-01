@@ -1,0 +1,1381 @@
+[
+ {
+  "id": "N5_B-001",
+  "level": "N5",
+  "unit": 9,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "わたしは ねこ（　）すきです。",
+  "reading_kana": "わたしは ねこが すきです。",
+  "options": [
+   "を",
+   "が",
+   "に",
+   "で"
+  ],
+  "answer_index": 1,
+  "explanation": "好きです takes が for the thing you like. を is tempting because English 'like' has an object, but すき is an adjective.",
+  "extra_example": {
+   "ja": "弟は サッカーが 好きです。",
+   "en": "My younger brother likes soccer."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U09-G1"
+ },
+ {
+  "id": "N5_B-002",
+  "level": "N5",
+  "unit": 9,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "母は 中国語（　）分かります。",
+  "reading_kana": "ははは ちゅうごくごが わかります。",
+  "options": [
+   "に",
+   "へ",
+   "が",
+   "と"
+  ],
+  "answer_index": 2,
+  "explanation": "分かります takes が for the thing you understand: 中国語が分かります.",
+  "extra_example": {
+   "ja": "わたしは かんじが すこし 分かります。",
+   "en": "I understand a few kanji."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U09-G1"
+ },
+ {
+  "id": "N5_B-003",
+  "level": "N5",
+  "unit": 9,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "あした テストが あります（　）、こんばん べんきょうします。",
+  "reading_kana": "あした テストが ありますから、こんばん べんきょうします。",
+  "options": [
+   "まで",
+   "など",
+   "から",
+   "より"
+  ],
+  "answer_index": 2,
+  "explanation": "Reason + から + result: there is a test, so I'll study. まで means 'until'.",
+  "extra_example": {
+   "ja": "さむいですから、まどを しめます。",
+   "en": "It's cold, so I'll close the window."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U09-G2"
+ },
+ {
+  "id": "N5_B-004",
+  "level": "N5",
+  "unit": 9,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "A「どうして きのう パーティーに 来ませんでしたか。」B「しごとが ありました（　）。」",
+  "reading_kana": "どうして きのう パーティーに きませんでしたか。しごとが ありましたから。",
+  "options": [
+   "だけ",
+   "から",
+   "まで",
+   "など"
+  ],
+  "answer_index": 1,
+  "explanation": "Answer どうして (why) with a sentence that ends in から (because).",
+  "extra_example": {
+   "ja": "A「どうして 食べませんか。」B「おなかが いっぱいですから。」",
+   "en": "A: Why aren't you eating? B: Because I'm full."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U09-G2"
+ },
+ {
+  "id": "N5_B-005",
+  "level": "N5",
+  "unit": 9,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "A「（　）きのう 学校を 休みましたか。」B「びょうきでしたから。」",
+  "reading_kana": "どうして きのう がっこうを やすみましたか。びょうきでしたから。",
+  "options": [
+   "どれ",
+   "どなた",
+   "どこ",
+   "どうして"
+  ],
+  "answer_index": 3,
+  "explanation": "B gives a reason with から, so A asked どうして (why).",
+  "extra_example": {
+   "ja": "どうして 日本語を べんきょうしますか。",
+   "en": "Why do you study Japanese?"
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U09-G3"
+ },
+ {
+  "id": "N5_B-007",
+  "level": "N5",
+  "unit": 9,
+  "section": "kanji",
+  "format": "kanji_reading",
+  "stem": "あには うたが【上手】です。",
+  "reading_kana": "あには うたが じょうずです。",
+  "options": [
+   "じょうしゅ",
+   "へた",
+   "うえて",
+   "じょうず"
+  ],
+  "answer_index": 3,
+  "explanation": "上手 = じょうず (good at). It is a special reading, so don't read it as うえ + て. へた is the opposite, 下手.",
+  "extra_example": {
+   "ja": "あねは りょうりが 上手です。",
+   "en": "My older sister is good at cooking."
+  },
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_B-008",
+  "level": "N5",
+  "unit": 9,
+  "section": "vocabulary",
+  "format": "context_vocab",
+  "stem": "わたしは うたが（　）です。だから、カラオケは あまり すきじゃ ありません。",
+  "reading_kana": "わたしは うたが へたです。だから、カラオケは あまり すきじゃ ありません。",
+  "options": [
+   "じょうず",
+   "へた",
+   "にぎやか",
+   "しずか"
+  ],
+  "answer_index": 1,
+  "explanation": "だから (so) links the reason to not liking karaoke: the speaker is bad at singing (へた). じょうず (good at) doesn't fit that reason.",
+  "extra_example": {
+   "ja": "わたしは えが へたです。",
+   "en": "I'm bad at drawing."
+  },
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_B-009",
+  "level": "N5",
+  "unit": 9,
+  "section": "kanji",
+  "format": "orthography",
+  "stem": "わたしは 日本語が すこし【わかります】。",
+  "reading_kana": "わたしは にほんごが すこし わかります。",
+  "options": [
+   "今かります",
+   "切かります",
+   "分かります",
+   "公かります"
+  ],
+  "answer_index": 2,
+  "explanation": "わかります is 分かります. 切 looks similar because it contains 刀, but it is used in 切ります (cut).",
+  "extra_example": {
+   "ja": "この もんだいは 分かりますか。",
+   "en": "Do you understand this question?"
+  },
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_B-010",
+  "level": "N5",
+  "unit": 9,
+  "section": "vocabulary",
+  "format": "paraphrase",
+  "stem": "「いそがしいですから、えいがを 見ません。」と おなじ いみは？",
+  "reading_kana": "いそがしいですから、えいがを みません。",
+  "options": [
+   "いそがしいですが、えいがを 見ます。",
+   "えいがを 見ました。だから、いそがしいです。",
+   "ひまです。だから、えいがを 見ません。",
+   "いそがしいです。だから、えいがを 見ません。"
+  ],
+  "answer_index": 3,
+  "explanation": "A から B and A。だから B both give A as the reason for B. In the first option が means 'but', and the person does watch the film.",
+  "extra_example": {
+   "ja": "つかれました。だから、早く ねます。",
+   "en": "I'm tired, so I'll go to bed early."
+  },
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_B-011",
+  "level": "N5",
+  "unit": 10,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "テーブルの 上に りんごが（　）。",
+  "reading_kana": "テーブルの うえに りんごが あります。",
+  "options": [
+   "います",
+   "あります",
+   "いきます",
+   "します"
+  ],
+  "answer_index": 1,
+  "explanation": "Use あります for things. います is for people and animals.",
+  "extra_example": {
+   "ja": "はこの 中に かぎが あります。",
+   "en": "There is a key in the box."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U10-G1"
+ },
+ {
+  "id": "N5_B-012",
+  "level": "N5",
+  "unit": 10,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "あそこに 男の子（　）います。",
+  "reading_kana": "あそこに おとこのこが います。",
+  "options": [
+   "が",
+   "を",
+   "で",
+   "へ"
+  ],
+  "answer_index": 0,
+  "explanation": "With います, the person who is there takes が. を needs an action on an object.",
+  "extra_example": {
+   "ja": "こうえんに 犬が います。",
+   "en": "There is a dog in the park."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U10-G1"
+ },
+ {
+  "id": "N5_B-013",
+  "level": "N5",
+  "unit": 10,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "あの 木の 下に だれが（　）か。",
+  "reading_kana": "あの きの したに だれが いますか。",
+  "options": [
+   "あります",
+   "です",
+   "します",
+   "います"
+  ],
+  "answer_index": 3,
+  "explanation": "だれ asks about a person, so use います, not あります.",
+  "extra_example": {
+   "ja": "きょうしつに だれが いますか。",
+   "en": "Who is in the classroom?"
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U10-G1"
+ },
+ {
+  "id": "N5_B-014",
+  "level": "N5",
+  "unit": 10,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "きっさてんは 2かいに あります。本やは 1かいに あります。本やは きっさてんの（　）に あります。",
+  "reading_kana": "きっさてんは にかいに あります。ほんやは いっかいに あります。ほんやは きっさてんの したに あります。",
+  "options": [
+   "上",
+   "中",
+   "下",
+   "前"
+  ],
+  "answer_index": 2,
+  "explanation": "The first floor is under the second, so the bookshop is below (下) the café. 上 is the other way round.",
+  "extra_example": {
+   "ja": "いすの 下に かばんが あります。",
+   "en": "There is a bag under the chair."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U10-G2"
+ },
+ {
+  "id": "N5_B-015",
+  "level": "N5",
+  "unit": 10,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "かぎは ポケットの（　）に あります。",
+  "reading_kana": "かぎは ポケットの なかに あります。",
+  "options": [
+   "中",
+   "前",
+   "後ろ",
+   "となり"
+  ],
+  "answer_index": 0,
+  "explanation": "A key is kept inside a pocket: ポケットの中.",
+  "extra_example": {
+   "ja": "かばんの 中に さいふが あります。",
+   "en": "There is a wallet in the bag."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U10-G2"
+ },
+ {
+  "id": "N5_B-016",
+  "level": "N5",
+  "unit": 10,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "スーパーで たまご（　）やさいなどを かいました。",
+  "reading_kana": "スーパーで たまごや やさいなどを かいました。",
+  "options": [
+   "が",
+   "で",
+   "を",
+   "や"
+  ],
+  "answer_index": 3,
+  "explanation": "A や B など lists some examples from a longer list.",
+  "extra_example": {
+   "ja": "へやに テレビや ベッドなどが あります。",
+   "en": "There is a TV, a bed and so on in the room."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "G0069"
+ },
+ {
+  "id": "N5_B-017",
+  "level": "N5",
+  "unit": 10,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "かばんの 中に 本や ノート（　）が あります。",
+  "reading_kana": "かばんの なかに ほんや ノートなどが あります。",
+  "options": [
+   "ごろ",
+   "など",
+   "から",
+   "より"
+  ],
+  "answer_index": 1,
+  "explanation": "など (and so on) often follows a list made with や. ごろ is used with times.",
+  "extra_example": {
+   "ja": "いちごや ぶどうなどを 食べました。",
+   "en": "I ate strawberries, grapes and so on."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "G0069"
+ },
+ {
+  "id": "N5_B-018",
+  "level": "N5",
+  "unit": 10,
+  "section": "kanji",
+  "format": "kanji_reading",
+  "stem": "車の【後ろ】に ねこが います。",
+  "reading_kana": "くるまの うしろに ねこが います。",
+  "options": [
+   "あとろ",
+   "うじろ",
+   "うしろ",
+   "ごろ"
+  ],
+  "answer_index": 2,
+  "explanation": "後ろ = うしろ (behind). 後 alone can be read あと, but with ろ it is うしろ.",
+  "extra_example": {
+   "ja": "いえの 後ろに 山が あります。",
+   "en": "There is a mountain behind the house."
+  },
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_B-019",
+  "level": "N5",
+  "unit": 10,
+  "section": "kanji",
+  "format": "orthography",
+  "stem": "へやの【そと】は さむいです。",
+  "reading_kana": "へやの そとは さむいです。",
+  "options": [
+   "外",
+   "多",
+   "名",
+   "夕"
+  ],
+  "answer_index": 0,
+  "explanation": "そと (outside) is 外. 多, 名 and 夕 contain the same shape, but mean 'many', 'name' and 'evening'.",
+  "extra_example": {
+   "ja": "子どもは 外で あそびます。",
+   "en": "The children play outside."
+  },
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_B-020",
+  "level": "N5",
+  "unit": 10,
+  "section": "vocabulary",
+  "format": "context_vocab",
+  "stem": "うちの となりに（　）が あります。そこで てがみを 出します。",
+  "reading_kana": "うちの となりに ゆうびんきょくが あります。そこで てがみを だします。",
+  "options": [
+   "としょかん",
+   "びょういん",
+   "ゆうびんきょく",
+   "えき"
+  ],
+  "answer_index": 2,
+  "explanation": "You send letters (てがみを 出します) at a post office, ゆうびんきょく.",
+  "extra_example": {
+   "ja": "ゆうびんきょくで きってを 買いました。",
+   "en": "I bought stamps at the post office."
+  },
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_B-021",
+  "level": "N5",
+  "unit": 11,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "はがきを 三（　）ください。",
+  "reading_kana": "はがきを さんまい ください。",
+  "options": [
+   "ほん",
+   "だい",
+   "まい",
+   "にん"
+  ],
+  "answer_index": 2,
+  "explanation": "Thin, flat things such as postcards are counted with まい. ほん is for long, thin things.",
+  "extra_example": {
+   "ja": "シャツを 二まい かいました。",
+   "en": "I bought two shirts."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U11-G1"
+ },
+ {
+  "id": "N5_B-022",
+  "level": "N5",
+  "unit": 11,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "きょうしつに 学生が 四（　）います。",
+  "reading_kana": "きょうしつに がくせいが よにん います。",
+  "options": [
+   "にん",
+   "まい",
+   "だい",
+   "ほん"
+  ],
+  "answer_index": 0,
+  "explanation": "People are counted with にん (人). 四人 is read よにん.",
+  "extra_example": {
+   "ja": "うちに 子どもが 三人 います。",
+   "en": "There are three children in my house."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U11-G1"
+ },
+ {
+  "id": "N5_B-023",
+  "level": "N5",
+  "unit": 11,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "A「りんごは いくつ ありますか。」B「（　）あります。」",
+  "reading_kana": "りんごは いくつ ありますか。みっつ あります。",
+  "options": [
+   "さんにん",
+   "さんだい",
+   "さんまい",
+   "みっつ"
+  ],
+  "answer_index": 3,
+  "explanation": "いくつ asks for a number with つ: ひとつ, ふたつ, みっつ. さんにん is for people.",
+  "extra_example": {
+   "ja": "たまごを 四つ ください。",
+   "en": "Four eggs, please."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U11-G1"
+ },
+ {
+  "id": "N5_B-024",
+  "level": "N5",
+  "unit": 11,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "うちに 車が 二（　）あります。",
+  "reading_kana": "うちに くるまが にだい あります。",
+  "options": [
+   "さつ",
+   "だい",
+   "まい",
+   "にん"
+  ],
+  "answer_index": 1,
+  "explanation": "Cars and machines are counted with だい. さつ is for books.",
+  "extra_example": {
+   "ja": "きょうしつに パソコンが 五だい あります。",
+   "en": "There are five computers in the classroom."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U11-G1"
+ },
+ {
+  "id": "N5_B-025",
+  "level": "N5",
+  "unit": 11,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "きのう ペンを 二（　）かいました。",
+  "reading_kana": "きのう ペンを にほん かいました。",
+  "options": [
+   "だい",
+   "さつ",
+   "まい",
+   "ほん"
+  ],
+  "answer_index": 3,
+  "explanation": "Long, thin things such as pens are counted with ほん. まい is for flat things.",
+  "extra_example": {
+   "ja": "かさが 二本 あります。",
+   "en": "There are two umbrellas."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U11-G1"
+ },
+ {
+  "id": "N5_B-026",
+  "level": "N5",
+  "unit": 11,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "一しゅうかんに 三（　）、プールで およぎます。",
+  "reading_kana": "いっしゅうかんに さんかい、プールで およぎます。",
+  "options": [
+   "まい",
+   "かい",
+   "だい",
+   "さつ"
+  ],
+  "answer_index": 1,
+  "explanation": "かい (回) counts how many times: three times a week.",
+  "extra_example": {
+   "ja": "一年に 一かい、国へ かえります。",
+   "en": "I go back to my country once a year."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U11-G2"
+ },
+ {
+  "id": "N5_B-027",
+  "level": "N5",
+  "unit": 11,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "一日（　）三かい、くすりを のみます。",
+  "reading_kana": "いちにちに さんかい、くすりを のみます。",
+  "options": [
+   "に",
+   "を",
+   "が",
+   "と"
+  ],
+  "answer_index": 0,
+  "explanation": "Period + に + number of times: 一日に三かい = three times a day.",
+  "extra_example": {
+   "ja": "一か月に 二かい、母に 電話します。",
+   "en": "I call my mother twice a month."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U11-G2"
+ },
+ {
+  "id": "N5_B-029",
+  "level": "N5",
+  "unit": 11,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "きのうの パーティーは 五人（　）でした。とても しずかでした。",
+  "reading_kana": "きのうの パーティーは ごにんだけでした。とても しずかでした。",
+  "options": [
+   "ごろ",
+   "だけ",
+   "より",
+   "へ"
+  ],
+  "answer_index": 1,
+  "explanation": "だけ (only) fits a small, quiet party. ごろ is used with points in time, not with people.",
+  "extra_example": {
+   "ja": "休みは 日よう日だけです。",
+   "en": "My only day off is Sunday."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "G0040"
+ },
+ {
+  "id": "N5_B-030",
+  "level": "N5",
+  "unit": 11,
+  "section": "kanji",
+  "format": "kanji_reading",
+  "stem": "つくえの 上に けしゴムが【五つ】あります。",
+  "reading_kana": "つくえの うえに けしゴムが いつつ あります。",
+  "options": [
+   "いっつ",
+   "ごつ",
+   "むっつ",
+   "いつつ"
+  ],
+  "answer_index": 3,
+  "explanation": "五つ = いつつ (five things). Unlike みっつ and むっつ (six), it has no small っ.",
+  "extra_example": {
+   "ja": "いすが 五つ あります。",
+   "en": "There are five chairs."
+  },
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_B-031",
+  "level": "N5",
+  "unit": 12,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "きのうは とても（　）。",
+  "reading_kana": "きのうは とても さむかったです。",
+  "options": [
+   "さむいでした",
+   "さむかったです",
+   "さむいです",
+   "さむくてです"
+  ],
+  "answer_index": 1,
+  "explanation": "The past of an い-adjective is 〜かったです. さむいでした is a common mistake.",
+  "extra_example": {
+   "ja": "えいがは おもしろかったです。",
+   "en": "The film was interesting."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U12-G1"
+ },
+ {
+  "id": "N5_B-032",
+  "level": "N5",
+  "unit": 12,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "きのうの テストは かんたん（　）。",
+  "reading_kana": "きのうの テストは かんたんでした。",
+  "options": [
+   "でした",
+   "かったです",
+   "くなかったです",
+   "だったでした"
+  ],
+  "answer_index": 0,
+  "explanation": "かんたん is a な-adjective, so its past is かんたんでした. 〜かったです is for い-adjectives.",
+  "extra_example": {
+   "ja": "きのうの こうえんは しずかでした。",
+   "en": "The park was quiet yesterday."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U12-G1"
+ },
+ {
+  "id": "N5_B-033",
+  "level": "N5",
+  "unit": 12,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "この かばんは あの かばん（　）高いです。",
+  "reading_kana": "この かばんは あの かばんより たかいです。",
+  "options": [
+   "だけ",
+   "まで",
+   "より",
+   "から"
+  ],
+  "answer_index": 2,
+  "explanation": "AはBより〜 means A is more 〜 than B.",
+  "extra_example": {
+   "ja": "電車は バスより はやいです。",
+   "en": "The train is faster than the bus."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U12-G2"
+ },
+ {
+  "id": "N5_B-034",
+  "level": "N5",
+  "unit": 12,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "わたしは にく（　）さかなの ほうが すきです。",
+  "reading_kana": "わたしは にくより さかなの ほうが すきです。",
+  "options": [
+   "に",
+   "から",
+   "を",
+   "より"
+  ],
+  "answer_index": 3,
+  "explanation": "BよりAのほうが = A more than B. The speaker prefers fish to meat.",
+  "extra_example": {
+   "ja": "夏より 冬の ほうが すきです。",
+   "en": "I like winter more than summer."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U12-G2"
+ },
+ {
+  "id": "N5_B-035",
+  "level": "N5",
+  "unit": 12,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "A「コーヒーと こうちゃと（　）が いいですか。」B「コーヒーが いいです。」",
+  "reading_kana": "コーヒーと こうちゃと どちらが いいですか。コーヒーが いいです。",
+  "options": [
+   "どなた",
+   "どちら",
+   "どこ",
+   "いくら"
+  ],
+  "answer_index": 1,
+  "explanation": "Use どちら to ask about a choice between two things.",
+  "extra_example": {
+   "ja": "土よう日と 日よう日と どちらが いいですか。",
+   "en": "Which is better, Saturday or Sunday?"
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U12-G3"
+ },
+ {
+  "id": "N5_B-036",
+  "level": "N5",
+  "unit": 12,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "A「電車と バスと どちらが はやいですか。」B「電車の（　）が はやいです。」",
+  "reading_kana": "でんしゃと バスと どちらが はやいですか。でんしゃの ほうが はやいです。",
+  "options": [
+   "ほう",
+   "ところ",
+   "とき",
+   "など"
+  ],
+  "answer_index": 0,
+  "explanation": "Answer a どちら question with 〜のほうが.",
+  "extra_example": {
+   "ja": "こちらの ほうが 安いです。",
+   "en": "This one is cheaper."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U12-G3"
+ },
+ {
+  "id": "N5_B-037",
+  "level": "N5",
+  "unit": 12,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "日本の 山の（　）で、ふじさんが 一ばん 高いです。",
+  "reading_kana": "にほんの やまの なかで、ふじさんが いちばん たかいです。",
+  "options": [
+   "上",
+   "前",
+   "下",
+   "中"
+  ],
+  "answer_index": 3,
+  "explanation": "〜の中で sets the group you compare: of all the mountains in Japan.",
+  "extra_example": {
+   "ja": "かぞくの 中で、父が 一ばん 早く おきます。",
+   "en": "In my family, my father gets up earliest."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U12-G4"
+ },
+ {
+  "id": "N5_B-038",
+  "level": "N5",
+  "unit": 12,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "食べものの 中で、なにが（　）すきですか。",
+  "reading_kana": "たべものの なかで、なにが いちばん すきですか。",
+  "options": [
+   "より",
+   "だけ",
+   "いちばん",
+   "あまり"
+  ],
+  "answer_index": 2,
+  "explanation": "〜の中で goes with いちばん (the most). より compares just two things.",
+  "extra_example": {
+   "ja": "スポーツの 中で、サッカーが いちばん すきです。",
+   "en": "Of all sports, I like soccer the most."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U12-G4"
+ },
+ {
+  "id": "N5_B-039",
+  "level": "N5",
+  "unit": 12,
+  "section": "kanji",
+  "format": "kanji_reading",
+  "stem": "【先月】は とても いそがしかったです。",
+  "reading_kana": "せんげつは とても いそがしかったです。",
+  "options": [
+   "せんがつ",
+   "さきげつ",
+   "せんげつ",
+   "ぜんげつ"
+  ],
+  "answer_index": 2,
+  "explanation": "先月 = せんげつ (last month). 月 is げつ here, but がつ in month names such as 一月 (いちがつ).",
+  "extra_example": {
+   "ja": "先月、日本へ 来ました。",
+   "en": "I came to Japan last month."
+  },
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_B-040",
+  "level": "N5",
+  "unit": 12,
+  "section": "vocabulary",
+  "format": "context_vocab",
+  "stem": "きのうは 雨でした。（　）、きょうは いい 天気です。",
+  "reading_kana": "きのうは あめでした。でも、きょうは いい てんきです。",
+  "options": [
+   "だから",
+   "でも",
+   "では",
+   "どうして"
+  ],
+  "answer_index": 1,
+  "explanation": "でも (but) joins two things that contrast: rain yesterday, good weather today. だから means 'so'.",
+  "extra_example": {
+   "ja": "この みせは 安いです。でも、おいしくないです。",
+   "en": "This place is cheap, but the food isn't good."
+  },
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_B-041",
+  "level": "N5",
+  "unit": 13,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "わたしは あたらしい 車（　）ほしいです。",
+  "reading_kana": "わたしは あたらしい くるまが ほしいです。",
+  "options": [
+   "が",
+   "で",
+   "に",
+   "へ"
+  ],
+  "answer_index": 0,
+  "explanation": "ほしいです takes が for the thing you want.",
+  "extra_example": {
+   "ja": "大きい つくえが ほしいです。",
+   "en": "I want a big desk."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U13-G1"
+ },
+ {
+  "id": "N5_B-042",
+  "level": "N5",
+  "unit": 13,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "A「たんじょう日に なにが（　）ですか。」B「とけいが ほしいです。」",
+  "reading_kana": "たんじょうびに なにが ほしいですか。とけいが ほしいです。",
+  "options": [
+   "ほしく",
+   "ほしくて",
+   "ほし",
+   "ほしい"
+  ],
+  "answer_index": 3,
+  "explanation": "ほしい is an い-adjective, so it goes straight before です.",
+  "extra_example": {
+   "ja": "今、なにが いちばん ほしいですか。",
+   "en": "What do you want most right now?"
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U13-G1"
+ },
+ {
+  "id": "N5_B-043",
+  "level": "N5",
+  "unit": 13,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "あついですね。つめたい ものを（　）です。",
+  "reading_kana": "あついですね。つめたい ものを のみたいです。",
+  "options": [
+   "のむたい",
+   "のみたい",
+   "のみますたい",
+   "のみて"
+  ],
+  "answer_index": 1,
+  "explanation": "Take ます off and add たい: のみます → のみたい.",
+  "extra_example": {
+   "ja": "うみで およぎたいです。",
+   "en": "I want to swim in the sea."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U13-G2"
+ },
+ {
+  "id": "N5_B-044",
+  "level": "N5",
+  "unit": 13,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "きょうは つかれましたから、どこへも（　）です。",
+  "reading_kana": "きょうは つかれましたから、どこへも いきたくないです。",
+  "options": [
+   "行きたい",
+   "行かないたい",
+   "行きたくない",
+   "行くない"
+  ],
+  "answer_index": 2,
+  "explanation": "どこへも needs a negative. 行きたい becomes 行きたくない, like an い-adjective.",
+  "extra_example": {
+   "ja": "きょうは なにも 食べたくないです。",
+   "en": "I don't want to eat anything today."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U13-G2"
+ },
+ {
+  "id": "N5_B-045",
+  "level": "N5",
+  "unit": 13,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "デパートへ かばんを（　）行きます。",
+  "reading_kana": "デパートへ かばんを かいに いきます。",
+  "options": [
+   "かうに",
+   "かいを",
+   "かいへ",
+   "かいに"
+  ],
+  "answer_index": 3,
+  "explanation": "Purpose = verb without ます + に: かいます → かいに行きます.",
+  "extra_example": {
+   "ja": "としょかんへ 本を かりに 行きます。",
+   "en": "I'm going to the library to borrow books."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U13-G3"
+ },
+ {
+  "id": "N5_B-046",
+  "level": "N5",
+  "unit": 13,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "こうえんへ さんぽ（　）行きます。",
+  "reading_kana": "こうえんへ さんぽに いきます。",
+  "options": [
+   "を",
+   "に",
+   "が",
+   "と"
+  ],
+  "answer_index": 1,
+  "explanation": "With an activity noun such as さんぽ (a walk), add に before 行きます.",
+  "extra_example": {
+   "ja": "スーパーへ かいものに 行きます。",
+   "en": "I'm going to the supermarket to do some shopping."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U13-G3"
+ },
+ {
+  "id": "N5_B-047",
+  "level": "N5",
+  "unit": 13,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "A「どこへ 行きますか。」B「レストランへ ひるごはんを（　）行きます。」",
+  "reading_kana": "どこへ いきますか。レストランへ ひるごはんを たべに いきます。",
+  "options": [
+   "食べに",
+   "食べるに",
+   "食べてに",
+   "食べたに"
+  ],
+  "answer_index": 0,
+  "explanation": "食べます → 食べに行きます = go to eat. The dictionary form 食べる can't be used here.",
+  "extra_example": {
+   "ja": "友だちと えいがを 見に 行きます。",
+   "en": "I'm going to see a film with a friend."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U13-G3"
+ },
+ {
+  "id": "N5_B-048",
+  "level": "N5",
+  "unit": 13,
+  "section": "kanji",
+  "format": "kanji_reading",
+  "stem": "いい【天気】ですから、外で 食べたいです。",
+  "reading_kana": "いい てんきですから、そとで たべたいです。",
+  "options": [
+   "でんき",
+   "てんぎ",
+   "てんき",
+   "げんき"
+  ],
+  "answer_index": 2,
+  "explanation": "天気 = てんき (weather). でんき is 電気 (electricity), and げんき means 'well, lively'.",
+  "extra_example": {
+   "ja": "あしたの 天気は どうですか。",
+   "en": "How will the weather be tomorrow?"
+  },
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_B-049",
+  "level": "N5",
+  "unit": 13,
+  "section": "vocabulary",
+  "format": "context_vocab",
+  "stem": "のどが かわきました。（　）を のみたいです。",
+  "reading_kana": "のどが かわきました。みずを のみたいです。",
+  "options": [
+   "みず",
+   "パン",
+   "ごはん",
+   "かばん"
+  ],
+  "answer_index": 0,
+  "explanation": "のどが かわきました means 'I'm thirsty'. Water (みず) is the only thing here you drink.",
+  "extra_example": {
+   "ja": "つめたい 水を ください。",
+   "en": "Cold water, please."
+  },
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_B-050",
+  "level": "N5",
+  "unit": 13,
+  "section": "vocabulary",
+  "format": "context_vocab",
+  "stem": "つかれましたね。あの きっさてんで すこし（　）。",
+  "reading_kana": "つかれましたね。あの きっさてんで すこし やすみましょう。",
+  "options": [
+   "はたらきましょう",
+   "およぎましょう",
+   "かえりましょう",
+   "やすみましょう"
+  ],
+  "answer_index": 3,
+  "explanation": "When you're tired, you rest (やすみます) in a café.",
+  "extra_example": {
+   "ja": "日よう日は うちで 休みます。",
+   "en": "I rest at home on Sundays."
+  },
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_B-051",
+  "level": "N5",
+  "unit": 1,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "わたし（　）学生です。",
+  "reading_kana": "わたしは がくせいです。",
+  "options": [
+   "を",
+   "は",
+   "に",
+   "で"
+  ],
+  "answer_index": 1,
+  "explanation": "は marks the topic: 'As for me, I'm a student.'",
+  "extra_example": {
+   "ja": "わたしは かいしゃいんです。",
+   "en": "I'm an office worker."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "G0001"
+ },
+ {
+  "id": "N5_B-052",
+  "level": "N5",
+  "unit": 2,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "A「それは なんですか。」B「（　）は わたしの じしょです。」",
+  "reading_kana": "それは なんですか。これは わたしの じしょです。",
+  "options": [
+   "この",
+   "どれ",
+   "これ",
+   "だれ"
+  ],
+  "answer_index": 2,
+  "explanation": "A says それ because the thing is near B. To B it is これ. この needs a noun after it.",
+  "extra_example": {
+   "ja": "これは わたしの かさです。",
+   "en": "This is my umbrella."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "G0002"
+ },
+ {
+  "id": "N5_B-053",
+  "level": "N5",
+  "unit": 2,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "（　）は だれの かばんですか。",
+  "reading_kana": "これは だれの かばんですか。",
+  "options": [
+   "これ",
+   "この",
+   "どの",
+   "だれ"
+  ],
+  "answer_index": 0,
+  "explanation": "これ stands alone before は. この and どの need a noun: このかばん.",
+  "extra_example": {
+   "ja": "それは だれの 本ですか。",
+   "en": "Whose book is that?"
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "G0002"
+ },
+ {
+  "id": "N5_B-054",
+  "level": "N5",
+  "unit": 2,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "A「それは 日本語の 本ですか。」B「いいえ、（　）。」",
+  "reading_kana": "それは にほんごの ほんですか。いいえ、そうじゃ ありません。",
+  "options": [
+   "そうです",
+   "そうですか",
+   "そうですね",
+   "そうじゃ ありません"
+  ],
+  "answer_index": 3,
+  "explanation": "After いいえ, say そうじゃありません (no, it isn't). そうです goes with はい.",
+  "extra_example": {
+   "ja": "A「学生ですか。」B「いいえ、そうじゃ ありません。」",
+   "en": "A: Are you a student? B: No, I'm not."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "G0006"
+ },
+ {
+  "id": "N5_B-055",
+  "level": "N5",
+  "unit": 2,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "A「あの 人は 先生ですか。」B「はい、（　）です。」",
+  "reading_kana": "あの ひとは せんせいですか。はい、そうです。",
+  "options": [
+   "どう",
+   "そう",
+   "それ",
+   "どれ"
+  ],
+  "answer_index": 1,
+  "explanation": "はい、そうです = Yes, that's right. それ points at a thing, so it can't be used for a person.",
+  "extra_example": {
+   "ja": "A「エンジニアですか。」B「はい、そうです。」",
+   "en": "A: Are you an engineer? B: Yes, I am."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "G0006"
+ },
+ {
+  "id": "N5_B-056",
+  "level": "N5",
+  "unit": 3,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "A「すみません、トイレは どこですか。」B「（　）です。」",
+  "reading_kana": "すみません、トイレは どこですか。あそこです。",
+  "options": [
+   "だれ",
+   "あの",
+   "あそこ",
+   "どこ"
+  ],
+  "answer_index": 2,
+  "explanation": "あそこ = over there. あの needs a noun after it.",
+  "extra_example": {
+   "ja": "エレベーターは あそこです。",
+   "en": "The lift is over there."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "G0007"
+ },
+ {
+  "id": "N5_B-057",
+  "level": "N5",
+  "unit": 3,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "（　）は しょくどうです。ここで ひるごはんを 食べます。",
+  "reading_kana": "ここは しょくどうです。ここで ひるごはんを たべます。",
+  "options": [
+   "ここ",
+   "この",
+   "どこ",
+   "だれ"
+  ],
+  "answer_index": 0,
+  "explanation": "ここ = this place. この needs a noun after it.",
+  "extra_example": {
+   "ja": "ここは わたしの へやです。",
+   "en": "This is my room."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "G0007"
+ },
+ {
+  "id": "N5_B-058",
+  "level": "N5",
+  "unit": 4,
+  "section": "kanji",
+  "format": "kanji_reading",
+  "stem": "今【九時】です。",
+  "reading_kana": "いま くじです。",
+  "options": [
+   "きゅうじ",
+   "くうじ",
+   "きゅじ",
+   "くじ"
+  ],
+  "answer_index": 3,
+  "explanation": "九 is read く before 時: 九時 = くじ. In other places it is often きゅう.",
+  "extra_example": {
+   "ja": "しごとは 九時からです。",
+   "en": "Work starts at nine."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U04-G1"
+ },
+ {
+  "id": "N5_B-059",
+  "level": "N5",
+  "unit": 4,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "いま 四時 三十（　）です。",
+  "reading_kana": "いま よじ さんじゅっぷんです。",
+  "options": [
+   "ふん",
+   "ぷん",
+   "ぶん",
+   "じ"
+  ],
+  "answer_index": 1,
+  "explanation": "After 十, 分 (minutes) is read ぷん: さんじゅっぷん. ふん is used after numbers such as 二 and 五.",
+  "extra_example": {
+   "ja": "いま 一時 十分です。",
+   "en": "It's ten past one."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U04-G1"
+ },
+ {
+  "id": "N5_B-060",
+  "level": "N5",
+  "unit": 8,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "A「きょうとは（　）ところですか。」B「しずかな ところです。」",
+  "reading_kana": "きょうとは どんな ところですか。しずかな ところです。",
+  "options": [
+   "どう",
+   "どれ",
+   "どんな",
+   "どちら"
+  ],
+  "answer_index": 2,
+  "explanation": "どんな + noun asks what something is like. どう has no noun after it: どうですか.",
+  "extra_example": {
+   "ja": "どんな 本を 読みますか。",
+   "en": "What kind of books do you read?"
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U08-G4"
+ }
+]

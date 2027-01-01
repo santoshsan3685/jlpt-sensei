@@ -8,4 +8,4 @@ COPY . .
 RUN useradd --system app
 USER app
 ENV PATH="/srv/.venv/bin:$PATH"
-CMD ["sh", "-c", "exec uvicorn app.main:app --host 0.0.0.0 --port ${PORT:-8000} --proxy-headers --forwarded-allow-ips='*'"]
+CMD ["sh", "-c", "exec uvicorn app.main:app --host 0.0.0.0 --port ${PORT:-8000} --no-proxy-headers"]
