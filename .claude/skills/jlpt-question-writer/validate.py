@@ -38,9 +38,12 @@ N4_KANJI = (
     "堂試借験質貸"
 )
 ALLOWED_KANJI = {"N5": set(N5_KANJI), "N4": set(N5_KANJI + N4_KANJI)}
-# Kept by the owner (2027-01-01): N5_A was written before this rule, and 上手 is an N5 word.
+# Kept by the owner (2027-01-01): these N5_A items predate this rule, and 上手 is an N5 word.
 # Add an id only when the owner approves it.
-KANJI_RULE_EXEMPT = ("N5_A-", "N5_B-007")
+KANJI_RULE_EXEMPT = {
+    *(f"N5_A-{n:03}" for n in (4, 8, 22, 24, 25, 26, 30, 31, 34, 36, 39, 45, 46, 50, 53, 59, 60, 62)),
+    "N5_B-007",
+}
 OVERLAP_N = 8          # character n-gram length for source-copy check
 OVERLAP_MAX = 0.35     # max share of an item's n-grams found in private sources
 DUP_MAX = 0.8          # max Jaccard similarity between two items' stems
@@ -58,7 +61,7 @@ def jaccard(a: set[str], b: set[str]) -> float:
 def check_kanji(p: str, item: dict) -> list[str]:
     """Learners must be able to read everything. Only wrong spellings in orthography may go higher."""
     allowed = ALLOWED_KANJI.get(item["level"])
-    if allowed is None or str(item.get("id", "")).startswith(KANJI_RULE_EXEMPT):
+    if allowed is None or item.get("id") in KANJI_RULE_EXEMPT:
         return []
     text = item["stem"] + item.get("passage", "")
     for i, option in enumerate(item["options"]):
