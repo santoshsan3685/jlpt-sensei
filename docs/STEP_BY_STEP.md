@@ -20,6 +20,51 @@ understand it*.
 
 ---
 
+## Beta launch checklist (target: end of 3 January 2027)
+**In:** N5 units 1-25, and N4 units 26-30 as a preview.
+**Out:** login, mock tests, tutor, any live LLM call. New questions use the current explanation format;
+4.9-4.11 move to after the launch.
+
+**1. Finish the deployment**
+- [x] 4.5 Render
+- [ ] 4.6 Vercel and CORS: a full round on a phone, and the score appears
+- [ ] 4.7 Rate limit: a faked address doesn't get around it
+
+**2. Launch blockers**
+- [ ] About page with the EDRDG acknowledgement and the other data credits
+- [ ] Licence for the original content: CC BY-SA 4.0 (decided), written in `LICENSES.md` and on the About page
+- [x] 3.1 Workplace rows: kept, and not shown in the app (decided)
+- [ ] Beta badge, and wording that says N4 is a preview
+- [ ] "Report a problem" link: a GitHub issue that includes the question id
+
+**3. Content**, one unit at a time: units 9-25, then 26-30
+- [ ] Write 10 drafts with `jlpt-question-writer`, covering every grammar point; aim to keep about 8
+- [ ] `validate.py` passes
+- [ ] `jlpt-content-checker` solves a copy with the answers and explanations removed
+- [ ] Drop every mismatch or doubtful question. Don't fix it now
+- [ ] The owner skims the kept questions for naturalness and level
+- [ ] Record the counts below, load the batch, and play a sample
+- [ ] The same blind solve for the 64 questions in units 1-8, which never had one
+
+| Unit | Written | Dropped | Kept | Grammar points without a question |
+|---|---|---|---|---|
+| _filled in as units are finished_ | | | | |
+
+**4. Final audit and release**
+- [ ] Secret scan clean; no private textbook data in the files or the git history
+- [ ] CI green on `development`, then merge to `main`
+- [ ] Render and Vercel switched to `main`
+- [ ] Keep-alive secrets set, so the free database isn't paused
+- [ ] One full round on a phone on the public site
+
+**After the launch:** add a Google Form for reports, because most learners have no GitHub account.
+
+**If we fall behind, cut in this order:** units 26-30; then from 8 to 5 questions per unit, still covering
+every grammar point; then the last N5 units, which stay "Grammar notes only".
+**Never cut:** the credits and licence, the rate limit, the blind solve, the final audit.
+
+---
+
 ## Step 1: Understand the foundation (built)
 Start the database once with `docker compose up -d db`. Run the commands below from `backend/`.
 
@@ -47,7 +92,7 @@ Measured on 2026-12-28. Every substep adds an automatic check, so the problem ca
 
 | | Substep | Now | Works when |
 |---|---|---|---|
-| [ ] | 3.1 Confirm where the data came from (**you**) | 2,233 rows tagged `workplace-general`; some licences say "Check licence" | You confirm or remove rows; `LICENSES.md` has no open entries |
+| [ ] | 3.1 Confirm where the data came from (**you**) | The `workplace-general` tag is gone, its rows are still there; 597 rows are in workplace categories (IT, scrum, leave and so on). Two open licence entries: tanos.co.uk and our original content | You confirm or remove rows; `LICENSES.md` has no open entries |
 | [ ] | 3.2 Data quality report | Numbers are found by hand | One command prints every number in this table |
 | [ ] | 3.3 Add missing basic N5 words | 246 N5 words; 学生, 先生, 学校 and 駅 are missing | Every word tested in a question exists |
 | [ ] | 3.4 Link questions to items | 29 of 64 have no `item_id` | 0 without a link |
@@ -65,11 +110,11 @@ Measured on 2026-12-28. Every substep adds an automatic check, so the problem ca
 | [x] | 4.2 First PR and CI | What CI checks, and why PRs are stacked | All CI jobs are green |
 | [x] | 4.3 Merge the rest in order | Reading a diff; `/code-review` | `main` has all of it, CI green |
 | [x] | 4.4 Supabase | Connection pooler; running migrations remotely | Unit count is 50 in Supabase; anon can't read attempts |
-| [ ] | 4.5 Render | Containers, health checks, cold starts | The public `/health` URL answers |
+| [x] | 4.5 Render | Containers, health checks, cold starts | The public `/health` URL answers |
 | [ ] | 4.6 Vercel and CORS | Why a browser blocks other sites | You finish a round on your phone |
 | [ ] | 4.7 Check the rate limit | How proxies pass on the caller's address | A faked address doesn't get around the limit |
 
-Then, before writing more questions:
+After the beta launch (moved on 2027-01-01):
 
 | | Substep | Idea to learn | Works when |
 |---|---|---|---|
@@ -79,7 +124,7 @@ Then, before writing more questions:
 | [ ] | 4.11 Show the new formats and explanations | Designing for long text on a phone | One sample of each displays properly at phone width; each note stays with its option after shuffling |
 
 ## Step 5: More questions
-Repeat this small loop for each batch, starting with units 9-10.
+Repeat this small loop for each batch. For units 9-30, the beta launch checklist replaces it.
 
 | | Substep | Works when |
 |---|---|---|
@@ -141,6 +186,6 @@ The rule behind this step: **AI proposes, tests and evals decide, and a human ap
 ---
 
 ## Order and deadline
-There is no fixed launch date: Dec 31 may pass. Quality and understanding come first, so the full
-scope stays. The order is 1, 2, 3, 4, then 9.1-9.4, then 5 onwards. The app goes public after Step 4
-and grows from there.
+The public beta is due by the end of 3 January 2027, with the scope in the launch checklist. After it,
+quality and understanding come first again and there is no fixed date: 4.9-4.11, then the rest of
+Step 3, 9.1-9.4, and Step 5 onwards.

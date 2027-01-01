@@ -11,8 +11,11 @@ the plan (PR 13, 2026-12-30).
 Deployment (Step 4):
 - **Supabase: live**, Tokyo region, migration 0002. All content is loaded except the embeddings, and
   the public role can't read attempts.
-- **Render (API): next.** It will run in Singapore, so measure how long database queries take.
-- **Vercel (frontend): not started.**
+- **Render (API): live** at https://jlpt-sensei-api.onrender.com, in Singapore. It deploys from
+  `development` while we test; switch it to `main` before sharing the app. It uses the live database.
+  Measured 2027-01-01 from a Mac: about 0.08 s without the database, 0.3-0.5 s with it.
+- **Vercel (frontend): live** at https://jlpt-sensei-six.vercel.app, and the API accepts requests from it.
+  Still to do: a full round on a phone. No answer is known to have been saved on the live site yet.
 
 Work flow: a small branch from `development`, a PR with CI and a Claude review, then a merge commit.
 `development` goes to `main` by PR too. The owner does all git work.
@@ -20,8 +23,20 @@ Work flow: a small branch from `development`, a PR with CI and a Claude review, 
 Checked locally: 85 backend tests pass, frontend lint and build pass, and a full practice round works
 in Chrome at phone width. Real Voyage embeddings have never been run.
 
-**Next:** substep 4.5 (Render) in `docs/STEP_BY_STEP.md`, then 4.6 and 4.7. After that, 4.8-4.11
-prepare the question format before Step 5 adds more questions.
+## Current goal: public beta by the end of 3 January 2027
+Scope: N5 units 1-25, and N4 units 26-30 as a preview. No login, mock tests, tutor or live LLM calls.
+New questions keep the current explanation format; 4.9-4.11 come after the launch. The full checklist,
+the counts per unit and the cut order are in `docs/STEP_BY_STEP.md`.
+
+- [ ] 1. Finish 4.6 (round on a phone) and 4.7 (rate limit)
+- [ ] 2. Blockers: About page with credits, content licence, workplace rows, Beta badge, report link
+- [ ] 3. Content: units 9-25, then 26-30; write, validate, blind solve, drop mismatches
+- [ ] 4. Audit, CI green, merge to `main`, switch Render and Vercel to `main`
+
+Decided 2027-01-01: original content is CC BY-SA 4.0; workplace rows stay, not shown in the app; reports
+go to GitHub issues, with a Google Form after the launch; units 31-50 stay "Grammar notes only".
+
+**Next:** merge the rate limit fix, then repeat the live test on Render.
 
 ## Known problems
 - Only units 1-8 have questions (64 of about 1,200 planned). Data gaps are listed in Step 3.
@@ -30,7 +45,10 @@ prepare the question format before Step 5 adds more questions.
 - The tanos.co.uk licence is unconfirmed and original content has no licence yet
   (`data/open/LICENSES.md`).
 - Browser tests are not in the repo, so CI doesn't run them.
-- The per-client rate limit may be bypassed with a faked address. Check on Render (substep 4.7).
+- The per-client rate limit could be bypassed on Render with a faked `X-Forwarded-For` (measured
+  2027-01-01). The fix uses `CF-Connecting-IP`, which Cloudflare won't let callers set. Not yet checked
+  live: that Render passes this header on. If it doesn't, all learners share one limit (substep 4.7).
+- The first requests to a sleeping Render instance can return 502 instead of waiting.
 - `evals.yml` and `content-factory.yml` call `backend/evals` and `backend/factory`, which don't exist
   yet, so those workflows fail if they run.
 - `CLAUDE.md` mentions `/verify`, but the repo has no such skill.
@@ -47,11 +65,12 @@ prepare the question format before Step 5 adds more questions.
 - Settings come only from real environment variables; no dotenv file is loaded implicitly.
 - No vector index yet: at about 900 chunks an exact scan is fine.
 
-### Question schema (owner, 2027-01-01; build after Render is live)
+### Question schema (owner, 2027-01-01; build after the beta launch)
 - `explanation` becomes an object:
   - `summary`: why the answer is right. The 64 existing explanations move here unchanged.
   - `translation`: the question in English.
-  - `passage_translation`: optional, for the reading formats.
+  - `passage_translation`: optional, for any question with a passage (the reading formats and
+    `text_grammar`).
   - `word_glosses`: a list of `surface`, `reading` and `meaning`.
   - `option_notes`: all four, in stored option order, because options are shuffled on screen. Learners
     should see what every option means; the correct one can be short.

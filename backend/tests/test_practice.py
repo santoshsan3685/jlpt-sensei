@@ -1,6 +1,8 @@
 import uuid
+from pathlib import Path
 
 import pytest
+from fastapi import HTTPException, Request
 from sqlalchemy import func, select
 
 from app.api import deps
@@ -189,6 +191,61 @@ def test_too_many_answers_get_429_and_are_not_stored(client, session, monkeypatc
     monkeypatch.setattr(deps, "attempt_window", SlidingWindow(**caps))
     assert [answer(client).status_code for _ in range(2)] == [201, 429]
     assert count(session, Attempt) == 1
+
+
+def limited(headers: dict[str, str]) -> bool:
+    """Would this caller be refused by the current window?"""
+    scope = {
+        "type": "http",
+        "client": ("10.0.0.1", 1234),  # the host's proxy, the same for every caller
+        "headers": [(k.lower().encode(), v.encode()) for k, v in headers.items()],
+    }
+    try:
+        deps.limit_attempts(Request(scope))
+    except HTTPException as error:
+        assert error.status_code == 429
+        return True
+    return False
+
+
+@pytest.mark.parametrize(
+    ("first", "second", "refused"),
+    [
+        # A faked X-Forwarded-For doesn't make a caller look new.
+        (
+            {"CF-Connecting-IP": "203.0.113.9", "X-Forwarded-For": "6.6.6.6"},
+            {"CF-Connecting-IP": "203.0.113.9", "X-Forwarded-For": "7.7.7.7"},
+            True,
+        ),
+        ({"CF-Connecting-IP": "203.0.113.9"}, {"CF-Connecting-IP": "203.0.113.10"}, False),
+        # One IPv6 connection gets a whole /64 of addresses, so it counts as one caller.
+        ({"CF-Connecting-IP": "2001:db8:0:1::1"}, {"CF-Connecting-IP": "2001:db8:0:1::2"}, True),
+        ({"CF-Connecting-IP": "2001:db8:0:1::1"}, {"CF-Connecting-IP": "2001:db8:0:2::1"}, False),
+        # Without a usable Cloudflare address, everyone shares the proxy's limit.
+        ({"X-Forwarded-For": "6.6.6.6"}, {"X-Forwarded-For": "7.7.7.7"}, True),
+        ({"CF-Connecting-IP": "junk1"}, {"CF-Connecting-IP": "junk2"}, True),
+    ],
+)
+def test_limit_uses_the_address_cloudflare_reports(monkeypatch, first, second, refused):
+    monkeypatch.setattr(deps, "attempt_window", SlidingWindow(per_client=1, overall=9))
+    assert not limited(first)
+    assert limited(second) is refused
+
+
+def test_answers_are_limited_per_address(client, session, monkeypatch):
+    monkeypatch.setattr(deps, "attempt_window", SlidingWindow(per_client=1, overall=9))
+    statuses = []
+    for address in ("203.0.113.9", "203.0.113.9", "203.0.113.10"):
+        client.headers["CF-Connecting-IP"] = address
+        statuses.append(answer(client).status_code)
+    assert statuses == [201, 429, 201]
+    assert count(session, Attempt) == 2
+
+
+def test_server_ignores_forwarded_addresses():
+    """Uvicorn trusts them from some peers unless told not to, so the flag must be there."""
+    dockerfile = Path(__file__).parents[1] / "Dockerfile"
+    assert "--no-proxy-headers" in dockerfile.read_text()
 
 
 @pytest.fixture
