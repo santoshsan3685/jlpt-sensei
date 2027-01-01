@@ -62,12 +62,21 @@ Measured on 2026-12-28. Every substep adds an automatic check, so the problem ca
 | | Substep | Idea to learn | Works when |
 |---|---|---|---|
 | [ ] | 4.1 Log in to GitHub (**you**) | – | `gh auth status` says "Logged in" |
-| [ ] | 4.2 First PR and CI | What CI checks, and why PRs are stacked | All CI jobs are green |
-| [ ] | 4.3 Merge the rest in order | Reading a diff; `/code-review` | `main` has all of it, CI green |
-| [ ] | 4.4 Supabase | Connection pooler; running migrations remotely | Unit count is 50 in Supabase; anon can't read attempts |
+| [x] | 4.2 First PR and CI | What CI checks, and why PRs are stacked | All CI jobs are green |
+| [x] | 4.3 Merge the rest in order | Reading a diff; `/code-review` | `main` has all of it, CI green |
+| [x] | 4.4 Supabase | Connection pooler; running migrations remotely | Unit count is 50 in Supabase; anon can't read attempts |
 | [ ] | 4.5 Render | Containers, health checks, cold starts | The public `/health` URL answers |
 | [ ] | 4.6 Vercel and CORS | Why a browser blocks other sites | You finish a round on your phone |
 | [ ] | 4.7 Check the rate limit | How proxies pass on the caller's address | A faked address doesn't get around the limit |
+
+Then, before writing more questions:
+
+| | Substep | Idea to learn | Works when |
+|---|---|---|---|
+| [x] | 4.8 Decide the question schema (**you**) | Changing stored data once, not several times | The decision is written in `HANDOFF.md` |
+| [ ] | 4.9 Add the missing formats and the new explanation | One list of rules, used everywhere; changing live data without downtime | Valid samples of all 11 formats pass; the last three fail without a passage; all 64 questions convert with no text lost |
+| [ ] | 4.10 Check formats on ingestion | Rejecting bad data at the door | A misspelled format stops the load and nothing is written |
+| [ ] | 4.11 Show the new formats and explanations | Designing for long text on a phone | One sample of each displays properly at phone width; each note stays with its option after shuffling |
 
 ## Step 5: More questions
 Repeat this small loop for each batch, starting with units 9-10.
