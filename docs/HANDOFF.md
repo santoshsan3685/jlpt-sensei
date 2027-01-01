@@ -2,22 +2,31 @@
 
 Current state, for a new session, account or tool. Update it at the end of every working session.
 
-_Last updated: 2026-12-30_
+_Last updated: 2027-01-01_
 
 ## Where we are
-`development` has everything built so far: scaffold, schema, ingestion, practice and the plan. `main`
-still has only the starter files. Nothing is deployed.
+`main` and `development` both have everything built so far: scaffold, schema, ingestion, practice and
+the plan (PR 13, 2026-12-30).
+
+Deployment (Step 4):
+- **Supabase: live**, Tokyo region, migration 0002. All content is loaded except the embeddings, and
+  the public role can't read attempts.
+- **Render (API): next.** It will run in Singapore, so measure how long database queries take.
+- **Vercel (frontend): not started.**
 
 Work flow: a small branch from `development`, a PR with CI and a Claude review, then a merge commit.
-The owner does all git work. Before `main`: finish the fixes below, then Step 4 (deploy).
+`development` goes to `main` by PR too. The owner does all git work.
 
 Checked locally: 85 backend tests pass, frontend lint and build pass, and a full practice round works
 in Chrome at phone width. Real Voyage embeddings have never been run.
 
-**Next:** substep 1.1 in `docs/STEP_BY_STEP.md`.
+**Next:** substep 4.5 (Render) in `docs/STEP_BY_STEP.md`, then 4.6 and 4.7. After that, 4.8-4.11
+prepare the question format before Step 5 adds more questions.
 
 ## Known problems
 - Only units 1-8 have questions (64 of about 1,200 planned). Data gaps are listed in Step 3.
+- Four question formats in `PLAN.md` §2 are rejected by `validate.py`: usage, text grammar, medium
+  reading and information retrieval. Ingestion accepts any format name (substeps 4.9-4.10).
 - The tanos.co.uk licence is unconfirmed and original content has no licence yet
   (`data/open/LICENSES.md`).
 - Browser tests are not in the repo, so CI doesn't run them.
