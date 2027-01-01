@@ -27,8 +27,8 @@ understand it*.
 
 **1. Finish the deployment**
 - [x] 4.5 Render
-- [ ] 4.6 Vercel and CORS: a full round on a phone, and the score appears
-- [ ] 4.7 Rate limit: a faked address doesn't get around it
+- [x] 4.6 Vercel and CORS: a full round on a phone, and the score appears
+- [x] 4.7 Rate limit: a faked address doesn't get around it
 
 **2. Launch blockers**
 - [ ] About page with the EDRDG acknowledgement and the other data credits
@@ -44,11 +44,16 @@ understand it*.
 - [ ] Drop every mismatch or doubtful question. Don't fix it now
 - [ ] The owner skims the kept questions for naturalness and level
 - [ ] Record the counts below, load the batch, and play a sample
-- [ ] The same blind solve for the 64 questions in units 1-8, which never had one
+- [x] The same blind solve for the 64 questions in units 1-8, which never had one
 
 | Unit | Written | Dropped | Kept | Grammar points without a question |
 |---|---|---|---|---|
-| _filled in as units are finished_ | | | | |
+| 1-8 | 64 old, 10 new | 3 | 71 | none |
+| 9 | 10 | 1 | 9 | none |
+| 10 | 10 | 0 | 10 | none |
+| 11 | 10 | 1 | 9 | none |
+| 12 | 10 | 0 | 10 | none |
+| 13 | 10 | 0 | 10 | none |
 
 **4. Final audit and release**
 - [ ] Secret scan clean; no private textbook data in the files or the git history
@@ -111,8 +116,8 @@ Measured on 2026-12-28. Every substep adds an automatic check, so the problem ca
 | [x] | 4.3 Merge the rest in order | Reading a diff; `/code-review` | `main` has all of it, CI green |
 | [x] | 4.4 Supabase | Connection pooler; running migrations remotely | Unit count is 50 in Supabase; anon can't read attempts |
 | [x] | 4.5 Render | Containers, health checks, cold starts | The public `/health` URL answers |
-| [ ] | 4.6 Vercel and CORS | Why a browser blocks other sites | You finish a round on your phone |
-| [ ] | 4.7 Check the rate limit | How proxies pass on the caller's address | A faked address doesn't get around the limit |
+| [x] | 4.6 Vercel and CORS | Why a browser blocks other sites | You finish a round on your phone |
+| [x] | 4.7 Check the rate limit | How proxies pass on the caller's address | A faked address doesn't get around the limit |
 
 After the beta launch (moved on 2027-01-01):
 

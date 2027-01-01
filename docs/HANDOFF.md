@@ -15,7 +15,7 @@ Deployment (Step 4):
   `development` while we test; switch it to `main` before sharing the app. It uses the live database.
   Measured 2027-01-01 from a Mac: about 0.08 s without the database, 0.3-0.5 s with it.
 - **Vercel (frontend): live** at https://jlpt-sensei-six.vercel.app, and the API accepts requests from it.
-  Still to do: a full round on a phone. No answer is known to have been saved on the live site yet.
+  Practice on a phone works and the score is saved (owner, 2027-01-01).
 
 Work flow: a small branch from `development`, a PR with CI and a Claude review, then a merge commit.
 `development` goes to `main` by PR too. The owner does all git work.
@@ -28,7 +28,7 @@ Scope: N5 units 1-25, and N4 units 26-30 as a preview. No login, mock tests, tut
 New questions keep the current explanation format; 4.9-4.11 come after the launch. The full checklist,
 the counts per unit and the cut order are in `docs/STEP_BY_STEP.md`.
 
-- [ ] 1. Finish 4.6 (round on a phone) and 4.7 (rate limit)
+- [x] 1. Finish 4.6 (round on a phone) and 4.7 (rate limit)
 - [ ] 2. Blockers: About page with credits, content licence, workplace rows, Beta badge, report link
 - [ ] 3. Content: units 9-25, then 26-30; write, validate, blind solve, drop mismatches
 - [ ] 4. Audit, CI green, merge to `main`, switch Render and Vercel to `main`
@@ -36,18 +36,15 @@ the counts per unit and the cut order are in `docs/STEP_BY_STEP.md`.
 Decided 2027-01-01: original content is CC BY-SA 4.0; workplace rows stay, not shown in the app; reports
 go to GitHub issues, with a Google Form after the launch; units 31-50 stay "Grammar notes only".
 
-**Next:** merge the rate limit fix, then repeat the live test on Render.
+**Next:** load units 9-13 into Supabase, then units 14-25 and the other launch blockers.
 
 ## Known problems
-- Only units 1-8 have questions (64 of about 1,200 planned). Data gaps are listed in Step 3.
+- Only units 1-13 have questions (119 of about 1,200 planned). Data gaps are listed in Step 3.
 - Four question formats in `PLAN.md` §2 are rejected by `validate.py`: usage, text grammar, medium
   reading and information retrieval. Ingestion accepts any format name (substeps 4.9-4.10).
 - The tanos.co.uk licence is unconfirmed and original content has no licence yet
   (`data/open/LICENSES.md`).
 - Browser tests are not in the repo, so CI doesn't run them.
-- The per-client rate limit could be bypassed on Render with a faked `X-Forwarded-For` (measured
-  2027-01-01). The fix uses `CF-Connecting-IP`, which Cloudflare won't let callers set. Not yet checked
-  live: that Render passes this header on. If it doesn't, all learners share one limit (substep 4.7).
 - The first requests to a sleeping Render instance can return 502 instead of waiting.
 - `evals.yml` and `content-factory.yml` call `backend/evals` and `backend/factory`, which don't exist
   yet, so those workflows fail if they run.
@@ -63,6 +60,10 @@ go to GitHub issues, with a Google Form after the launch; units 31-50 stay "Gram
 - Learners are an anonymous browser ID until login exists.
 - Mock questions never become search chunks.
 - Settings come only from real environment variables; no dotenv file is loaded implicitly.
+- The answer limit uses `CF-Connecting-IP`. Checked live on 2027-01-01: faked headers don't get around
+  it, and a phone could save answers while another address was at its limit.
+- N5 questions use only N5 kanji, except the questions in `KANJI_RULE_EXEMPT` in `validate.py`.
+  The owner accepts a few exceptions when the word itself is N5, such as 上手.
 - No vector index yet: at about 900 chunks an exact scan is fine.
 
 ### Question schema (owner, 2027-01-01; build after the beta launch)

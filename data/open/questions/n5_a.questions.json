@@ -187,25 +187,6 @@
   "item_id": "U02-G4"
  },
  {
-  "id": "N5_A-011",
-  "level": "N5",
-  "unit": 2,
-  "section": "grammar",
-  "format": "grammar_form",
-  "stem": "A「これは 田中さんの かさですか。」B「はい、（　）です。」",
-  "options": [
-   "そう",
-   "この",
-   "それ",
-   "あの"
-  ],
-  "answer_index": 0,
-  "explanation": "はい、そうです = Yes, that's right.",
-  "source": "generated",
-  "is_mock": false,
-  "item_id": "G0006"
- },
- {
   "id": "N5_A-012",
   "level": "N5",
   "unit": 2,
@@ -358,7 +339,7 @@
   "unit": 3,
   "section": "kanji",
   "format": "kanji_reading",
-  "stem": "【三百】円ください。",
+  "stem": "この ノートは【三百】円です。",
   "options": [
    "さんひゃく",
    "さんびゃく",
@@ -369,25 +350,6 @@
   "explanation": "三百 has a sound change: さんびゃく.",
   "source": "generated",
   "is_mock": false
- },
- {
-  "id": "N5_A-021",
-  "level": "N5",
-  "unit": 3,
-  "section": "vocabulary",
-  "format": "context_vocab",
-  "stem": "うけつけは（　）です。こちらへ どうぞ。",
-  "options": [
-   "こちら",
-   "あちら",
-   "どちら",
-   "そちら"
-  ],
-  "answer_index": 0,
-  "explanation": "'This way, please' (こちらへどうぞ) shows reception is here: こちら.",
-  "source": "generated",
-  "is_mock": false,
-  "item_id": "U03-G2"
  },
  {
   "id": "N5_A-022",
@@ -1016,24 +978,6 @@
   ],
   "answer_index": 0,
   "explanation": "You cut (きります) paper with scissors.",
-  "source": "generated",
-  "is_mock": false
- },
- {
-  "id": "N5_A-056",
-  "level": "N5",
-  "unit": 7,
-  "section": "kanji",
-  "format": "orthography",
-  "stem": "父に ネクタイを【かりました】。",
-  "options": [
-   "借りました",
-   "貸りました",
-   "買りました",
-   "代りました"
-  ],
-  "answer_index": 0,
-  "explanation": "かります (borrow) is 借ります. 貸します is 'lend'.",
   "source": "generated",
   "is_mock": false
  },

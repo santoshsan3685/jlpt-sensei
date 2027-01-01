@@ -11,6 +11,9 @@ A JSON array of items matching `schema.json` (same folder). One item per questio
 ## Rules
 1. **Level discipline.** Use only vocabulary, kanji and grammar at or below the target level in the
    question stem and options. The tested point itself must be at the target level.
+   **Kanji:** use only kanji at or below the target level in stems, passages and options, and never
+   test a kanji above it. Write everything else in hiragana (N5: すき, てがみ, あに). Wrong spellings
+   in `orthography` options are the one exception. `validate.py` enforces this with its own list.
 2. **Real exam formats.** Pick one `format` per item:
    - `kanji_reading` — choose the reading of an underlined kanji word
    - `orthography` — choose the kanji for a kana word
