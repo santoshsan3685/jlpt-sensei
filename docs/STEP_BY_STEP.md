@@ -73,10 +73,10 @@ Then, before writing more questions:
 
 | | Substep | Idea to learn | Works when |
 |---|---|---|---|
-| [ ] | 4.8 Decide the question schema (**you**) | Changing stored data once, not several times | The decision is written in `HANDOFF.md` |
-| [ ] | 4.9 Add the missing formats | One list of rules, used everywhere | Valid samples of all 11 formats pass; the last three fail without a passage |
+| [x] | 4.8 Decide the question schema (**you**) | Changing stored data once, not several times | The decision is written in `HANDOFF.md` |
+| [ ] | 4.9 Add the missing formats and the new explanation | One list of rules, used everywhere; changing live data without downtime | Valid samples of all 11 formats pass; the last three fail without a passage; all 64 questions convert with no text lost |
 | [ ] | 4.10 Check formats on ingestion | Rejecting bad data at the door | A misspelled format stops the load and nothing is written |
-| [ ] | 4.11 Show the new formats | Designing for long text on a phone | One sample of each displays properly at phone width |
+| [ ] | 4.11 Show the new formats and explanations | Designing for long text on a phone | One sample of each displays properly at phone width; each note stays with its option after shuffling |
 
 ## Step 5: More questions
 Repeat this small loop for each batch, starting with units 9-10.

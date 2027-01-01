@@ -47,6 +47,25 @@ prepare the question format before Step 5 adds more questions.
 - Settings come only from real environment variables; no dotenv file is loaded implicitly.
 - No vector index yet: at about 900 chunks an exact scan is fine.
 
+### Question schema (owner, 2027-01-01; build after Render is live)
+- `explanation` becomes an object:
+  - `summary`: why the answer is right. The 64 existing explanations move here unchanged.
+  - `translation`: the question in English.
+  - `passage_translation`: optional, for the reading formats.
+  - `word_glosses`: a list of `surface`, `reading` and `meaning`.
+  - `option_notes`: all four, in stored option order, because options are shuffled on screen. Learners
+    should see what every option means; the correct one can be short.
+  - `tip`: optional.
+- English text is stored as locale maps (`{"en": "..."}`). English is required and is the fallback.
+  This covers questions only; unit titles and word meanings are not converted yet.
+- Review status is kept per language. The 64 existing questions start as `draft`, and drafts stay
+  visible until substep 3.9 is done. A draft may have missing parts; an approved question may not.
+- No `access` field: the questions are public, so it would protect nothing. No `version` field: a
+  question whose meaning changes gets a new id and the old one is retired.
+- Two PRs: first the rules, database change and conversion; then the screen layout. The new
+  explanation is added next to the old one, which is removed once the app has switched.
+- Substep 3.3 (basic words such as 学生) comes before the word glosses are written.
+
 ## Start on a new account or tool
 1. Clone the repo, check out `development`, and follow "Run locally" in `README.md`.
 2. Run `cd backend && uv run pytest -q`. Expect 85 passed before changing anything.
