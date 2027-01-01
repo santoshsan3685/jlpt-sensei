@@ -54,6 +54,10 @@ understand it*.
 | 11 | 10 | 1 | 9 | none |
 | 12 | 10 | 0 | 10 | none |
 | 13 | 10 | 0 | 10 | none |
+| 14 | 10 | 1 | 9 | none |
+| 15 | 10 | 0 | 10 | none |
+| 16 | 10 | 1 | 9 | none |
+| 17 | 11 | 1 | 10 | none |
 
 **4. Final audit and release**
 - [ ] Secret scan clean; no private textbook data in the files or the git history

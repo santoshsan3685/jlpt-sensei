@@ -1377,5 +1377,912 @@
   "source": "generated",
   "is_mock": false,
   "item_id": "U08-G4"
+ },
+ {
+  "id": "N5_B-061",
+  "level": "N5",
+  "unit": 14,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "れいぞうこの 中の ジュースを（　）ください。",
+  "reading_kana": "れいぞうこの なかの ジュースを のんで ください。",
+  "options": [
+   "のみて",
+   "のんで",
+   "のって",
+   "のいて"
+  ],
+  "answer_index": 1,
+  "explanation": "Verbs ending in む change to んで: のむ → のんで. のって is the te-form of のる (to ride).",
+  "extra_example": {
+   "ja": "この 本を 読んで ください。",
+   "en": "Please read this book."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "G0049"
+ },
+ {
+  "id": "N5_B-062",
+  "level": "N5",
+  "unit": 14,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "えいがは 七時からです。（　）ください。",
+  "reading_kana": "えいがは しちじからです。いそいで ください。",
+  "options": [
+   "いそいて",
+   "いそって",
+   "いそぎて",
+   "いそいで"
+  ],
+  "answer_index": 3,
+  "explanation": "Verbs ending in ぐ change to いで: いそぐ → いそいで. いて (without the two dots) is for verbs ending in く.",
+  "extra_example": {
+   "ja": "プールで およいで、うちへ かえりました。",
+   "en": "I swam in the pool and went home."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "G0049"
+ },
+ {
+  "id": "N5_B-063",
+  "level": "N5",
+  "unit": 14,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "はやく（　）ください。バスが 来ますよ。",
+  "reading_kana": "はやく いって ください。バスが きますよ。",
+  "options": [
+   "行って",
+   "行いて",
+   "行きて",
+   "行んで"
+  ],
+  "answer_index": 0,
+  "explanation": "行く is an exception: its te-form is 行って, not 行いて.",
+  "extra_example": {
+   "ja": "ゆうびんきょくへ 行って ください。",
+   "en": "Please go to the post office."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "G0049"
+ },
+ {
+  "id": "N5_B-065",
+  "level": "N5",
+  "unit": 14,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "すみません、その あおい ファイルを（　）ください。",
+  "reading_kana": "すみません、その あおい ファイルを とって ください。",
+  "options": [
+   "とります",
+   "とって",
+   "とる",
+   "とり"
+  ],
+  "answer_index": 1,
+  "explanation": "Use the te-form before ください: とる → とって. とってください = please pass it to me.",
+  "extra_example": {
+   "ja": "ドアを しめて ください。",
+   "en": "Please close the door."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "G0050"
+ },
+ {
+  "id": "N5_B-066",
+  "level": "N5",
+  "unit": 14,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "A「おじいさんは どこですか。」B「となりの へやです。今、テレビを（　）。」",
+  "reading_kana": "おじいさんは どこですか。となりの へやです。いま、テレビを みて います。",
+  "options": [
+   "見て います",
+   "見て ください",
+   "見ましょうか",
+   "見ませんか"
+  ],
+  "answer_index": 0,
+  "explanation": "今 + 〜ています = an action happening right now. 見ませんか is an invitation.",
+  "extra_example": {
+   "ja": "母は 今、電話を して います。",
+   "en": "My mother is on the phone now."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U14-G3"
+ },
+ {
+  "id": "N5_B-067",
+  "level": "N5",
+  "unit": 14,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "しずかに して ください。あかちゃんが（　）。",
+  "reading_kana": "しずかに して ください。あかちゃんが ねて います。",
+  "options": [
+   "ねて ください",
+   "ねませんか",
+   "ねましょうか",
+   "ねて います"
+  ],
+  "answer_index": 3,
+  "explanation": "The baby is sleeping now, so 〜ています fits. The other forms ask, invite or offer.",
+  "extra_example": {
+   "ja": "子どもたちは 外で あそんで います。",
+   "en": "The children are playing outside."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U14-G3"
+ },
+ {
+  "id": "N5_B-068",
+  "level": "N5",
+  "unit": 14,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "A「おもい にもつですね。一つ（　）。」B「ありがとう ございます。おねがいします。」",
+  "reading_kana": "おもい にもつですね。ひとつ もちましょうか。ありがとう ございます。おねがいします。",
+  "options": [
+   "もって いますか",
+   "もちましたか",
+   "もちましょうか",
+   "もって ください"
+  ],
+  "answer_index": 2,
+  "explanation": "〜ましょうか offers help: 'Shall I carry one?' B's thanks shows that A made an offer, not a request.",
+  "extra_example": {
+   "ja": "タクシーを よびましょうか。",
+   "en": "Shall I call a taxi?"
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "G0053"
+ },
+ {
+  "id": "N5_B-069",
+  "level": "N5",
+  "unit": 14,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "A「さむいですね。まどを しめましょうか。」B「（　）。」",
+  "reading_kana": "さむいですね。まどを しめましょうか。はい、おねがいします。",
+  "options": [
+   "はい、おねがいします",
+   "はい、しめて います",
+   "いいえ、しめて ください",
+   "はい、どういたしまして"
+  ],
+  "answer_index": 0,
+  "explanation": "Accept an offer with おねがいします. どういたしまして answers 'thank you', not an offer.",
+  "extra_example": {
+   "ja": "A「てつだいましょうか。」B「はい、おねがいします。」",
+   "en": "A: Shall I help? B: Yes, please."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "G0053"
+ },
+ {
+  "id": "N5_B-070",
+  "level": "N5",
+  "unit": 14,
+  "section": "kanji",
+  "format": "kanji_reading",
+  "stem": "父は 今、電話で【話して】います。",
+  "reading_kana": "ちちは いま、でんわで はなして います。",
+  "options": [
+   "かして",
+   "はなして",
+   "おして",
+   "さがして"
+  ],
+  "answer_index": 1,
+  "explanation": "話す = はなす (to speak), so 話して = はなして.",
+  "extra_example": {
+   "ja": "日本語で 話して ください。",
+   "en": "Please speak in Japanese."
+  },
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_B-071",
+  "level": "N5",
+  "unit": 15,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "A「ちょっと さむいですね。エアコンを（　）いいですか。」B「ええ、どうぞ。」",
+  "reading_kana": "ちょっと さむいですね。エアコンを けしても いいですか。ええ、どうぞ。",
+  "options": [
+   "けしも",
+   "けすも",
+   "けしても",
+   "けしたも"
+  ],
+  "answer_index": 2,
+  "explanation": "Te-form + もいいですか asks for permission: けす → けしても いいですか. The plain form けす can't be used before もいいですか.",
+  "extra_example": {
+   "ja": "この ペンを つかっても いいですか。",
+   "en": "May I use this pen?"
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U15-G1"
+ },
+ {
+  "id": "N5_B-072",
+  "level": "N5",
+  "unit": 15,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "A「この ちずを もらっても いいですか。」B「ええ、（　）。」",
+  "reading_kana": "この ちずを もらっても いいですか。ええ、どうぞ。",
+  "options": [
+   "どうぞ",
+   "いけません",
+   "ちがいます",
+   "もらいません"
+  ],
+  "answer_index": 0,
+  "explanation": "ええ、どうぞ gives permission. いけません refuses, so it can't follow ええ here.",
+  "extra_example": {
+   "ja": "A「まどを あけても いいですか。」B「ええ、どうぞ。」",
+   "en": "A: May I open the window? B: Yes, go ahead."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U15-G1"
+ },
+ {
+  "id": "N5_B-073",
+  "level": "N5",
+  "unit": 15,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "びょういんの 中です。大きい こえで（　）。",
+  "reading_kana": "びょういんの なかです。おおきい こえで はなしては いけません。",
+  "options": [
+   "話しましょう",
+   "話しても いいです",
+   "話して ください",
+   "話しては いけません"
+  ],
+  "answer_index": 3,
+  "explanation": "〜てはいけません = must not. 〜てもいいです has the opposite meaning: it gives permission.",
+  "extra_example": {
+   "ja": "ここで サッカーを しては いけません。",
+   "en": "You must not play football here."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U15-G2"
+ },
+ {
+  "id": "N5_B-074",
+  "level": "N5",
+  "unit": 15,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "この 川は あぶないです。ここで およいでは（　）。",
+  "reading_kana": "この かわは あぶないです。ここで およいでは いけません。",
+  "options": [
+   "ください",
+   "いけません",
+   "いいです",
+   "あります"
+  ],
+  "answer_index": 1,
+  "explanation": "Te-form + は + いけません forbids something. いいです follows ても, not ては.",
+  "extra_example": {
+   "ja": "この 水を のんでは いけません。",
+   "en": "You must not drink this water."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U15-G2"
+ },
+ {
+  "id": "N5_B-075",
+  "level": "N5",
+  "unit": 15,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "母は かんごしです。大きい びょういんで（　）。",
+  "reading_kana": "ははは かんごしです。おおきい びょういんで はたらいて います。",
+  "options": [
+   "はたらいて ください",
+   "はたらきましょうか",
+   "はたらいて います",
+   "はたらいても いいです"
+  ],
+  "answer_index": 2,
+  "explanation": "〜ています also describes someone's job or regular activity, not only an action right now.",
+  "extra_example": {
+   "ja": "ちちは 学校で えいごを おしえて います。",
+   "en": "My father teaches English at a school."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U15-G3"
+ },
+ {
+  "id": "N5_B-076",
+  "level": "N5",
+  "unit": 15,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "わたしは けっこん（　）。つまは 先生です。",
+  "reading_kana": "わたしは けっこんして います。つまは せんせいです。",
+  "options": [
+   "して います",
+   "したいです",
+   "しません",
+   "しませんか"
+  ],
+  "answer_index": 0,
+  "explanation": "けっこんしています = am married: a state that continues. したいです would mean the speaker isn't married yet.",
+  "extra_example": {
+   "ja": "あねは けっこんして います。",
+   "en": "My older sister is married."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U15-G3"
+ },
+ {
+  "id": "N5_B-077",
+  "level": "N5",
+  "unit": 15,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "あには 小さい アパート（　）すんで います。",
+  "reading_kana": "あには ちいさい アパートに すんで います。",
+  "options": [
+   "で",
+   "を",
+   "へ",
+   "に"
+  ],
+  "answer_index": 3,
+  "explanation": "The place where someone lives takes に: 〜にすんでいます. で marks the place of an action, such as はたらく.",
+  "extra_example": {
+   "ja": "友だちは おおさかに すんで います。",
+   "en": "My friend lives in Osaka."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U15-G3"
+ },
+ {
+  "id": "N5_B-078",
+  "level": "N5",
+  "unit": 15,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "A「この うたを（　）か。」B「はい、とても ゆうめいですね。」",
+  "reading_kana": "この うたを しって いますか。はい、とても ゆうめいですね。",
+  "options": [
+   "しります",
+   "しって います",
+   "しりましょう",
+   "しって ください"
+  ],
+  "answer_index": 1,
+  "explanation": "'Know' is a state, so Japanese uses しっています, not しります.",
+  "extra_example": {
+   "ja": "いい レストランを しって います。",
+   "en": "I know a good restaurant."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U15-G4"
+ },
+ {
+  "id": "N5_B-079",
+  "level": "N5",
+  "unit": 15,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "A「あの 人の 名前を しって いますか。」B「いいえ、（　）。」",
+  "reading_kana": "あの ひとの なまえを しって いますか。いいえ、しりません。",
+  "options": [
+   "しって いません",
+   "しりましょう",
+   "しりません",
+   "しっては いけません"
+  ],
+  "answer_index": 2,
+  "explanation": "The negative of しっています is しりません. しっていません is a common mistake.",
+  "extra_example": {
+   "ja": "わたしは その みせの 名前を しりません。",
+   "en": "I don't know the name of that shop."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U15-G4"
+ },
+ {
+  "id": "N5_B-080",
+  "level": "N5",
+  "unit": 15,
+  "section": "kanji",
+  "format": "kanji_reading",
+  "stem": "A「この へやに【入って】も いいですか。」B「はい、どうぞ。」",
+  "reading_kana": "この へやに はいっても いいですか。はい、どうぞ。",
+  "options": [
+   "はいって",
+   "はしって",
+   "すわって",
+   "かえって"
+  ],
+  "answer_index": 0,
+  "explanation": "入る = はいる (to enter), so 入って = はいって.",
+  "extra_example": {
+   "ja": "きっさてんに 入って、コーヒーを のみました。",
+   "en": "I went into a café and had coffee."
+  },
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_B-081",
+  "level": "N5",
+  "unit": 16,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "日よう日は へやを そうじして、くつを（　）、ゆっくり 休みました。",
+  "reading_kana": "にちようびは へやを そうじして、くつを あらって、ゆっくり やすみました。",
+  "options": [
+   "あらいて",
+   "あらんで",
+   "あらって",
+   "あらいって"
+  ],
+  "answer_index": 2,
+  "explanation": "Link actions in order with the te-form: あらう → あらって.",
+  "extra_example": {
+   "ja": "本を かって、うちで 読みました。",
+   "en": "I bought a book and read it at home."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U16-G1"
+ },
+ {
+  "id": "N5_B-082",
+  "level": "N5",
+  "unit": 16,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "としょかんへ（　）、本を かりて、うちへ かえりました。",
+  "reading_kana": "としょかんへ いって、ほんを かりて、うちへ かえりました。",
+  "options": [
+   "行きます",
+   "行って",
+   "行きました",
+   "行く"
+  ],
+  "answer_index": 1,
+  "explanation": "Only the last verb shows the tense. The verbs before it stay in the te-form: 行って、かりて、かえりました.",
+  "extra_example": {
+   "ja": "友だちに あって、おちゃを のみました。",
+   "en": "I met a friend and had tea."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U16-G1"
+ },
+ {
+  "id": "N5_B-083",
+  "level": "N5",
+  "unit": 16,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "おふろに（　）から、ねます。",
+  "reading_kana": "おふろに はいってから、ねます。",
+  "options": [
+   "入って",
+   "入り",
+   "入っても",
+   "入りに"
+  ],
+  "answer_index": 0,
+  "explanation": "Te-form + から = after doing: 'I go to bed after having a bath.'",
+  "extra_example": {
+   "ja": "てを あらってから、食べます。",
+   "en": "I eat after washing my hands."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "G0059"
+ },
+ {
+  "id": "N5_B-084",
+  "level": "N5",
+  "unit": 16,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "ばんごはんを 食べて（　）、しゅくだいを しました。",
+  "reading_kana": "ばんごはんを たべてから、しゅくだいを しました。",
+  "options": [
+   "まで",
+   "より",
+   "など",
+   "から"
+  ],
+  "answer_index": 3,
+  "explanation": "食べてから = after eating. まで (until) doesn't follow the te-form.",
+  "extra_example": {
+   "ja": "電話を してから、行きます。",
+   "en": "I'll go after I make a phone call."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "G0059"
+ },
+ {
+  "id": "N5_B-085",
+  "level": "N5",
+  "unit": 16,
+  "section": "vocabulary",
+  "format": "paraphrase",
+  "stem": "「しごとが おわってから、プールへ 行きます。」と おなじ いみは？",
+  "reading_kana": "しごとが おわってから、プールへ いきます。",
+  "options": [
+   "プールへ 行きます。それから、しごとを します。",
+   "しごとが ありますから、プールへ 行きません。",
+   "しごとが おわります。それから、プールへ 行きます。",
+   "プールで しごとを します。"
+  ],
+  "answer_index": 2,
+  "explanation": "〜てから shows order: work finishes first, then the pool. It doesn't give a reason, unlike ありますから.",
+  "extra_example": {
+   "ja": "べんきょうしてから、テレビを 見ます。",
+   "en": "I watch TV after I study."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "G0059"
+ },
+ {
+  "id": "N5_B-087",
+  "level": "N5",
+  "unit": 16,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "この こうえんは（　）、みどりが おおいです。",
+  "reading_kana": "この こうえんは しずかで、みどりが おおいです。",
+  "options": [
+   "しずかくて",
+   "しずかて",
+   "しずかなで",
+   "しずかで"
+  ],
+  "answer_index": 3,
+  "explanation": "To link a な-adjective, add で: しずか → しずかで. くて is for い-adjectives.",
+  "extra_example": {
+   "ja": "この アプリは べんりで、やすいです。",
+   "en": "This app is handy and cheap."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U16-G3"
+ },
+ {
+  "id": "N5_B-088",
+  "level": "N5",
+  "unit": 16,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "きょうは 天気が（　）、あたたかいです。",
+  "reading_kana": "きょうは てんきが よくて、あたたかいです。",
+  "options": [
+   "よくて",
+   "いくて",
+   "いいて",
+   "いいで"
+  ],
+  "answer_index": 0,
+  "explanation": "いい is irregular: its te-form is よくて, just as its negative is よくない.",
+  "extra_example": {
+   "ja": "この ホテルは ばしょが よくて、きれいです。",
+   "en": "This hotel has a good location and is clean."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U16-G3"
+ },
+ {
+  "id": "N5_B-089",
+  "level": "N5",
+  "unit": 16,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "A「（　）くうこうへ 行きますか。」B「バスで 行きます。」",
+  "reading_kana": "どうやって くうこうへ いきますか。バスで いきます。",
+  "options": [
+   "どうして",
+   "どうやって",
+   "いくつ",
+   "どの"
+  ],
+  "answer_index": 1,
+  "explanation": "どうやって asks how. どうして asks why, but B answers with a way of travelling.",
+  "extra_example": {
+   "ja": "A「どうやって うみへ 行きますか。」B「電車で 行きます。」",
+   "en": "A: How do you get to the sea? B: By train."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U16-G4"
+ },
+ {
+  "id": "N5_B-090",
+  "level": "N5",
+  "unit": 16,
+  "section": "kanji",
+  "format": "orthography",
+  "stem": "【でんしゃ】に のって、うみへ 行きました。",
+  "reading_kana": "でんしゃに のって、うみへ いきました。",
+  "options": [
+   "電話",
+   "雷車",
+   "電車",
+   "雨車"
+  ],
+  "answer_index": 2,
+  "explanation": "でんしゃ = 電車 (train). 電話 is でんわ (telephone).",
+  "extra_example": {
+   "ja": "電車の 中で 本を 読みます。",
+   "en": "I read books on the train."
+  },
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_B-091",
+  "level": "N5",
+  "unit": 17,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "ここは あぶないですから、（　）ないで ください。",
+  "reading_kana": "ここは あぶないですから、およがないで ください。",
+  "options": [
+   "およぎ",
+   "およいで",
+   "およぐ",
+   "およが"
+  ],
+  "answer_index": 3,
+  "explanation": "For verbs like およぐ, change the last sound to the 'a' row and add ない: およぐ → およがない.",
+  "extra_example": {
+   "ja": "わたしは コーヒーを のまない。",
+   "en": "I don't drink coffee."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "G0056"
+ },
+ {
+  "id": "N5_B-092",
+  "level": "N5",
+  "unit": 17,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "あしたは 雨です。かさを（　）ないで ください。",
+  "reading_kana": "あしたは あめです。かさを わすれないで ください。",
+  "options": [
+   "わすれ",
+   "わすれら",
+   "わすら",
+   "わすれる"
+  ],
+  "answer_index": 0,
+  "explanation": "わすれる drops る before ない: わすれない.",
+  "extra_example": {
+   "ja": "パスポートを わすれないで ください。",
+   "en": "Please don't forget your passport."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "G0056"
+ },
+ {
+  "id": "N5_B-093",
+  "level": "N5",
+  "unit": 17,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "あぶないです。こちらへ（　）ください。",
+  "reading_kana": "あぶないです。こちらへ こないで ください。",
+  "options": [
+   "きないで",
+   "くないで",
+   "こないで",
+   "くらないで"
+  ],
+  "answer_index": 2,
+  "explanation": "来る is irregular: its ない-form is こない.",
+  "extra_example": {
+   "ja": "バスが まだ こない。",
+   "en": "The bus still hasn't come."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "G0056"
+ },
+ {
+  "id": "N5_B-094",
+  "level": "N5",
+  "unit": 17,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "この おさらは とても あついですから、（　）。",
+  "reading_kana": "この おさらは とても あついですから、さわらないで ください。",
+  "options": [
+   "さわって ください",
+   "さわらないで ください",
+   "さわりましょうか",
+   "さわっても いいです"
+  ],
+  "answer_index": 1,
+  "explanation": "〜ないでください asks someone not to do something. A very hot plate is a reason not to touch it.",
+  "extra_example": {
+   "ja": "まどを あけないで ください。",
+   "en": "Please don't open the window."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "G0061"
+ },
+ {
+  "id": "N5_B-095",
+  "level": "N5",
+  "unit": 17,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "だいじょうぶですよ。（　）ください。",
+  "reading_kana": "だいじょうぶですよ。しんぱいしないで ください。",
+  "options": [
+   "しんぱいして",
+   "しんぱいしなくて",
+   "しんぱいする",
+   "しんぱいしないで"
+  ],
+  "answer_index": 3,
+  "explanation": "Use ないで, not なくて, before ください: しんぱいしないでください = please don't worry.",
+  "extra_example": {
+   "ja": "むりを しないで ください。",
+   "en": "Please don't overdo it."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "G0061"
+ },
+ {
+  "id": "N5_B-096",
+  "level": "N5",
+  "unit": 17,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "あしたの あさ、七時の しんかんせんに のります。だから、はやく（　）。",
+  "reading_kana": "あしたの あさ、しちじの しんかんせんに のります。だから、はやく おきなければ なりません。",
+  "options": [
+   "おきなければ なりません",
+   "おきなくても いいです",
+   "おきては いけません",
+   "おきないで ください"
+  ],
+  "answer_index": 0,
+  "explanation": "〜なければなりません = must. おきなくてもいいです would mean there is no need to get up early.",
+  "extra_example": {
+   "ja": "きょうは はやく かえらなければ なりません。",
+   "en": "I have to go home early today."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U17-G3"
+ },
+ {
+  "id": "N5_B-097",
+  "level": "N5",
+  "unit": 17,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "きょうは 友だちに お金を かえさなければ（　）。",
+  "reading_kana": "きょうは ともだちに おかねを かえさなければ なりません。",
+  "options": [
+   "ほしいです",
+   "ください",
+   "なりません",
+   "あります"
+  ],
+  "answer_index": 2,
+  "explanation": "The set form is 〜なければなりません (must): 'I have to pay my friend back today.' ください follows ないで or the te-form.",
+  "extra_example": {
+   "ja": "まいにち かんじを れんしゅうしなければ なりません。",
+   "en": "I have to practise kanji every day."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U17-G3"
+ },
+ {
+  "id": "N5_B-098",
+  "level": "N5",
+  "unit": 17,
+  "section": "grammar",
+  "format": "grammar_form",
+  "stem": "時間が たくさん ありますから、（　）。",
+  "reading_kana": "じかんが たくさん ありますから、いそがなくても いいです。",
+  "options": [
+   "いそがなければ なりません",
+   "いそがなくても いいです",
+   "いそいで ください",
+   "いそぎたいです"
+  ],
+  "answer_index": 1,
+  "explanation": "〜なくてもいいです = don't have to. There is plenty of time, so there is no need to hurry. 〜なければなりません means the opposite: must.",
+  "extra_example": {
+   "ja": "きょうは おべんとうを つくらなくても いいです。",
+   "en": "I don't have to make a packed lunch today."
+  },
+  "source": "generated",
+  "is_mock": false,
+  "item_id": "U17-G4"
+ },
+ {
+  "id": "N5_B-100",
+  "level": "N5",
+  "unit": 17,
+  "section": "vocabulary",
+  "format": "context_vocab",
+  "stem": "きのうから ねつが あります。きょうは（　）へ 行かなければ なりません。",
+  "reading_kana": "きのうから ねつが あります。きょうは びょういんへ いかなければ なりません。",
+  "options": [
+   "びょういん",
+   "びじゅつかん",
+   "こうえん",
+   "きっさてん"
+  ],
+  "answer_index": 0,
+  "explanation": "ねつ = fever, so the speaker has to go to a hospital (びょういん). びじゅつかん is an art museum.",
+  "extra_example": {
+   "ja": "びょういんで くすりを もらいました。",
+   "en": "I got medicine at the hospital."
+  },
+  "source": "generated",
+  "is_mock": false
+ },
+ {
+  "id": "N5_B-101",
+  "level": "N5",
+  "unit": 17,
+  "section": "kanji",
+  "format": "kanji_reading",
+  "stem": "【毎日】くすりを のまなければ なりません。",
+  "reading_kana": "まいにち くすりを のまなければ なりません。",
+  "options": [
+   "まいひ",
+   "まいにち",
+   "めいにち",
+   "まいじつ"
+  ],
+  "answer_index": 1,
+  "explanation": "毎日 = まいにち (every day). 日 is read にち here.",
+  "extra_example": {
+   "ja": "毎日 日本語を べんきょうします。",
+   "en": "I study Japanese every day."
+  },
+  "source": "generated",
+  "is_mock": false
  }
 ]
